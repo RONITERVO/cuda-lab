@@ -1,0 +1,236 @@
+{
+  "version": 1,
+  "externalId": "lab-15.bridge",
+  "text": "CPUs love Array of Structs because one thread touches all fields of one object. GPUs love Struct of Arrays because thirty-two threads in a warp touch the SAME field across thirty-two consecutive objects at the exact same cycle.",
+  "durationMs": 17880,
+  "cues": [
+    {
+      "startMs": 0,
+      "endMs": 75,
+      "startChar": 0,
+      "endChar": 5
+    },
+    {
+      "startMs": 75,
+      "endMs": 150,
+      "startChar": 5,
+      "endChar": 10
+    },
+    {
+      "startMs": 150,
+      "endMs": 1560,
+      "startChar": 10,
+      "endChar": 16
+    },
+    {
+      "startMs": 1560,
+      "endMs": 1720,
+      "startChar": 16,
+      "endChar": 19
+    },
+    {
+      "startMs": 1720,
+      "endMs": 1880,
+      "startChar": 19,
+      "endChar": 27
+    },
+    {
+      "startMs": 1880,
+      "endMs": 2520,
+      "startChar": 27,
+      "endChar": 35
+    },
+    {
+      "startMs": 2520,
+      "endMs": 3160,
+      "startChar": 35,
+      "endChar": 39
+    },
+    {
+      "startMs": 3160,
+      "endMs": 3520,
+      "startChar": 39,
+      "endChar": 46
+    },
+    {
+      "startMs": 3520,
+      "endMs": 3960,
+      "startChar": 46,
+      "endChar": 54
+    },
+    {
+      "startMs": 3960,
+      "endMs": 4520,
+      "startChar": 54,
+      "endChar": 58
+    },
+    {
+      "startMs": 4520,
+      "endMs": 4800,
+      "startChar": 58,
+      "endChar": 65
+    },
+    {
+      "startMs": 4800,
+      "endMs": 5020,
+      "startChar": 65,
+      "endChar": 68
+    },
+    {
+      "startMs": 5020,
+      "endMs": 5240,
+      "startChar": 68,
+      "endChar": 72
+    },
+    {
+      "startMs": 5240,
+      "endMs": 5640,
+      "startChar": 72,
+      "endChar": 80
+    },
+    {
+      "startMs": 5640,
+      "endMs": 6240,
+      "startChar": 80,
+      "endChar": 85
+    },
+    {
+      "startMs": 6240,
+      "endMs": 7720,
+      "startChar": 85,
+      "endChar": 90
+    },
+    {
+      "startMs": 7720,
+      "endMs": 8160,
+      "startChar": 90,
+      "endChar": 97
+    },
+    {
+      "startMs": 8160,
+      "endMs": 8800,
+      "startChar": 97,
+      "endChar": 100
+    },
+    {
+      "startMs": 8800,
+      "endMs": 8960,
+      "startChar": 100,
+      "endChar": 107
+    },
+    {
+      "startMs": 8960,
+      "endMs": 9480,
+      "startChar": 107,
+      "endChar": 115
+    },
+    {
+      "startMs": 9480,
+      "endMs": 9560,
+      "startChar": 115,
+      "endChar": 126
+    },
+    {
+      "startMs": 9560,
+      "endMs": 10840,
+      "startChar": 126,
+      "endChar": 134
+    },
+    {
+      "startMs": 10840,
+      "endMs": 11060,
+      "startChar": 134,
+      "endChar": 137
+    },
+    {
+      "startMs": 11060,
+      "endMs": 11280,
+      "startChar": 137,
+      "endChar": 139
+    },
+    {
+      "startMs": 11280,
+      "endMs": 11480,
+      "startChar": 139,
+      "endChar": 144
+    },
+    {
+      "startMs": 11480,
+      "endMs": 12000,
+      "startChar": 144,
+      "endChar": 150
+    },
+    {
+      "startMs": 12000,
+      "endMs": 12520,
+      "startChar": 150,
+      "endChar": 154
+    },
+    {
+      "startMs": 12520,
+      "endMs": 12680,
+      "startChar": 154,
+      "endChar": 159
+    },
+    {
+      "startMs": 12680,
+      "endMs": 13280,
+      "startChar": 159,
+      "endChar": 165
+    },
+    {
+      "startMs": 13280,
+      "endMs": 13720,
+      "startChar": 165,
+      "endChar": 172
+    },
+    {
+      "startMs": 13720,
+      "endMs": 14160,
+      "startChar": 172,
+      "endChar": 183
+    },
+    {
+      "startMs": 14160,
+      "endMs": 14880,
+      "startChar": 183,
+      "endChar": 195
+    },
+    {
+      "startMs": 14880,
+      "endMs": 15600,
+      "startChar": 195,
+      "endChar": 203
+    },
+    {
+      "startMs": 15600,
+      "endMs": 15880,
+      "startChar": 203,
+      "endChar": 206
+    },
+    {
+      "startMs": 15880,
+      "endMs": 16160,
+      "startChar": 206,
+      "endChar": 210
+    },
+    {
+      "startMs": 16160,
+      "endMs": 16480,
+      "startChar": 210,
+      "endChar": 216
+    },
+    {
+      "startMs": 16480,
+      "endMs": 16920,
+      "startChar": 216,
+      "endChar": 221
+    },
+    {
+      "startMs": 16920,
+      "endMs": 17160,
+      "startChar": 221,
+      "endChar": 227
+    }
+  ]
+}

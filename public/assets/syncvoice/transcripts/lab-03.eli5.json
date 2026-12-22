@@ -1,0 +1,272 @@
+{
+  "version": 1,
+  "externalId": "lab-03.eli5",
+  "text": "Think of a carpenter at a workbench. Nails in your hand take one second to grab, tools on your shared table take twenty-four seconds, the hallway closet takes two hundred, and walking out to a warehouse across the street takes five hundred twenty seconds.",
+  "durationMs": 16360,
+  "cues": [
+    {
+      "startMs": 0,
+      "endMs": 75,
+      "startChar": 0,
+      "endChar": 6
+    },
+    {
+      "startMs": 75,
+      "endMs": 150,
+      "startChar": 6,
+      "endChar": 9
+    },
+    {
+      "startMs": 150,
+      "endMs": 225,
+      "startChar": 9,
+      "endChar": 11
+    },
+    {
+      "startMs": 225,
+      "endMs": 300,
+      "startChar": 11,
+      "endChar": 21
+    },
+    {
+      "startMs": 300,
+      "endMs": 770,
+      "startChar": 21,
+      "endChar": 24
+    },
+    {
+      "startMs": 770,
+      "endMs": 1240,
+      "startChar": 24,
+      "endChar": 26
+    },
+    {
+      "startMs": 1240,
+      "endMs": 1400,
+      "startChar": 26,
+      "endChar": 37
+    },
+    {
+      "startMs": 1400,
+      "endMs": 2080,
+      "startChar": 37,
+      "endChar": 43
+    },
+    {
+      "startMs": 2080,
+      "endMs": 2200,
+      "startChar": 43,
+      "endChar": 46
+    },
+    {
+      "startMs": 2200,
+      "endMs": 3240,
+      "startChar": 46,
+      "endChar": 51
+    },
+    {
+      "startMs": 3240,
+      "endMs": 3440,
+      "startChar": 51,
+      "endChar": 56
+    },
+    {
+      "startMs": 3440,
+      "endMs": 3880,
+      "startChar": 56,
+      "endChar": 61
+    },
+    {
+      "startMs": 3880,
+      "endMs": 4280,
+      "startChar": 61,
+      "endChar": 65
+    },
+    {
+      "startMs": 4280,
+      "endMs": 4640,
+      "startChar": 65,
+      "endChar": 72
+    },
+    {
+      "startMs": 4640,
+      "endMs": 4820,
+      "startChar": 72,
+      "endChar": 75
+    },
+    {
+      "startMs": 4820,
+      "endMs": 5000,
+      "startChar": 75,
+      "endChar": 81
+    },
+    {
+      "startMs": 5000,
+      "endMs": 5560,
+      "startChar": 81,
+      "endChar": 87
+    },
+    {
+      "startMs": 5560,
+      "endMs": 5960,
+      "startChar": 87,
+      "endChar": 90
+    },
+    {
+      "startMs": 5960,
+      "endMs": 6360,
+      "startChar": 90,
+      "endChar": 95
+    },
+    {
+      "startMs": 6360,
+      "endMs": 6640,
+      "startChar": 95,
+      "endChar": 102
+    },
+    {
+      "startMs": 6640,
+      "endMs": 6960,
+      "startChar": 102,
+      "endChar": 108
+    },
+    {
+      "startMs": 6960,
+      "endMs": 7400,
+      "startChar": 108,
+      "endChar": 113
+    },
+    {
+      "startMs": 7400,
+      "endMs": 7760,
+      "startChar": 113,
+      "endChar": 125
+    },
+    {
+      "startMs": 7760,
+      "endMs": 8240,
+      "startChar": 125,
+      "endChar": 134
+    },
+    {
+      "startMs": 8240,
+      "endMs": 8520,
+      "startChar": 134,
+      "endChar": 138
+    },
+    {
+      "startMs": 8520,
+      "endMs": 8800,
+      "startChar": 138,
+      "endChar": 146
+    },
+    {
+      "startMs": 8800,
+      "endMs": 8880,
+      "startChar": 146,
+      "endChar": 153
+    },
+    {
+      "startMs": 8880,
+      "endMs": 10240,
+      "startChar": 153,
+      "endChar": 159
+    },
+    {
+      "startMs": 10240,
+      "endMs": 10640,
+      "startChar": 159,
+      "endChar": 163
+    },
+    {
+      "startMs": 10640,
+      "endMs": 10960,
+      "startChar": 163,
+      "endChar": 172
+    },
+    {
+      "startMs": 10960,
+      "endMs": 11520,
+      "startChar": 172,
+      "endChar": 176
+    },
+    {
+      "startMs": 11520,
+      "endMs": 12080,
+      "startChar": 176,
+      "endChar": 184
+    },
+    {
+      "startMs": 12080,
+      "endMs": 12480,
+      "startChar": 184,
+      "endChar": 188
+    },
+    {
+      "startMs": 12480,
+      "endMs": 12580,
+      "startChar": 188,
+      "endChar": 191
+    },
+    {
+      "startMs": 12580,
+      "endMs": 12680,
+      "startChar": 191,
+      "endChar": 193
+    },
+    {
+      "startMs": 12680,
+      "endMs": 12880,
+      "startChar": 193,
+      "endChar": 203
+    },
+    {
+      "startMs": 12880,
+      "endMs": 13440,
+      "startChar": 203,
+      "endChar": 210
+    },
+    {
+      "startMs": 13440,
+      "endMs": 13600,
+      "startChar": 210,
+      "endChar": 214
+    },
+    {
+      "startMs": 13600,
+      "endMs": 13760,
+      "startChar": 214,
+      "endChar": 221
+    },
+    {
+      "startMs": 13760,
+      "endMs": 14400,
+      "startChar": 221,
+      "endChar": 227
+    },
+    {
+      "startMs": 14400,
+      "endMs": 14760,
+      "startChar": 227,
+      "endChar": 232
+    },
+    {
+      "startMs": 14760,
+      "endMs": 15080,
+      "startChar": 232,
+      "endChar": 240
+    },
+    {
+      "startMs": 15080,
+      "endMs": 15400,
+      "startChar": 240,
+      "endChar": 247
+    },
+    {
+      "startMs": 15400,
+      "endMs": 15640,
+      "startChar": 247,
+      "endChar": 255
+    }
+  ]
+}

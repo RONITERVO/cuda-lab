@@ -1,0 +1,200 @@
+{
+  "version": 1,
+  "externalId": "lab-12.aha",
+  "text": "Horizontal neighbors sit four bytes apart; vertical neighbors sit a whole row apart. Now let us see what happens when thirty-two threads ask the memory truck for vertical neighbors versus horizontal neighbors.",
+  "durationMs": 14640,
+  "cues": [
+    {
+      "startMs": 0,
+      "endMs": 75,
+      "startChar": 0,
+      "endChar": 11
+    },
+    {
+      "startMs": 75,
+      "endMs": 150,
+      "startChar": 11,
+      "endChar": 21
+    },
+    {
+      "startMs": 150,
+      "endMs": 1400,
+      "startChar": 21,
+      "endChar": 25
+    },
+    {
+      "startMs": 1400,
+      "endMs": 1760,
+      "startChar": 25,
+      "endChar": 30
+    },
+    {
+      "startMs": 1760,
+      "endMs": 2160,
+      "startChar": 30,
+      "endChar": 36
+    },
+    {
+      "startMs": 2160,
+      "endMs": 2560,
+      "startChar": 36,
+      "endChar": 43
+    },
+    {
+      "startMs": 2560,
+      "endMs": 3160,
+      "startChar": 43,
+      "endChar": 52
+    },
+    {
+      "startMs": 3160,
+      "endMs": 3240,
+      "startChar": 52,
+      "endChar": 62
+    },
+    {
+      "startMs": 3240,
+      "endMs": 4560,
+      "startChar": 62,
+      "endChar": 66
+    },
+    {
+      "startMs": 4560,
+      "endMs": 4740,
+      "startChar": 66,
+      "endChar": 68
+    },
+    {
+      "startMs": 4740,
+      "endMs": 4920,
+      "startChar": 68,
+      "endChar": 74
+    },
+    {
+      "startMs": 4920,
+      "endMs": 5440,
+      "startChar": 74,
+      "endChar": 78
+    },
+    {
+      "startMs": 5440,
+      "endMs": 5680,
+      "startChar": 78,
+      "endChar": 85
+    },
+    {
+      "startMs": 5680,
+      "endMs": 6240,
+      "startChar": 85,
+      "endChar": 89
+    },
+    {
+      "startMs": 6240,
+      "endMs": 6315,
+      "startChar": 89,
+      "endChar": 93
+    },
+    {
+      "startMs": 6315,
+      "endMs": 6390,
+      "startChar": 93,
+      "endChar": 96
+    },
+    {
+      "startMs": 6390,
+      "endMs": 7360,
+      "startChar": 96,
+      "endChar": 100
+    },
+    {
+      "startMs": 7360,
+      "endMs": 7600,
+      "startChar": 100,
+      "endChar": 105
+    },
+    {
+      "startMs": 7600,
+      "endMs": 7840,
+      "startChar": 105,
+      "endChar": 113
+    },
+    {
+      "startMs": 7840,
+      "endMs": 8400,
+      "startChar": 113,
+      "endChar": 118
+    },
+    {
+      "startMs": 8400,
+      "endMs": 8640,
+      "startChar": 118,
+      "endChar": 129
+    },
+    {
+      "startMs": 8640,
+      "endMs": 9480,
+      "startChar": 129,
+      "endChar": 137
+    },
+    {
+      "startMs": 9480,
+      "endMs": 10080,
+      "startChar": 137,
+      "endChar": 141
+    },
+    {
+      "startMs": 10080,
+      "endMs": 10380,
+      "startChar": 141,
+      "endChar": 145
+    },
+    {
+      "startMs": 10380,
+      "endMs": 10680,
+      "startChar": 145,
+      "endChar": 152
+    },
+    {
+      "startMs": 10680,
+      "endMs": 11200,
+      "startChar": 152,
+      "endChar": 158
+    },
+    {
+      "startMs": 11200,
+      "endMs": 11600,
+      "startChar": 158,
+      "endChar": 162
+    },
+    {
+      "startMs": 11600,
+      "endMs": 11840,
+      "startChar": 162,
+      "endChar": 171
+    },
+    {
+      "startMs": 11840,
+      "endMs": 12320,
+      "startChar": 171,
+      "endChar": 181
+    },
+    {
+      "startMs": 12320,
+      "endMs": 12800,
+      "startChar": 181,
+      "endChar": 188
+    },
+    {
+      "startMs": 12800,
+      "endMs": 13320,
+      "startChar": 188,
+      "endChar": 199
+    },
+    {
+      "startMs": 13320,
+      "endMs": 13960,
+      "startChar": 199,
+      "endChar": 209
+    }
+  ]
+}

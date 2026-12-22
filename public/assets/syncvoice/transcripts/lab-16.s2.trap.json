@@ -1,0 +1,272 @@
+{
+  "version": 1,
+  "externalId": "lab-16.s2.trap",
+  "text": "Now turn Barrier 1 back ON, and switch Barrier 2 OFF after the math loop. Watch subtle corruption appear: Fast Warp 0 finishes eating early and dumps the NEXT tile onto the shared table while Slow Warp 1 is still reading the old tile.",
+  "durationMs": 18280,
+  "cues": [
+    {
+      "startMs": 0,
+      "endMs": 75,
+      "startChar": 0,
+      "endChar": 4
+    },
+    {
+      "startMs": 75,
+      "endMs": 150,
+      "startChar": 4,
+      "endChar": 9
+    },
+    {
+      "startMs": 150,
+      "endMs": 225,
+      "startChar": 9,
+      "endChar": 17
+    },
+    {
+      "startMs": 225,
+      "endMs": 1280,
+      "startChar": 17,
+      "endChar": 19
+    },
+    {
+      "startMs": 1280,
+      "endMs": 1720,
+      "startChar": 19,
+      "endChar": 24
+    },
+    {
+      "startMs": 1720,
+      "endMs": 2120,
+      "startChar": 24,
+      "endChar": 28
+    },
+    {
+      "startMs": 2120,
+      "endMs": 2600,
+      "startChar": 28,
+      "endChar": 32
+    },
+    {
+      "startMs": 2600,
+      "endMs": 2675,
+      "startChar": 32,
+      "endChar": 39
+    },
+    {
+      "startMs": 2675,
+      "endMs": 3400,
+      "startChar": 39,
+      "endChar": 47
+    },
+    {
+      "startMs": 3400,
+      "endMs": 3800,
+      "startChar": 47,
+      "endChar": 49
+    },
+    {
+      "startMs": 3800,
+      "endMs": 4320,
+      "startChar": 49,
+      "endChar": 53
+    },
+    {
+      "startMs": 4320,
+      "endMs": 4840,
+      "startChar": 53,
+      "endChar": 59
+    },
+    {
+      "startMs": 4840,
+      "endMs": 5000,
+      "startChar": 59,
+      "endChar": 63
+    },
+    {
+      "startMs": 5000,
+      "endMs": 5160,
+      "startChar": 63,
+      "endChar": 68
+    },
+    {
+      "startMs": 5160,
+      "endMs": 5480,
+      "startChar": 68,
+      "endChar": 74
+    },
+    {
+      "startMs": 5480,
+      "endMs": 5840,
+      "startChar": 74,
+      "endChar": 80
+    },
+    {
+      "startMs": 5840,
+      "endMs": 6000,
+      "startChar": 80,
+      "endChar": 87
+    },
+    {
+      "startMs": 6000,
+      "endMs": 7160,
+      "startChar": 87,
+      "endChar": 98
+    },
+    {
+      "startMs": 7160,
+      "endMs": 7840,
+      "startChar": 98,
+      "endChar": 106
+    },
+    {
+      "startMs": 7840,
+      "endMs": 8320,
+      "startChar": 106,
+      "endChar": 111
+    },
+    {
+      "startMs": 8320,
+      "endMs": 8395,
+      "startChar": 111,
+      "endChar": 116
+    },
+    {
+      "startMs": 8395,
+      "endMs": 9480,
+      "startChar": 116,
+      "endChar": 118
+    },
+    {
+      "startMs": 9480,
+      "endMs": 10000,
+      "startChar": 118,
+      "endChar": 127
+    },
+    {
+      "startMs": 10000,
+      "endMs": 10600,
+      "startChar": 127,
+      "endChar": 134
+    },
+    {
+      "startMs": 10600,
+      "endMs": 10960,
+      "startChar": 134,
+      "endChar": 140
+    },
+    {
+      "startMs": 10960,
+      "endMs": 11200,
+      "startChar": 140,
+      "endChar": 144
+    },
+    {
+      "startMs": 11200,
+      "endMs": 11440,
+      "startChar": 144,
+      "endChar": 150
+    },
+    {
+      "startMs": 11440,
+      "endMs": 12200,
+      "startChar": 150,
+      "endChar": 154
+    },
+    {
+      "startMs": 12200,
+      "endMs": 12400,
+      "startChar": 154,
+      "endChar": 159
+    },
+    {
+      "startMs": 12400,
+      "endMs": 12920,
+      "startChar": 159,
+      "endChar": 164
+    },
+    {
+      "startMs": 12920,
+      "endMs": 13360,
+      "startChar": 164,
+      "endChar": 169
+    },
+    {
+      "startMs": 13360,
+      "endMs": 13520,
+      "startChar": 169,
+      "endChar": 173
+    },
+    {
+      "startMs": 13520,
+      "endMs": 13680,
+      "startChar": 173,
+      "endChar": 180
+    },
+    {
+      "startMs": 13680,
+      "endMs": 14120,
+      "startChar": 180,
+      "endChar": 186
+    },
+    {
+      "startMs": 14120,
+      "endMs": 14560,
+      "startChar": 186,
+      "endChar": 192
+    },
+    {
+      "startMs": 14560,
+      "endMs": 15040,
+      "startChar": 192,
+      "endChar": 197
+    },
+    {
+      "startMs": 15040,
+      "endMs": 15480,
+      "startChar": 197,
+      "endChar": 202
+    },
+    {
+      "startMs": 15480,
+      "endMs": 15880,
+      "startChar": 202,
+      "endChar": 204
+    },
+    {
+      "startMs": 15880,
+      "endMs": 16320,
+      "startChar": 204,
+      "endChar": 207
+    },
+    {
+      "startMs": 16320,
+      "endMs": 16600,
+      "startChar": 207,
+      "endChar": 213
+    },
+    {
+      "startMs": 16600,
+      "endMs": 16960,
+      "startChar": 213,
+      "endChar": 221
+    },
+    {
+      "startMs": 16960,
+      "endMs": 17160,
+      "startChar": 221,
+      "endChar": 225
+    },
+    {
+      "startMs": 17160,
+      "endMs": 17360,
+      "startChar": 225,
+      "endChar": 229
+    },
+    {
+      "startMs": 17360,
+      "endMs": 17720,
+      "startChar": 229,
+      "endChar": 234
+    }
+  ]
+}

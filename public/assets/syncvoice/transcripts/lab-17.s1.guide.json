@@ -1,0 +1,212 @@
+{
+  "version": 1,
+  "externalId": "lab-17.s1.guide",
+  "text": "Select Inside if tid less than 16. Half the threads enter the branch and stop at syncthreads, while the other sixteen skip the branch completely — freezing the entire SM in a permanent deadlock.",
+  "durationMs": 15000,
+  "cues": [
+    {
+      "startMs": 0,
+      "endMs": 441,
+      "startChar": 0,
+      "endChar": 7
+    },
+    {
+      "startMs": 441,
+      "endMs": 882,
+      "startChar": 7,
+      "endChar": 14
+    },
+    {
+      "startMs": 882,
+      "endMs": 1324,
+      "startChar": 14,
+      "endChar": 17
+    },
+    {
+      "startMs": 1324,
+      "endMs": 1765,
+      "startChar": 17,
+      "endChar": 21
+    },
+    {
+      "startMs": 1765,
+      "endMs": 2206,
+      "startChar": 21,
+      "endChar": 26
+    },
+    {
+      "startMs": 2206,
+      "endMs": 2647,
+      "startChar": 26,
+      "endChar": 31
+    },
+    {
+      "startMs": 2647,
+      "endMs": 3088,
+      "startChar": 31,
+      "endChar": 35
+    },
+    {
+      "startMs": 3088,
+      "endMs": 3529,
+      "startChar": 35,
+      "endChar": 40
+    },
+    {
+      "startMs": 3529,
+      "endMs": 3971,
+      "startChar": 40,
+      "endChar": 44
+    },
+    {
+      "startMs": 3971,
+      "endMs": 4412,
+      "startChar": 44,
+      "endChar": 52
+    },
+    {
+      "startMs": 4412,
+      "endMs": 4853,
+      "startChar": 52,
+      "endChar": 58
+    },
+    {
+      "startMs": 4853,
+      "endMs": 5294,
+      "startChar": 58,
+      "endChar": 62
+    },
+    {
+      "startMs": 5294,
+      "endMs": 5735,
+      "startChar": 62,
+      "endChar": 69
+    },
+    {
+      "startMs": 5735,
+      "endMs": 6176,
+      "startChar": 69,
+      "endChar": 73
+    },
+    {
+      "startMs": 6176,
+      "endMs": 6618,
+      "startChar": 73,
+      "endChar": 78
+    },
+    {
+      "startMs": 6618,
+      "endMs": 7059,
+      "startChar": 78,
+      "endChar": 81
+    },
+    {
+      "startMs": 7059,
+      "endMs": 7500,
+      "startChar": 81,
+      "endChar": 94
+    },
+    {
+      "startMs": 7500,
+      "endMs": 7941,
+      "startChar": 94,
+      "endChar": 100
+    },
+    {
+      "startMs": 7941,
+      "endMs": 8382,
+      "startChar": 100,
+      "endChar": 104
+    },
+    {
+      "startMs": 8382,
+      "endMs": 8824,
+      "startChar": 104,
+      "endChar": 110
+    },
+    {
+      "startMs": 8824,
+      "endMs": 9265,
+      "startChar": 110,
+      "endChar": 118
+    },
+    {
+      "startMs": 9265,
+      "endMs": 9706,
+      "startChar": 118,
+      "endChar": 123
+    },
+    {
+      "startMs": 9706,
+      "endMs": 10147,
+      "startChar": 123,
+      "endChar": 127
+    },
+    {
+      "startMs": 10147,
+      "endMs": 10588,
+      "startChar": 127,
+      "endChar": 134
+    },
+    {
+      "startMs": 10588,
+      "endMs": 11029,
+      "startChar": 134,
+      "endChar": 145
+    },
+    {
+      "startMs": 11029,
+      "endMs": 11471,
+      "startChar": 145,
+      "endChar": 147
+    },
+    {
+      "startMs": 11471,
+      "endMs": 11912,
+      "startChar": 147,
+      "endChar": 156
+    },
+    {
+      "startMs": 11912,
+      "endMs": 12353,
+      "startChar": 156,
+      "endChar": 160
+    },
+    {
+      "startMs": 12353,
+      "endMs": 12794,
+      "startChar": 160,
+      "endChar": 167
+    },
+    {
+      "startMs": 12794,
+      "endMs": 13235,
+      "startChar": 167,
+      "endChar": 170
+    },
+    {
+      "startMs": 13235,
+      "endMs": 13676,
+      "startChar": 170,
+      "endChar": 173
+    },
+    {
+      "startMs": 13676,
+      "endMs": 14118,
+      "startChar": 173,
+      "endChar": 175
+    },
+    {
+      "startMs": 14118,
+      "endMs": 14559,
+      "startChar": 175,
+      "endChar": 185
+    },
+    {
+      "startMs": 14559,
+      "endMs": 15000,
+      "startChar": 185,
+      "endChar": 194
+    }
+  ]
+}

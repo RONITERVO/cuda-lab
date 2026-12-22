@@ -1,0 +1,230 @@
+{
+  "version": 1,
+  "externalId": "lab-22.s1.guide",
+  "text": "Tap col equals bx times B plus tx Coalesced at the bottom. Simply swapping which coordinate uses thread I D dot X turns both Matrix B reads and Matrix C writes green and jumps speed roughly five-fold.",
+  "durationMs": 19000,
+  "cues": [
+    {
+      "startMs": 0,
+      "endMs": 75,
+      "startChar": 0,
+      "endChar": 4
+    },
+    {
+      "startMs": 75,
+      "endMs": 150,
+      "startChar": 4,
+      "endChar": 8
+    },
+    {
+      "startMs": 150,
+      "endMs": 1160,
+      "startChar": 8,
+      "endChar": 15
+    },
+    {
+      "startMs": 1160,
+      "endMs": 1720,
+      "startChar": 15,
+      "endChar": 18
+    },
+    {
+      "startMs": 1720,
+      "endMs": 2600,
+      "startChar": 18,
+      "endChar": 24
+    },
+    {
+      "startMs": 2600,
+      "endMs": 3120,
+      "startChar": 24,
+      "endChar": 26
+    },
+    {
+      "startMs": 3120,
+      "endMs": 3600,
+      "startChar": 26,
+      "endChar": 31
+    },
+    {
+      "startMs": 3600,
+      "endMs": 4200,
+      "startChar": 31,
+      "endChar": 34
+    },
+    {
+      "startMs": 4200,
+      "endMs": 5040,
+      "startChar": 34,
+      "endChar": 44
+    },
+    {
+      "startMs": 5040,
+      "endMs": 5480,
+      "startChar": 44,
+      "endChar": 47
+    },
+    {
+      "startMs": 5480,
+      "endMs": 5920,
+      "startChar": 47,
+      "endChar": 51
+    },
+    {
+      "startMs": 5920,
+      "endMs": 6160,
+      "startChar": 51,
+      "endChar": 59
+    },
+    {
+      "startMs": 6160,
+      "endMs": 6640,
+      "startChar": 59,
+      "endChar": 66
+    },
+    {
+      "startMs": 6640,
+      "endMs": 6720,
+      "startChar": 66,
+      "endChar": 75
+    },
+    {
+      "startMs": 6720,
+      "endMs": 8360,
+      "startChar": 75,
+      "endChar": 81
+    },
+    {
+      "startMs": 8360,
+      "endMs": 8680,
+      "startChar": 81,
+      "endChar": 92
+    },
+    {
+      "startMs": 8680,
+      "endMs": 9400,
+      "startChar": 92,
+      "endChar": 97
+    },
+    {
+      "startMs": 9400,
+      "endMs": 9800,
+      "startChar": 97,
+      "endChar": 104
+    },
+    {
+      "startMs": 9800,
+      "endMs": 10060,
+      "startChar": 104,
+      "endChar": 106
+    },
+    {
+      "startMs": 10060,
+      "endMs": 10320,
+      "startChar": 106,
+      "endChar": 108
+    },
+    {
+      "startMs": 10320,
+      "endMs": 10880,
+      "startChar": 108,
+      "endChar": 112
+    },
+    {
+      "startMs": 10880,
+      "endMs": 11240,
+      "startChar": 112,
+      "endChar": 114
+    },
+    {
+      "startMs": 11240,
+      "endMs": 11720,
+      "startChar": 114,
+      "endChar": 120
+    },
+    {
+      "startMs": 11720,
+      "endMs": 12400,
+      "startChar": 120,
+      "endChar": 125
+    },
+    {
+      "startMs": 12400,
+      "endMs": 12840,
+      "startChar": 125,
+      "endChar": 132
+    },
+    {
+      "startMs": 12840,
+      "endMs": 13360,
+      "startChar": 132,
+      "endChar": 134
+    },
+    {
+      "startMs": 13360,
+      "endMs": 13680,
+      "startChar": 134,
+      "endChar": 140
+    },
+    {
+      "startMs": 13680,
+      "endMs": 14200,
+      "startChar": 140,
+      "endChar": 144
+    },
+    {
+      "startMs": 14200,
+      "endMs": 14520,
+      "startChar": 144,
+      "endChar": 151
+    },
+    {
+      "startMs": 14520,
+      "endMs": 15000,
+      "startChar": 151,
+      "endChar": 153
+    },
+    {
+      "startMs": 15000,
+      "endMs": 15280,
+      "startChar": 153,
+      "endChar": 160
+    },
+    {
+      "startMs": 15280,
+      "endMs": 15840,
+      "startChar": 160,
+      "endChar": 166
+    },
+    {
+      "startMs": 15840,
+      "endMs": 16360,
+      "startChar": 166,
+      "endChar": 170
+    },
+    {
+      "startMs": 16360,
+      "endMs": 16800,
+      "startChar": 170,
+      "endChar": 176
+    },
+    {
+      "startMs": 16800,
+      "endMs": 17160,
+      "startChar": 176,
+      "endChar": 182
+    },
+    {
+      "startMs": 17160,
+      "endMs": 17680,
+      "startChar": 182,
+      "endChar": 190
+    },
+    {
+      "startMs": 17680,
+      "endMs": 18080,
+      "startChar": 190,
+      "endChar": 200
+    }
+  ]
+}

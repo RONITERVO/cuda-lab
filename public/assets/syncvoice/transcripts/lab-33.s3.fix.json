@@ -1,0 +1,212 @@
+{
+  "version": 1,
+  "externalId": "lab-33.s3.fix",
+  "text": "Keep FlashAttention Online SRAM Fusion ON at sixteen thousand three hundred eighty-four tokens with sixty-four-by-sixty-four SRAM tiles. Watch the giant red HBM score matrix drop to literally zero megabytes while throughput leaps over fifteen-fold.",
+  "durationMs": 18920,
+  "cues": [
+    {
+      "startMs": 0,
+      "endMs": 75,
+      "startChar": 0,
+      "endChar": 5
+    },
+    {
+      "startMs": 75,
+      "endMs": 150,
+      "startChar": 5,
+      "endChar": 20
+    },
+    {
+      "startMs": 150,
+      "endMs": 1280,
+      "startChar": 20,
+      "endChar": 27
+    },
+    {
+      "startMs": 1280,
+      "endMs": 1960,
+      "startChar": 27,
+      "endChar": 32
+    },
+    {
+      "startMs": 1960,
+      "endMs": 2480,
+      "startChar": 32,
+      "endChar": 39
+    },
+    {
+      "startMs": 2480,
+      "endMs": 3040,
+      "startChar": 39,
+      "endChar": 42
+    },
+    {
+      "startMs": 3040,
+      "endMs": 3600,
+      "startChar": 42,
+      "endChar": 45
+    },
+    {
+      "startMs": 3600,
+      "endMs": 3880,
+      "startChar": 45,
+      "endChar": 53
+    },
+    {
+      "startMs": 3880,
+      "endMs": 4440,
+      "startChar": 53,
+      "endChar": 62
+    },
+    {
+      "startMs": 4440,
+      "endMs": 4960,
+      "startChar": 62,
+      "endChar": 68
+    },
+    {
+      "startMs": 4960,
+      "endMs": 5240,
+      "startChar": 68,
+      "endChar": 76
+    },
+    {
+      "startMs": 5240,
+      "endMs": 5640,
+      "startChar": 76,
+      "endChar": 88
+    },
+    {
+      "startMs": 5640,
+      "endMs": 6080,
+      "startChar": 88,
+      "endChar": 95
+    },
+    {
+      "startMs": 6080,
+      "endMs": 6640,
+      "startChar": 95,
+      "endChar": 100
+    },
+    {
+      "startMs": 6640,
+      "endMs": 7080,
+      "startChar": 100,
+      "endChar": 125
+    },
+    {
+      "startMs": 7080,
+      "endMs": 8720,
+      "startChar": 125,
+      "endChar": 130
+    },
+    {
+      "startMs": 8720,
+      "endMs": 9200,
+      "startChar": 130,
+      "endChar": 137
+    },
+    {
+      "startMs": 9200,
+      "endMs": 9680,
+      "startChar": 137,
+      "endChar": 143
+    },
+    {
+      "startMs": 9680,
+      "endMs": 9760,
+      "startChar": 143,
+      "endChar": 147
+    },
+    {
+      "startMs": 9760,
+      "endMs": 10600,
+      "startChar": 147,
+      "endChar": 153
+    },
+    {
+      "startMs": 10600,
+      "endMs": 11200,
+      "startChar": 153,
+      "endChar": 157
+    },
+    {
+      "startMs": 11200,
+      "endMs": 11560,
+      "startChar": 157,
+      "endChar": 161
+    },
+    {
+      "startMs": 11560,
+      "endMs": 12200,
+      "startChar": 161,
+      "endChar": 167
+    },
+    {
+      "startMs": 12200,
+      "endMs": 12520,
+      "startChar": 167,
+      "endChar": 174
+    },
+    {
+      "startMs": 12520,
+      "endMs": 13080,
+      "startChar": 174,
+      "endChar": 179
+    },
+    {
+      "startMs": 13080,
+      "endMs": 13440,
+      "startChar": 179,
+      "endChar": 182
+    },
+    {
+      "startMs": 13440,
+      "endMs": 13720,
+      "startChar": 182,
+      "endChar": 192
+    },
+    {
+      "startMs": 13720,
+      "endMs": 14440,
+      "startChar": 192,
+      "endChar": 197
+    },
+    {
+      "startMs": 14440,
+      "endMs": 15080,
+      "startChar": 197,
+      "endChar": 207
+    },
+    {
+      "startMs": 15080,
+      "endMs": 15800,
+      "startChar": 207,
+      "endChar": 213
+    },
+    {
+      "startMs": 15800,
+      "endMs": 16280,
+      "startChar": 213,
+      "endChar": 224
+    },
+    {
+      "startMs": 16280,
+      "endMs": 16920,
+      "startChar": 224,
+      "endChar": 230
+    },
+    {
+      "startMs": 16920,
+      "endMs": 17320,
+      "startChar": 230,
+      "endChar": 235
+    },
+    {
+      "startMs": 17320,
+      "endMs": 17600,
+      "startChar": 235,
+      "endChar": 248
+    }
+  ]
+}

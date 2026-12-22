@@ -1,0 +1,314 @@
+{
+  "version": 1,
+  "externalId": "lab-22.eli5",
+  "text": "Before we even build a shared cache, look at which direction our thirty-two-kid warp rope is standing on the matrix. Right now the rope stands vertically down a column, so pulling Matrix B hits thirty-two different shelves — simply rotating the rope horizontally packs B and C into one clean box.",
+  "durationMs": 23000,
+  "cues": [
+    {
+      "startMs": 0,
+      "endMs": 75,
+      "startChar": 0,
+      "endChar": 7
+    },
+    {
+      "startMs": 75,
+      "endMs": 150,
+      "startChar": 7,
+      "endChar": 10
+    },
+    {
+      "startMs": 150,
+      "endMs": 960,
+      "startChar": 10,
+      "endChar": 15
+    },
+    {
+      "startMs": 960,
+      "endMs": 1360,
+      "startChar": 15,
+      "endChar": 21
+    },
+    {
+      "startMs": 1360,
+      "endMs": 1560,
+      "startChar": 21,
+      "endChar": 23
+    },
+    {
+      "startMs": 1560,
+      "endMs": 1760,
+      "startChar": 23,
+      "endChar": 30
+    },
+    {
+      "startMs": 1760,
+      "endMs": 2240,
+      "startChar": 30,
+      "endChar": 37
+    },
+    {
+      "startMs": 2240,
+      "endMs": 2760,
+      "startChar": 37,
+      "endChar": 42
+    },
+    {
+      "startMs": 2760,
+      "endMs": 2840,
+      "startChar": 42,
+      "endChar": 45
+    },
+    {
+      "startMs": 2840,
+      "endMs": 3520,
+      "startChar": 45,
+      "endChar": 51
+    },
+    {
+      "startMs": 3520,
+      "endMs": 3800,
+      "startChar": 51,
+      "endChar": 61
+    },
+    {
+      "startMs": 3800,
+      "endMs": 4720,
+      "startChar": 61,
+      "endChar": 65
+    },
+    {
+      "startMs": 4720,
+      "endMs": 4960,
+      "startChar": 65,
+      "endChar": 80
+    },
+    {
+      "startMs": 4960,
+      "endMs": 6120,
+      "startChar": 80,
+      "endChar": 85
+    },
+    {
+      "startMs": 6120,
+      "endMs": 6440,
+      "startChar": 85,
+      "endChar": 90
+    },
+    {
+      "startMs": 6440,
+      "endMs": 6580,
+      "startChar": 90,
+      "endChar": 93
+    },
+    {
+      "startMs": 6580,
+      "endMs": 6720,
+      "startChar": 93,
+      "endChar": 102
+    },
+    {
+      "startMs": 6720,
+      "endMs": 7020,
+      "startChar": 102,
+      "endChar": 105
+    },
+    {
+      "startMs": 7020,
+      "endMs": 7320,
+      "startChar": 105,
+      "endChar": 109
+    },
+    {
+      "startMs": 7320,
+      "endMs": 7520,
+      "startChar": 109,
+      "endChar": 117
+    },
+    {
+      "startMs": 7520,
+      "endMs": 8120,
+      "startChar": 117,
+      "endChar": 123
+    },
+    {
+      "startMs": 8120,
+      "endMs": 8200,
+      "startChar": 123,
+      "endChar": 127
+    },
+    {
+      "startMs": 8200,
+      "endMs": 8275,
+      "startChar": 127,
+      "endChar": 131
+    },
+    {
+      "startMs": 8275,
+      "endMs": 9480,
+      "startChar": 131,
+      "endChar": 136
+    },
+    {
+      "startMs": 9480,
+      "endMs": 9880,
+      "startChar": 136,
+      "endChar": 143
+    },
+    {
+      "startMs": 9880,
+      "endMs": 10400,
+      "startChar": 143,
+      "endChar": 154
+    },
+    {
+      "startMs": 10400,
+      "endMs": 11080,
+      "startChar": 154,
+      "endChar": 159
+    },
+    {
+      "startMs": 11080,
+      "endMs": 11220,
+      "startChar": 159,
+      "endChar": 161
+    },
+    {
+      "startMs": 11220,
+      "endMs": 11360,
+      "startChar": 161,
+      "endChar": 169
+    },
+    {
+      "startMs": 11360,
+      "endMs": 11920,
+      "startChar": 169,
+      "endChar": 172
+    },
+    {
+      "startMs": 11920,
+      "endMs": 12080,
+      "startChar": 172,
+      "endChar": 180
+    },
+    {
+      "startMs": 12080,
+      "endMs": 12840,
+      "startChar": 180,
+      "endChar": 187
+    },
+    {
+      "startMs": 12840,
+      "endMs": 13320,
+      "startChar": 187,
+      "endChar": 189
+    },
+    {
+      "startMs": 13320,
+      "endMs": 13760,
+      "startChar": 189,
+      "endChar": 194
+    },
+    {
+      "startMs": 13760,
+      "endMs": 14200,
+      "startChar": 194,
+      "endChar": 205
+    },
+    {
+      "startMs": 14200,
+      "endMs": 14880,
+      "startChar": 205,
+      "endChar": 215
+    },
+    {
+      "startMs": 14880,
+      "endMs": 15240,
+      "startChar": 215,
+      "endChar": 223
+    },
+    {
+      "startMs": 15240,
+      "endMs": 15800,
+      "startChar": 223,
+      "endChar": 225
+    },
+    {
+      "startMs": 15800,
+      "endMs": 15880,
+      "startChar": 225,
+      "endChar": 232
+    },
+    {
+      "startMs": 15880,
+      "endMs": 16840,
+      "startChar": 232,
+      "endChar": 241
+    },
+    {
+      "startMs": 16840,
+      "endMs": 17280,
+      "startChar": 241,
+      "endChar": 245
+    },
+    {
+      "startMs": 17280,
+      "endMs": 17720,
+      "startChar": 245,
+      "endChar": 250
+    },
+    {
+      "startMs": 17720,
+      "endMs": 18240,
+      "startChar": 250,
+      "endChar": 263
+    },
+    {
+      "startMs": 18240,
+      "endMs": 19320,
+      "startChar": 263,
+      "endChar": 269
+    },
+    {
+      "startMs": 19320,
+      "endMs": 19920,
+      "startChar": 269,
+      "endChar": 271
+    },
+    {
+      "startMs": 19920,
+      "endMs": 20360,
+      "startChar": 271,
+      "endChar": 275
+    },
+    {
+      "startMs": 20360,
+      "endMs": 20640,
+      "startChar": 275,
+      "endChar": 277
+    },
+    {
+      "startMs": 20640,
+      "endMs": 21000,
+      "startChar": 277,
+      "endChar": 282
+    },
+    {
+      "startMs": 21000,
+      "endMs": 21600,
+      "startChar": 282,
+      "endChar": 286
+    },
+    {
+      "startMs": 21600,
+      "endMs": 22000,
+      "startChar": 286,
+      "endChar": 292
+    },
+    {
+      "startMs": 22000,
+      "endMs": 22280,
+      "startChar": 292,
+      "endChar": 296
+    }
+  ]
+}

@@ -1,0 +1,302 @@
+{
+  "version": 1,
+  "externalId": "lab-24.eli5",
+  "text": "Even walking to the shared classroom table takes twenty-four ticks. If each student grabs four numbers in their left hand and four numbers in their right hand, they can multiply all sixteen pairs right in their hands — doing twice as much math for every trip to the table.",
+  "durationMs": 19400,
+  "cues": [
+    {
+      "startMs": 0,
+      "endMs": 75,
+      "startChar": 0,
+      "endChar": 5
+    },
+    {
+      "startMs": 75,
+      "endMs": 150,
+      "startChar": 5,
+      "endChar": 13
+    },
+    {
+      "startMs": 150,
+      "endMs": 1120,
+      "startChar": 13,
+      "endChar": 16
+    },
+    {
+      "startMs": 1120,
+      "endMs": 1195,
+      "startChar": 16,
+      "endChar": 20
+    },
+    {
+      "startMs": 1195,
+      "endMs": 1270,
+      "startChar": 20,
+      "endChar": 27
+    },
+    {
+      "startMs": 1270,
+      "endMs": 1800,
+      "startChar": 27,
+      "endChar": 37
+    },
+    {
+      "startMs": 1800,
+      "endMs": 2280,
+      "startChar": 37,
+      "endChar": 43
+    },
+    {
+      "startMs": 2280,
+      "endMs": 2760,
+      "startChar": 43,
+      "endChar": 49
+    },
+    {
+      "startMs": 2760,
+      "endMs": 3160,
+      "startChar": 49,
+      "endChar": 61
+    },
+    {
+      "startMs": 3160,
+      "endMs": 4240,
+      "startChar": 61,
+      "endChar": 68
+    },
+    {
+      "startMs": 4240,
+      "endMs": 4840,
+      "startChar": 68,
+      "endChar": 71
+    },
+    {
+      "startMs": 4840,
+      "endMs": 4915,
+      "startChar": 71,
+      "endChar": 76
+    },
+    {
+      "startMs": 4915,
+      "endMs": 4990,
+      "startChar": 76,
+      "endChar": 84
+    },
+    {
+      "startMs": 4990,
+      "endMs": 6280,
+      "startChar": 84,
+      "endChar": 90
+    },
+    {
+      "startMs": 6280,
+      "endMs": 6680,
+      "startChar": 90,
+      "endChar": 95
+    },
+    {
+      "startMs": 6680,
+      "endMs": 7000,
+      "startChar": 95,
+      "endChar": 103
+    },
+    {
+      "startMs": 7000,
+      "endMs": 7240,
+      "startChar": 103,
+      "endChar": 106
+    },
+    {
+      "startMs": 7240,
+      "endMs": 7480,
+      "startChar": 106,
+      "endChar": 112
+    },
+    {
+      "startMs": 7480,
+      "endMs": 7760,
+      "startChar": 112,
+      "endChar": 117
+    },
+    {
+      "startMs": 7760,
+      "endMs": 8040,
+      "startChar": 117,
+      "endChar": 122
+    },
+    {
+      "startMs": 8040,
+      "endMs": 8260,
+      "startChar": 122,
+      "endChar": 126
+    },
+    {
+      "startMs": 8260,
+      "endMs": 8480,
+      "startChar": 126,
+      "endChar": 131
+    },
+    {
+      "startMs": 8480,
+      "endMs": 9120,
+      "startChar": 131,
+      "endChar": 139
+    },
+    {
+      "startMs": 9120,
+      "endMs": 9320,
+      "startChar": 139,
+      "endChar": 142
+    },
+    {
+      "startMs": 9320,
+      "endMs": 9520,
+      "startChar": 142,
+      "endChar": 148
+    },
+    {
+      "startMs": 9520,
+      "endMs": 9800,
+      "startChar": 148,
+      "endChar": 154
+    },
+    {
+      "startMs": 9800,
+      "endMs": 10080,
+      "startChar": 154,
+      "endChar": 160
+    },
+    {
+      "startMs": 10080,
+      "endMs": 10280,
+      "startChar": 160,
+      "endChar": 165
+    },
+    {
+      "startMs": 10280,
+      "endMs": 10480,
+      "startChar": 165,
+      "endChar": 169
+    },
+    {
+      "startMs": 10480,
+      "endMs": 11160,
+      "startChar": 169,
+      "endChar": 178
+    },
+    {
+      "startMs": 11160,
+      "endMs": 11920,
+      "startChar": 178,
+      "endChar": 182
+    },
+    {
+      "startMs": 11920,
+      "endMs": 12360,
+      "startChar": 182,
+      "endChar": 190
+    },
+    {
+      "startMs": 12360,
+      "endMs": 13280,
+      "startChar": 190,
+      "endChar": 196
+    },
+    {
+      "startMs": 13280,
+      "endMs": 13840,
+      "startChar": 196,
+      "endChar": 202
+    },
+    {
+      "startMs": 13840,
+      "endMs": 14040,
+      "startChar": 202,
+      "endChar": 205
+    },
+    {
+      "startMs": 14040,
+      "endMs": 14240,
+      "startChar": 205,
+      "endChar": 211
+    },
+    {
+      "startMs": 14240,
+      "endMs": 14480,
+      "startChar": 211,
+      "endChar": 217
+    },
+    {
+      "startMs": 14480,
+      "endMs": 15040,
+      "startChar": 217,
+      "endChar": 219
+    },
+    {
+      "startMs": 15040,
+      "endMs": 15240,
+      "startChar": 219,
+      "endChar": 225
+    },
+    {
+      "startMs": 15240,
+      "endMs": 15720,
+      "startChar": 225,
+      "endChar": 231
+    },
+    {
+      "startMs": 15720,
+      "endMs": 16360,
+      "startChar": 231,
+      "endChar": 234
+    },
+    {
+      "startMs": 16360,
+      "endMs": 16560,
+      "startChar": 234,
+      "endChar": 239
+    },
+    {
+      "startMs": 16560,
+      "endMs": 16960,
+      "startChar": 239,
+      "endChar": 244
+    },
+    {
+      "startMs": 16960,
+      "endMs": 17480,
+      "startChar": 244,
+      "endChar": 248
+    },
+    {
+      "startMs": 17480,
+      "endMs": 17800,
+      "startChar": 248,
+      "endChar": 254
+    },
+    {
+      "startMs": 17800,
+      "endMs": 18200,
+      "startChar": 254,
+      "endChar": 259
+    },
+    {
+      "startMs": 18200,
+      "endMs": 18360,
+      "startChar": 259,
+      "endChar": 262
+    },
+    {
+      "startMs": 18360,
+      "endMs": 18520,
+      "startChar": 262,
+      "endChar": 266
+    },
+    {
+      "startMs": 18520,
+      "endMs": 18720,
+      "startChar": 266,
+      "endChar": 272
+    }
+  ]
+}

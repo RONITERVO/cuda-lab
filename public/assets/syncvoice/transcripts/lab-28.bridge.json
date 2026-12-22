@@ -1,0 +1,248 @@
+{
+  "version": 1,
+  "externalId": "lab-28.bridge",
+  "text": "Hardware atomicAdd locks and updates one memory location safely without losing counts, at the cost of serializing ties. Privatizing accumulators in shared memory — or across warp lanes first — turns a global HBM bottleneck into a tiny local merge.",
+  "durationMs": 19120,
+  "cues": [
+    {
+      "startMs": 0,
+      "endMs": 75,
+      "startChar": 0,
+      "endChar": 9
+    },
+    {
+      "startMs": 75,
+      "endMs": 150,
+      "startChar": 9,
+      "endChar": 19
+    },
+    {
+      "startMs": 150,
+      "endMs": 1680,
+      "startChar": 19,
+      "endChar": 25
+    },
+    {
+      "startMs": 1680,
+      "endMs": 2240,
+      "startChar": 25,
+      "endChar": 29
+    },
+    {
+      "startMs": 2240,
+      "endMs": 2520,
+      "startChar": 29,
+      "endChar": 37
+    },
+    {
+      "startMs": 2520,
+      "endMs": 3080,
+      "startChar": 37,
+      "endChar": 41
+    },
+    {
+      "startMs": 3080,
+      "endMs": 3440,
+      "startChar": 41,
+      "endChar": 48
+    },
+    {
+      "startMs": 3440,
+      "endMs": 3840,
+      "startChar": 48,
+      "endChar": 57
+    },
+    {
+      "startMs": 3840,
+      "endMs": 4520,
+      "startChar": 57,
+      "endChar": 64
+    },
+    {
+      "startMs": 4520,
+      "endMs": 5200,
+      "startChar": 64,
+      "endChar": 72
+    },
+    {
+      "startMs": 5200,
+      "endMs": 5640,
+      "startChar": 72,
+      "endChar": 79
+    },
+    {
+      "startMs": 5640,
+      "endMs": 5920,
+      "startChar": 79,
+      "endChar": 87
+    },
+    {
+      "startMs": 5920,
+      "endMs": 6160,
+      "startChar": 87,
+      "endChar": 90
+    },
+    {
+      "startMs": 6160,
+      "endMs": 6400,
+      "startChar": 90,
+      "endChar": 94
+    },
+    {
+      "startMs": 6400,
+      "endMs": 6920,
+      "startChar": 94,
+      "endChar": 99
+    },
+    {
+      "startMs": 6920,
+      "endMs": 7140,
+      "startChar": 99,
+      "endChar": 102
+    },
+    {
+      "startMs": 7140,
+      "endMs": 7360,
+      "startChar": 102,
+      "endChar": 114
+    },
+    {
+      "startMs": 7360,
+      "endMs": 8200,
+      "startChar": 114,
+      "endChar": 120
+    },
+    {
+      "startMs": 8200,
+      "endMs": 8720,
+      "startChar": 120,
+      "endChar": 132
+    },
+    {
+      "startMs": 8720,
+      "endMs": 8795,
+      "startChar": 132,
+      "endChar": 145
+    },
+    {
+      "startMs": 8795,
+      "endMs": 11080,
+      "startChar": 145,
+      "endChar": 148
+    },
+    {
+      "startMs": 11080,
+      "endMs": 11240,
+      "startChar": 148,
+      "endChar": 155
+    },
+    {
+      "startMs": 11240,
+      "endMs": 11640,
+      "startChar": 155,
+      "endChar": 162
+    },
+    {
+      "startMs": 11640,
+      "endMs": 12160,
+      "startChar": 162,
+      "endChar": 164
+    },
+    {
+      "startMs": 12160,
+      "endMs": 12320,
+      "startChar": 164,
+      "endChar": 167
+    },
+    {
+      "startMs": 12320,
+      "endMs": 12560,
+      "startChar": 167,
+      "endChar": 174
+    },
+    {
+      "startMs": 12560,
+      "endMs": 13040,
+      "startChar": 174,
+      "endChar": 179
+    },
+    {
+      "startMs": 13040,
+      "endMs": 13320,
+      "startChar": 179,
+      "endChar": 185
+    },
+    {
+      "startMs": 13320,
+      "endMs": 13760,
+      "startChar": 185,
+      "endChar": 191
+    },
+    {
+      "startMs": 13760,
+      "endMs": 14240,
+      "startChar": 191,
+      "endChar": 193
+    },
+    {
+      "startMs": 14240,
+      "endMs": 14315,
+      "startChar": 193,
+      "endChar": 199
+    },
+    {
+      "startMs": 14315,
+      "endMs": 14658,
+      "startChar": 199,
+      "endChar": 201
+    },
+    {
+      "startMs": 14658,
+      "endMs": 15000,
+      "startChar": 201,
+      "endChar": 208
+    },
+    {
+      "startMs": 15000,
+      "endMs": 15760,
+      "startChar": 208,
+      "endChar": 212
+    },
+    {
+      "startMs": 15760,
+      "endMs": 16440,
+      "startChar": 212,
+      "endChar": 223
+    },
+    {
+      "startMs": 16440,
+      "endMs": 17120,
+      "startChar": 223,
+      "endChar": 228
+    },
+    {
+      "startMs": 17120,
+      "endMs": 17380,
+      "startChar": 228,
+      "endChar": 230
+    },
+    {
+      "startMs": 17380,
+      "endMs": 17640,
+      "startChar": 230,
+      "endChar": 235
+    },
+    {
+      "startMs": 17640,
+      "endMs": 18120,
+      "startChar": 235,
+      "endChar": 241
+    },
+    {
+      "startMs": 18120,
+      "endMs": 18480,
+      "startChar": 241,
+      "endChar": 247
+    }
+  ]
+}

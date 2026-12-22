@@ -1,0 +1,266 @@
+{
+  "version": 1,
+  "externalId": "lab-34.s3.fix",
+  "text": "In the Target GPU bar at the top, select the Laptop 4060M with eight gigabytes of VRAM — where fourteen-gigabyte FP16 crashes out of memory — then enable INT4 4-bit with Fused In-Register Dequant ON to run smoothly past fifty tokens per second.",
+  "durationMs": 20680,
+  "cues": [
+    {
+      "startMs": 0,
+      "endMs": 75,
+      "startChar": 0,
+      "endChar": 3
+    },
+    {
+      "startMs": 75,
+      "endMs": 150,
+      "startChar": 3,
+      "endChar": 7
+    },
+    {
+      "startMs": 150,
+      "endMs": 225,
+      "startChar": 7,
+      "endChar": 14
+    },
+    {
+      "startMs": 225,
+      "endMs": 300,
+      "startChar": 14,
+      "endChar": 18
+    },
+    {
+      "startMs": 300,
+      "endMs": 1560,
+      "startChar": 18,
+      "endChar": 22
+    },
+    {
+      "startMs": 1560,
+      "endMs": 1720,
+      "startChar": 22,
+      "endChar": 25
+    },
+    {
+      "startMs": 1720,
+      "endMs": 1880,
+      "startChar": 25,
+      "endChar": 29
+    },
+    {
+      "startMs": 1880,
+      "endMs": 2080,
+      "startChar": 29,
+      "endChar": 34
+    },
+    {
+      "startMs": 2080,
+      "endMs": 2640,
+      "startChar": 34,
+      "endChar": 41
+    },
+    {
+      "startMs": 2640,
+      "endMs": 3360,
+      "startChar": 41,
+      "endChar": 45
+    },
+    {
+      "startMs": 3360,
+      "endMs": 3520,
+      "startChar": 45,
+      "endChar": 52
+    },
+    {
+      "startMs": 3520,
+      "endMs": 4200,
+      "startChar": 52,
+      "endChar": 58
+    },
+    {
+      "startMs": 4200,
+      "endMs": 5680,
+      "startChar": 58,
+      "endChar": 63
+    },
+    {
+      "startMs": 5680,
+      "endMs": 6000,
+      "startChar": 63,
+      "endChar": 69
+    },
+    {
+      "startMs": 6000,
+      "endMs": 6360,
+      "startChar": 69,
+      "endChar": 79
+    },
+    {
+      "startMs": 6360,
+      "endMs": 6560,
+      "startChar": 79,
+      "endChar": 82
+    },
+    {
+      "startMs": 6560,
+      "endMs": 6760,
+      "startChar": 82,
+      "endChar": 87
+    },
+    {
+      "startMs": 6760,
+      "endMs": 6960,
+      "startChar": 87,
+      "endChar": 89
+    },
+    {
+      "startMs": 6960,
+      "endMs": 7640,
+      "startChar": 89,
+      "endChar": 95
+    },
+    {
+      "startMs": 7640,
+      "endMs": 7760,
+      "startChar": 95,
+      "endChar": 113
+    },
+    {
+      "startMs": 7760,
+      "endMs": 9320,
+      "startChar": 113,
+      "endChar": 118
+    },
+    {
+      "startMs": 9320,
+      "endMs": 10400,
+      "startChar": 118,
+      "endChar": 126
+    },
+    {
+      "startMs": 10400,
+      "endMs": 10620,
+      "startChar": 126,
+      "endChar": 130
+    },
+    {
+      "startMs": 10620,
+      "endMs": 10840,
+      "startChar": 130,
+      "endChar": 133
+    },
+    {
+      "startMs": 10840,
+      "endMs": 10920,
+      "startChar": 133,
+      "endChar": 140
+    },
+    {
+      "startMs": 10920,
+      "endMs": 11000,
+      "startChar": 140,
+      "endChar": 142
+    },
+    {
+      "startMs": 11000,
+      "endMs": 11520,
+      "startChar": 142,
+      "endChar": 147
+    },
+    {
+      "startMs": 11520,
+      "endMs": 11600,
+      "startChar": 147,
+      "endChar": 154
+    },
+    {
+      "startMs": 11600,
+      "endMs": 12880,
+      "startChar": 154,
+      "endChar": 159
+    },
+    {
+      "startMs": 12880,
+      "endMs": 14320,
+      "startChar": 159,
+      "endChar": 165
+    },
+    {
+      "startMs": 14320,
+      "endMs": 14960,
+      "startChar": 165,
+      "endChar": 170
+    },
+    {
+      "startMs": 14960,
+      "endMs": 15280,
+      "startChar": 170,
+      "endChar": 176
+    },
+    {
+      "startMs": 15280,
+      "endMs": 15840,
+      "startChar": 176,
+      "endChar": 188
+    },
+    {
+      "startMs": 15840,
+      "endMs": 16640,
+      "startChar": 188,
+      "endChar": 196
+    },
+    {
+      "startMs": 16640,
+      "endMs": 17360,
+      "startChar": 196,
+      "endChar": 199
+    },
+    {
+      "startMs": 17360,
+      "endMs": 17560,
+      "startChar": 199,
+      "endChar": 202
+    },
+    {
+      "startMs": 17560,
+      "endMs": 17760,
+      "startChar": 202,
+      "endChar": 206
+    },
+    {
+      "startMs": 17760,
+      "endMs": 18360,
+      "startChar": 206,
+      "endChar": 215
+    },
+    {
+      "startMs": 18360,
+      "endMs": 18840,
+      "startChar": 215,
+      "endChar": 220
+    },
+    {
+      "startMs": 18840,
+      "endMs": 19240,
+      "startChar": 220,
+      "endChar": 226
+    },
+    {
+      "startMs": 19240,
+      "endMs": 19560,
+      "startChar": 226,
+      "endChar": 233
+    },
+    {
+      "startMs": 19560,
+      "endMs": 19760,
+      "startChar": 233,
+      "endChar": 237
+    },
+    {
+      "startMs": 19760,
+      "endMs": 19960,
+      "startChar": 237,
+      "endChar": 244
+    }
+  ]
+}

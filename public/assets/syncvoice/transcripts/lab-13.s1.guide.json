@@ -1,0 +1,266 @@
+{
+  "version": 1,
+  "externalId": "lab-13.s1.guide",
+  "text": "Right now thread I D dot X is walking down rows, forcing thirty-two separate memory trucks for thirty-two numbers. Tap the col equals tx Stride 1 button to walk across columns instead, and watch thirty-two red lines collapse into one clean green line.",
+  "durationMs": 20400,
+  "cues": [
+    {
+      "startMs": 0,
+      "endMs": 75,
+      "startChar": 0,
+      "endChar": 6
+    },
+    {
+      "startMs": 75,
+      "endMs": 150,
+      "startChar": 6,
+      "endChar": 10
+    },
+    {
+      "startMs": 150,
+      "endMs": 225,
+      "startChar": 10,
+      "endChar": 17
+    },
+    {
+      "startMs": 225,
+      "endMs": 1600,
+      "startChar": 17,
+      "endChar": 19
+    },
+    {
+      "startMs": 1600,
+      "endMs": 1840,
+      "startChar": 19,
+      "endChar": 21
+    },
+    {
+      "startMs": 1840,
+      "endMs": 2280,
+      "startChar": 21,
+      "endChar": 25
+    },
+    {
+      "startMs": 2280,
+      "endMs": 2680,
+      "startChar": 25,
+      "endChar": 27
+    },
+    {
+      "startMs": 2680,
+      "endMs": 3240,
+      "startChar": 27,
+      "endChar": 30
+    },
+    {
+      "startMs": 3240,
+      "endMs": 3600,
+      "startChar": 30,
+      "endChar": 38
+    },
+    {
+      "startMs": 3600,
+      "endMs": 4040,
+      "startChar": 38,
+      "endChar": 43
+    },
+    {
+      "startMs": 4040,
+      "endMs": 4320,
+      "startChar": 43,
+      "endChar": 49
+    },
+    {
+      "startMs": 4320,
+      "endMs": 4800,
+      "startChar": 49,
+      "endChar": 57
+    },
+    {
+      "startMs": 4800,
+      "endMs": 4875,
+      "startChar": 57,
+      "endChar": 68
+    },
+    {
+      "startMs": 4875,
+      "endMs": 6440,
+      "startChar": 68,
+      "endChar": 77
+    },
+    {
+      "startMs": 6440,
+      "endMs": 7080,
+      "startChar": 77,
+      "endChar": 84
+    },
+    {
+      "startMs": 7080,
+      "endMs": 7520,
+      "startChar": 84,
+      "endChar": 91
+    },
+    {
+      "startMs": 7520,
+      "endMs": 7960,
+      "startChar": 91,
+      "endChar": 95
+    },
+    {
+      "startMs": 7960,
+      "endMs": 8160,
+      "startChar": 95,
+      "endChar": 106
+    },
+    {
+      "startMs": 8160,
+      "endMs": 8760,
+      "startChar": 106,
+      "endChar": 115
+    },
+    {
+      "startMs": 8760,
+      "endMs": 9360,
+      "startChar": 115,
+      "endChar": 119
+    },
+    {
+      "startMs": 9360,
+      "endMs": 9435,
+      "startChar": 119,
+      "endChar": 123
+    },
+    {
+      "startMs": 9435,
+      "endMs": 9510,
+      "startChar": 123,
+      "endChar": 127
+    },
+    {
+      "startMs": 9510,
+      "endMs": 10520,
+      "startChar": 127,
+      "endChar": 134
+    },
+    {
+      "startMs": 10520,
+      "endMs": 11640,
+      "startChar": 134,
+      "endChar": 137
+    },
+    {
+      "startMs": 11640,
+      "endMs": 12120,
+      "startChar": 137,
+      "endChar": 144
+    },
+    {
+      "startMs": 12120,
+      "endMs": 12600,
+      "startChar": 144,
+      "endChar": 146
+    },
+    {
+      "startMs": 12600,
+      "endMs": 12840,
+      "startChar": 146,
+      "endChar": 153
+    },
+    {
+      "startMs": 12840,
+      "endMs": 13080,
+      "startChar": 153,
+      "endChar": 156
+    },
+    {
+      "startMs": 13080,
+      "endMs": 13320,
+      "startChar": 156,
+      "endChar": 161
+    },
+    {
+      "startMs": 13320,
+      "endMs": 13760,
+      "startChar": 161,
+      "endChar": 168
+    },
+    {
+      "startMs": 13760,
+      "endMs": 14200,
+      "startChar": 168,
+      "endChar": 176
+    },
+    {
+      "startMs": 14200,
+      "endMs": 14640,
+      "startChar": 176,
+      "endChar": 185
+    },
+    {
+      "startMs": 14640,
+      "endMs": 15200,
+      "startChar": 185,
+      "endChar": 189
+    },
+    {
+      "startMs": 15200,
+      "endMs": 15760,
+      "startChar": 189,
+      "endChar": 195
+    },
+    {
+      "startMs": 15760,
+      "endMs": 16120,
+      "startChar": 195,
+      "endChar": 206
+    },
+    {
+      "startMs": 16120,
+      "endMs": 16920,
+      "startChar": 206,
+      "endChar": 210
+    },
+    {
+      "startMs": 16920,
+      "endMs": 17200,
+      "startChar": 210,
+      "endChar": 216
+    },
+    {
+      "startMs": 17200,
+      "endMs": 17680,
+      "startChar": 216,
+      "endChar": 225
+    },
+    {
+      "startMs": 17680,
+      "endMs": 18240,
+      "startChar": 225,
+      "endChar": 230
+    },
+    {
+      "startMs": 18240,
+      "endMs": 18640,
+      "startChar": 230,
+      "endChar": 234
+    },
+    {
+      "startMs": 18640,
+      "endMs": 19040,
+      "startChar": 234,
+      "endChar": 240
+    },
+    {
+      "startMs": 19040,
+      "endMs": 19520,
+      "startChar": 240,
+      "endChar": 246
+    },
+    {
+      "startMs": 19520,
+      "endMs": 19800,
+      "startChar": 246,
+      "endChar": 251
+    }
+  ]
+}

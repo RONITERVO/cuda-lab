@@ -1,4 +1,4 @@
-const CACHE_NAME = 'cuda-lab-offline-v2';
+const CACHE_NAME = 'cuda-lab-offline-v3';
 
 self.addEventListener('install', (event) => {
   self.skipWaiting();
@@ -30,6 +30,8 @@ self.addEventListener('fetch', (event) => {
         }
         return res;
       })
-      .catch(() => caches.match(req).then((cached) => cached || caches.match('./index.html')))
+      .catch(() =>
+        caches.match(req).then((cached) => cached || (req.mode === 'navigate' ? caches.match('./index.html') : Response.error()))
+      )
   );
 });

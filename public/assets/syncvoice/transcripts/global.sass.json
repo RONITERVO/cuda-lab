@@ -1,0 +1,284 @@
+{
+  "version": 1,
+  "externalId": "global.sass",
+  "text": "CUDA C plus plus is the recipe we write for humans, while SASS is the exact list of tiny robot movements the GPU chip actually performs. Tap any SASS line to see which part of the chip runs it and how many clock ticks it costs.",
+  "durationMs": 16680,
+  "cues": [
+    {
+      "startMs": 0,
+      "endMs": 75,
+      "startChar": 0,
+      "endChar": 5
+    },
+    {
+      "startMs": 75,
+      "endMs": 150,
+      "startChar": 5,
+      "endChar": 7
+    },
+    {
+      "startMs": 150,
+      "endMs": 225,
+      "startChar": 7,
+      "endChar": 12
+    },
+    {
+      "startMs": 225,
+      "endMs": 1120,
+      "startChar": 12,
+      "endChar": 17
+    },
+    {
+      "startMs": 1120,
+      "endMs": 1600,
+      "startChar": 17,
+      "endChar": 20
+    },
+    {
+      "startMs": 1600,
+      "endMs": 1880,
+      "startChar": 20,
+      "endChar": 24
+    },
+    {
+      "startMs": 1880,
+      "endMs": 2080,
+      "startChar": 24,
+      "endChar": 31
+    },
+    {
+      "startMs": 2080,
+      "endMs": 2320,
+      "startChar": 31,
+      "endChar": 34
+    },
+    {
+      "startMs": 2320,
+      "endMs": 2560,
+      "startChar": 34,
+      "endChar": 40
+    },
+    {
+      "startMs": 2560,
+      "endMs": 2760,
+      "startChar": 40,
+      "endChar": 44
+    },
+    {
+      "startMs": 2760,
+      "endMs": 2960,
+      "startChar": 44,
+      "endChar": 52
+    },
+    {
+      "startMs": 2960,
+      "endMs": 3640,
+      "startChar": 52,
+      "endChar": 58
+    },
+    {
+      "startMs": 3640,
+      "endMs": 3715,
+      "startChar": 58,
+      "endChar": 63
+    },
+    {
+      "startMs": 3715,
+      "endMs": 4800,
+      "startChar": 63,
+      "endChar": 66
+    },
+    {
+      "startMs": 4800,
+      "endMs": 5040,
+      "startChar": 66,
+      "endChar": 70
+    },
+    {
+      "startMs": 5040,
+      "endMs": 5280,
+      "startChar": 70,
+      "endChar": 76
+    },
+    {
+      "startMs": 5280,
+      "endMs": 6080,
+      "startChar": 76,
+      "endChar": 81
+    },
+    {
+      "startMs": 6080,
+      "endMs": 6440,
+      "startChar": 81,
+      "endChar": 84
+    },
+    {
+      "startMs": 6440,
+      "endMs": 6640,
+      "startChar": 84,
+      "endChar": 89
+    },
+    {
+      "startMs": 6640,
+      "endMs": 7160,
+      "startChar": 89,
+      "endChar": 95
+    },
+    {
+      "startMs": 7160,
+      "endMs": 7640,
+      "startChar": 95,
+      "endChar": 105
+    },
+    {
+      "startMs": 7640,
+      "endMs": 7920,
+      "startChar": 105,
+      "endChar": 109
+    },
+    {
+      "startMs": 7920,
+      "endMs": 8200,
+      "startChar": 109,
+      "endChar": 113
+    },
+    {
+      "startMs": 8200,
+      "endMs": 9040,
+      "startChar": 113,
+      "endChar": 118
+    },
+    {
+      "startMs": 9040,
+      "endMs": 9480,
+      "startChar": 118,
+      "endChar": 127
+    },
+    {
+      "startMs": 9480,
+      "endMs": 9920,
+      "startChar": 127,
+      "endChar": 137
+    },
+    {
+      "startMs": 9920,
+      "endMs": 10520,
+      "startChar": 137,
+      "endChar": 141
+    },
+    {
+      "startMs": 10520,
+      "endMs": 10600,
+      "startChar": 141,
+      "endChar": 145
+    },
+    {
+      "startMs": 10600,
+      "endMs": 11840,
+      "startChar": 145,
+      "endChar": 150
+    },
+    {
+      "startMs": 11840,
+      "endMs": 12200,
+      "startChar": 150,
+      "endChar": 155
+    },
+    {
+      "startMs": 12200,
+      "endMs": 12340,
+      "startChar": 155,
+      "endChar": 158
+    },
+    {
+      "startMs": 12340,
+      "endMs": 12480,
+      "startChar": 158,
+      "endChar": 162
+    },
+    {
+      "startMs": 12480,
+      "endMs": 12880,
+      "startChar": 162,
+      "endChar": 168
+    },
+    {
+      "startMs": 12880,
+      "endMs": 13160,
+      "startChar": 168,
+      "endChar": 173
+    },
+    {
+      "startMs": 13160,
+      "endMs": 13280,
+      "startChar": 173,
+      "endChar": 176
+    },
+    {
+      "startMs": 13280,
+      "endMs": 13400,
+      "startChar": 176,
+      "endChar": 180
+    },
+    {
+      "startMs": 13400,
+      "endMs": 13600,
+      "startChar": 180,
+      "endChar": 185
+    },
+    {
+      "startMs": 13600,
+      "endMs": 13920,
+      "startChar": 185,
+      "endChar": 190
+    },
+    {
+      "startMs": 13920,
+      "endMs": 14160,
+      "startChar": 190,
+      "endChar": 193
+    },
+    {
+      "startMs": 14160,
+      "endMs": 14400,
+      "startChar": 193,
+      "endChar": 197
+    },
+    {
+      "startMs": 14400,
+      "endMs": 14620,
+      "startChar": 197,
+      "endChar": 201
+    },
+    {
+      "startMs": 14620,
+      "endMs": 14840,
+      "startChar": 201,
+      "endChar": 206
+    },
+    {
+      "startMs": 14840,
+      "endMs": 15320,
+      "startChar": 206,
+      "endChar": 212
+    },
+    {
+      "startMs": 15320,
+      "endMs": 15560,
+      "startChar": 212,
+      "endChar": 218
+    },
+    {
+      "startMs": 15560,
+      "endMs": 15700,
+      "startChar": 218,
+      "endChar": 221
+    },
+    {
+      "startMs": 15700,
+      "endMs": 15840,
+      "startChar": 221,
+      "endChar": 227
+    }
+  ]
+}

@@ -1,0 +1,218 @@
+{
+  "version": 1,
+  "externalId": "lab-26.aha",
+  "text": "Measure throughput, never occupancy alone — fifty percent occupancy with strong register reuse beats a crowded SM with zero reuse. Next, let us fold a thousand numbers into one sum using a morphing tournament tree.",
+  "durationMs": 18280,
+  "cues": [
+    {
+      "startMs": 0,
+      "endMs": 75,
+      "startChar": 0,
+      "endChar": 8
+    },
+    {
+      "startMs": 75,
+      "endMs": 150,
+      "startChar": 8,
+      "endChar": 20
+    },
+    {
+      "startMs": 150,
+      "endMs": 1440,
+      "startChar": 20,
+      "endChar": 26
+    },
+    {
+      "startMs": 1440,
+      "endMs": 2280,
+      "startChar": 26,
+      "endChar": 36
+    },
+    {
+      "startMs": 2280,
+      "endMs": 2960,
+      "startChar": 36,
+      "endChar": 42
+    },
+    {
+      "startMs": 2960,
+      "endMs": 3520,
+      "startChar": 42,
+      "endChar": 44
+    },
+    {
+      "startMs": 3520,
+      "endMs": 3595,
+      "startChar": 44,
+      "endChar": 50
+    },
+    {
+      "startMs": 3595,
+      "endMs": 3680,
+      "startChar": 50,
+      "endChar": 58
+    },
+    {
+      "startMs": 3680,
+      "endMs": 4360,
+      "startChar": 58,
+      "endChar": 68
+    },
+    {
+      "startMs": 4360,
+      "endMs": 5600,
+      "startChar": 68,
+      "endChar": 73
+    },
+    {
+      "startMs": 5600,
+      "endMs": 5880,
+      "startChar": 73,
+      "endChar": 80
+    },
+    {
+      "startMs": 5880,
+      "endMs": 6480,
+      "startChar": 80,
+      "endChar": 89
+    },
+    {
+      "startMs": 6480,
+      "endMs": 6960,
+      "startChar": 89,
+      "endChar": 95
+    },
+    {
+      "startMs": 6960,
+      "endMs": 7480,
+      "startChar": 95,
+      "endChar": 101
+    },
+    {
+      "startMs": 7480,
+      "endMs": 7860,
+      "startChar": 101,
+      "endChar": 103
+    },
+    {
+      "startMs": 7860,
+      "endMs": 8240,
+      "startChar": 103,
+      "endChar": 111
+    },
+    {
+      "startMs": 8240,
+      "endMs": 8960,
+      "startChar": 111,
+      "endChar": 114
+    },
+    {
+      "startMs": 8960,
+      "endMs": 9520,
+      "startChar": 114,
+      "endChar": 119
+    },
+    {
+      "startMs": 9520,
+      "endMs": 9840,
+      "startChar": 119,
+      "endChar": 124
+    },
+    {
+      "startMs": 9840,
+      "endMs": 10280,
+      "startChar": 124,
+      "endChar": 131
+    },
+    {
+      "startMs": 10280,
+      "endMs": 10880,
+      "startChar": 131,
+      "endChar": 137
+    },
+    {
+      "startMs": 10880,
+      "endMs": 10955,
+      "startChar": 137,
+      "endChar": 141
+    },
+    {
+      "startMs": 10955,
+      "endMs": 12160,
+      "startChar": 141,
+      "endChar": 144
+    },
+    {
+      "startMs": 12160,
+      "endMs": 12640,
+      "startChar": 144,
+      "endChar": 149
+    },
+    {
+      "startMs": 12640,
+      "endMs": 12860,
+      "startChar": 149,
+      "endChar": 151
+    },
+    {
+      "startMs": 12860,
+      "endMs": 13080,
+      "startChar": 151,
+      "endChar": 160
+    },
+    {
+      "startMs": 13080,
+      "endMs": 13920,
+      "startChar": 160,
+      "endChar": 168
+    },
+    {
+      "startMs": 13920,
+      "endMs": 14480,
+      "startChar": 168,
+      "endChar": 173
+    },
+    {
+      "startMs": 14480,
+      "endMs": 15000,
+      "startChar": 173,
+      "endChar": 177
+    },
+    {
+      "startMs": 15000,
+      "endMs": 15320,
+      "startChar": 177,
+      "endChar": 181
+    },
+    {
+      "startMs": 15320,
+      "endMs": 16000,
+      "startChar": 181,
+      "endChar": 187
+    },
+    {
+      "startMs": 16000,
+      "endMs": 16280,
+      "startChar": 187,
+      "endChar": 189
+    },
+    {
+      "startMs": 16280,
+      "endMs": 16560,
+      "startChar": 189,
+      "endChar": 198
+    },
+    {
+      "startMs": 16560,
+      "endMs": 17240,
+      "startChar": 198,
+      "endChar": 209
+    },
+    {
+      "startMs": 17240,
+      "endMs": 17680,
+      "startChar": 209,
+      "endChar": 214
+    }
+  ]
+}

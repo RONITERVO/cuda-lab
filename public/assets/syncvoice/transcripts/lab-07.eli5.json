@@ -1,0 +1,278 @@
+{
+  "version": 1,
+  "externalId": "lab-07.eli5",
+  "text": "Suppose eight apple pickers arrive at an orchard with twenty-eight trees. Instead of going home after picking trees zero through seven, all eight take one big eight-tree step forward together to pick trees eight through fifteen, sweeping in neat waves until every tree is picked.",
+  "durationMs": 18920,
+  "cues": [
+    {
+      "startMs": 0,
+      "endMs": 75,
+      "startChar": 0,
+      "endChar": 8
+    },
+    {
+      "startMs": 75,
+      "endMs": 150,
+      "startChar": 8,
+      "endChar": 14
+    },
+    {
+      "startMs": 150,
+      "endMs": 1080,
+      "startChar": 14,
+      "endChar": 20
+    },
+    {
+      "startMs": 1080,
+      "endMs": 1400,
+      "startChar": 20,
+      "endChar": 28
+    },
+    {
+      "startMs": 1400,
+      "endMs": 1840,
+      "startChar": 28,
+      "endChar": 35
+    },
+    {
+      "startMs": 1840,
+      "endMs": 2040,
+      "startChar": 35,
+      "endChar": 38
+    },
+    {
+      "startMs": 2040,
+      "endMs": 2240,
+      "startChar": 38,
+      "endChar": 41
+    },
+    {
+      "startMs": 2240,
+      "endMs": 2480,
+      "startChar": 41,
+      "endChar": 49
+    },
+    {
+      "startMs": 2480,
+      "endMs": 2960,
+      "startChar": 49,
+      "endChar": 54
+    },
+    {
+      "startMs": 2960,
+      "endMs": 3200,
+      "startChar": 54,
+      "endChar": 67
+    },
+    {
+      "startMs": 3200,
+      "endMs": 3760,
+      "startChar": 67,
+      "endChar": 74
+    },
+    {
+      "startMs": 3760,
+      "endMs": 4240,
+      "startChar": 74,
+      "endChar": 82
+    },
+    {
+      "startMs": 4240,
+      "endMs": 4315,
+      "startChar": 82,
+      "endChar": 85
+    },
+    {
+      "startMs": 4315,
+      "endMs": 4400,
+      "startChar": 85,
+      "endChar": 91
+    },
+    {
+      "startMs": 4400,
+      "endMs": 5480,
+      "startChar": 91,
+      "endChar": 96
+    },
+    {
+      "startMs": 5480,
+      "endMs": 5920,
+      "startChar": 96,
+      "endChar": 102
+    },
+    {
+      "startMs": 5920,
+      "endMs": 6240,
+      "startChar": 102,
+      "endChar": 110
+    },
+    {
+      "startMs": 6240,
+      "endMs": 6600,
+      "startChar": 110,
+      "endChar": 116
+    },
+    {
+      "startMs": 6600,
+      "endMs": 7040,
+      "startChar": 116,
+      "endChar": 121
+    },
+    {
+      "startMs": 7040,
+      "endMs": 7440,
+      "startChar": 121,
+      "endChar": 129
+    },
+    {
+      "startMs": 7440,
+      "endMs": 7680,
+      "startChar": 129,
+      "endChar": 136
+    },
+    {
+      "startMs": 7680,
+      "endMs": 7940,
+      "startChar": 136,
+      "endChar": 140
+    },
+    {
+      "startMs": 7940,
+      "endMs": 8200,
+      "startChar": 140,
+      "endChar": 146
+    },
+    {
+      "startMs": 8200,
+      "endMs": 9120,
+      "startChar": 146,
+      "endChar": 151
+    },
+    {
+      "startMs": 9120,
+      "endMs": 9480,
+      "startChar": 151,
+      "endChar": 155
+    },
+    {
+      "startMs": 9480,
+      "endMs": 9960,
+      "startChar": 155,
+      "endChar": 159
+    },
+    {
+      "startMs": 9960,
+      "endMs": 10560,
+      "startChar": 159,
+      "endChar": 170
+    },
+    {
+      "startMs": 10560,
+      "endMs": 11160,
+      "startChar": 170,
+      "endChar": 175
+    },
+    {
+      "startMs": 11160,
+      "endMs": 11520,
+      "startChar": 175,
+      "endChar": 183
+    },
+    {
+      "startMs": 11520,
+      "endMs": 11920,
+      "startChar": 183,
+      "endChar": 192
+    },
+    {
+      "startMs": 11920,
+      "endMs": 12200,
+      "startChar": 192,
+      "endChar": 195
+    },
+    {
+      "startMs": 12200,
+      "endMs": 12480,
+      "startChar": 195,
+      "endChar": 200
+    },
+    {
+      "startMs": 12480,
+      "endMs": 13000,
+      "startChar": 200,
+      "endChar": 206
+    },
+    {
+      "startMs": 13000,
+      "endMs": 13440,
+      "startChar": 206,
+      "endChar": 212
+    },
+    {
+      "startMs": 13440,
+      "endMs": 13840,
+      "startChar": 212,
+      "endChar": 220
+    },
+    {
+      "startMs": 13840,
+      "endMs": 14160,
+      "startChar": 220,
+      "endChar": 229
+    },
+    {
+      "startMs": 14160,
+      "endMs": 14800,
+      "startChar": 229,
+      "endChar": 238
+    },
+    {
+      "startMs": 14800,
+      "endMs": 14880,
+      "startChar": 238,
+      "endChar": 241
+    },
+    {
+      "startMs": 14880,
+      "endMs": 15840,
+      "startChar": 241,
+      "endChar": 246
+    },
+    {
+      "startMs": 15840,
+      "endMs": 16240,
+      "startChar": 246,
+      "endChar": 252
+    },
+    {
+      "startMs": 16240,
+      "endMs": 16800,
+      "startChar": 252,
+      "endChar": 258
+    },
+    {
+      "startMs": 16800,
+      "endMs": 17240,
+      "startChar": 258,
+      "endChar": 264
+    },
+    {
+      "startMs": 17240,
+      "endMs": 17720,
+      "startChar": 264,
+      "endChar": 269
+    },
+    {
+      "startMs": 17720,
+      "endMs": 18080,
+      "startChar": 269,
+      "endChar": 272
+    },
+    {
+      "startMs": 18080,
+      "endMs": 18320,
+      "startChar": 272,
+      "endChar": 279
+    }
+  ]
+}

@@ -1,0 +1,296 @@
+{
+  "version": 1,
+  "externalId": "lab-17.s2.trap",
+  "text": "Now slide the branch threshold up to thirty-two so all thirty-two threads happen to enter the if-block. The freeze disappears — which is why this bug is so sneaky in real life: every full interior block passes, and then the very last odd-sized edge block hangs your GPU.",
+  "durationMs": 19840,
+  "cues": [
+    {
+      "startMs": 0,
+      "endMs": 75,
+      "startChar": 0,
+      "endChar": 4
+    },
+    {
+      "startMs": 75,
+      "endMs": 150,
+      "startChar": 4,
+      "endChar": 10
+    },
+    {
+      "startMs": 150,
+      "endMs": 575,
+      "startChar": 10,
+      "endChar": 14
+    },
+    {
+      "startMs": 575,
+      "endMs": 1000,
+      "startChar": 14,
+      "endChar": 21
+    },
+    {
+      "startMs": 1000,
+      "endMs": 1480,
+      "startChar": 21,
+      "endChar": 31
+    },
+    {
+      "startMs": 1480,
+      "endMs": 2120,
+      "startChar": 31,
+      "endChar": 34
+    },
+    {
+      "startMs": 2120,
+      "endMs": 2360,
+      "startChar": 34,
+      "endChar": 37
+    },
+    {
+      "startMs": 2360,
+      "endMs": 2720,
+      "startChar": 37,
+      "endChar": 48
+    },
+    {
+      "startMs": 2720,
+      "endMs": 3480,
+      "startChar": 48,
+      "endChar": 51
+    },
+    {
+      "startMs": 3480,
+      "endMs": 3560,
+      "startChar": 51,
+      "endChar": 55
+    },
+    {
+      "startMs": 3560,
+      "endMs": 4280,
+      "startChar": 55,
+      "endChar": 66
+    },
+    {
+      "startMs": 4280,
+      "endMs": 4840,
+      "startChar": 66,
+      "endChar": 74
+    },
+    {
+      "startMs": 4840,
+      "endMs": 5280,
+      "startChar": 74,
+      "endChar": 81
+    },
+    {
+      "startMs": 5280,
+      "endMs": 5640,
+      "startChar": 81,
+      "endChar": 84
+    },
+    {
+      "startMs": 5640,
+      "endMs": 5960,
+      "startChar": 84,
+      "endChar": 90
+    },
+    {
+      "startMs": 5960,
+      "endMs": 6360,
+      "startChar": 90,
+      "endChar": 94
+    },
+    {
+      "startMs": 6360,
+      "endMs": 6600,
+      "startChar": 94,
+      "endChar": 104
+    },
+    {
+      "startMs": 6600,
+      "endMs": 6900,
+      "startChar": 104,
+      "endChar": 108
+    },
+    {
+      "startMs": 6900,
+      "endMs": 7200,
+      "startChar": 108,
+      "endChar": 115
+    },
+    {
+      "startMs": 7200,
+      "endMs": 7275,
+      "startChar": 115,
+      "endChar": 126
+    },
+    {
+      "startMs": 7275,
+      "endMs": 8158,
+      "startChar": 126,
+      "endChar": 128
+    },
+    {
+      "startMs": 8158,
+      "endMs": 9040,
+      "startChar": 128,
+      "endChar": 134
+    },
+    {
+      "startMs": 9040,
+      "endMs": 9300,
+      "startChar": 134,
+      "endChar": 137
+    },
+    {
+      "startMs": 9300,
+      "endMs": 9560,
+      "startChar": 137,
+      "endChar": 141
+    },
+    {
+      "startMs": 9560,
+      "endMs": 10000,
+      "startChar": 141,
+      "endChar": 146
+    },
+    {
+      "startMs": 10000,
+      "endMs": 10280,
+      "startChar": 146,
+      "endChar": 150
+    },
+    {
+      "startMs": 10280,
+      "endMs": 10420,
+      "startChar": 150,
+      "endChar": 153
+    },
+    {
+      "startMs": 10420,
+      "endMs": 10560,
+      "startChar": 153,
+      "endChar": 156
+    },
+    {
+      "startMs": 10560,
+      "endMs": 11000,
+      "startChar": 156,
+      "endChar": 163
+    },
+    {
+      "startMs": 11000,
+      "endMs": 11280,
+      "startChar": 163,
+      "endChar": 166
+    },
+    {
+      "startMs": 11280,
+      "endMs": 11560,
+      "startChar": 166,
+      "endChar": 171
+    },
+    {
+      "startMs": 11560,
+      "endMs": 11920,
+      "startChar": 171,
+      "endChar": 177
+    },
+    {
+      "startMs": 11920,
+      "endMs": 12360,
+      "startChar": 177,
+      "endChar": 183
+    },
+    {
+      "startMs": 12360,
+      "endMs": 13120,
+      "startChar": 183,
+      "endChar": 188
+    },
+    {
+      "startMs": 13120,
+      "endMs": 13520,
+      "startChar": 188,
+      "endChar": 197
+    },
+    {
+      "startMs": 13520,
+      "endMs": 14120,
+      "startChar": 197,
+      "endChar": 203
+    },
+    {
+      "startMs": 14120,
+      "endMs": 14440,
+      "startChar": 203,
+      "endChar": 211
+    },
+    {
+      "startMs": 14440,
+      "endMs": 14740,
+      "startChar": 211,
+      "endChar": 215
+    },
+    {
+      "startMs": 14740,
+      "endMs": 15040,
+      "startChar": 215,
+      "endChar": 220
+    },
+    {
+      "startMs": 15040,
+      "endMs": 15400,
+      "startChar": 220,
+      "endChar": 224
+    },
+    {
+      "startMs": 15400,
+      "endMs": 15760,
+      "startChar": 224,
+      "endChar": 229
+    },
+    {
+      "startMs": 15760,
+      "endMs": 16360,
+      "startChar": 229,
+      "endChar": 234
+    },
+    {
+      "startMs": 16360,
+      "endMs": 16920,
+      "startChar": 234,
+      "endChar": 244
+    },
+    {
+      "startMs": 16920,
+      "endMs": 17640,
+      "startChar": 244,
+      "endChar": 249
+    },
+    {
+      "startMs": 17640,
+      "endMs": 17880,
+      "startChar": 249,
+      "endChar": 255
+    },
+    {
+      "startMs": 17880,
+      "endMs": 18280,
+      "startChar": 255,
+      "endChar": 261
+    },
+    {
+      "startMs": 18280,
+      "endMs": 18720,
+      "startChar": 261,
+      "endChar": 266
+    },
+    {
+      "startMs": 18720,
+      "endMs": 18920,
+      "startChar": 266,
+      "endChar": 270
+    }
+  ]
+}

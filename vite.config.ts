@@ -17,6 +17,9 @@ export default defineConfig({
           if (id.includes('/src/sim/') || id.includes('/src/backend/')) {
             return 'gpu-sim';
           }
+          if (id.includes('/src/copilot/')) {
+            return 'copilot';
+          }
           const modMatch = id.match(/\/src\/labs\/(m[1-9])\//);
           if (modMatch) {
             return `labs-${modMatch[1]}`;

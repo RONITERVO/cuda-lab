@@ -1,0 +1,176 @@
+{
+  "version": 1,
+  "externalId": "lab-31.s1.guide",
+  "text": "Look at the Single-Buffer conveyor timeline right now: every gold compute block has to wait through a red load gap before it can start. Inspect those alternating gaps.",
+  "durationMs": 11720,
+  "cues": [
+    {
+      "startMs": 0,
+      "endMs": 75,
+      "startChar": 0,
+      "endChar": 5
+    },
+    {
+      "startMs": 75,
+      "endMs": 150,
+      "startChar": 5,
+      "endChar": 8
+    },
+    {
+      "startMs": 150,
+      "endMs": 225,
+      "startChar": 8,
+      "endChar": 12
+    },
+    {
+      "startMs": 225,
+      "endMs": 300,
+      "startChar": 12,
+      "endChar": 26
+    },
+    {
+      "startMs": 300,
+      "endMs": 1720,
+      "startChar": 26,
+      "endChar": 35
+    },
+    {
+      "startMs": 1720,
+      "endMs": 2200,
+      "startChar": 35,
+      "endChar": 44
+    },
+    {
+      "startMs": 2200,
+      "endMs": 2680,
+      "startChar": 44,
+      "endChar": 50
+    },
+    {
+      "startMs": 2680,
+      "endMs": 2880,
+      "startChar": 50,
+      "endChar": 55
+    },
+    {
+      "startMs": 2880,
+      "endMs": 3200,
+      "startChar": 55,
+      "endChar": 61
+    },
+    {
+      "startMs": 3200,
+      "endMs": 3280,
+      "startChar": 61,
+      "endChar": 66
+    },
+    {
+      "startMs": 3280,
+      "endMs": 4520,
+      "startChar": 66,
+      "endChar": 74
+    },
+    {
+      "startMs": 4520,
+      "endMs": 4920,
+      "startChar": 74,
+      "endChar": 80
+    },
+    {
+      "startMs": 4920,
+      "endMs": 5360,
+      "startChar": 80,
+      "endChar": 84
+    },
+    {
+      "startMs": 5360,
+      "endMs": 5760,
+      "startChar": 84,
+      "endChar": 87
+    },
+    {
+      "startMs": 5760,
+      "endMs": 5960,
+      "startChar": 87,
+      "endChar": 92
+    },
+    {
+      "startMs": 5960,
+      "endMs": 6480,
+      "startChar": 92,
+      "endChar": 100
+    },
+    {
+      "startMs": 6480,
+      "endMs": 6620,
+      "startChar": 100,
+      "endChar": 102
+    },
+    {
+      "startMs": 6620,
+      "endMs": 6760,
+      "startChar": 102,
+      "endChar": 106
+    },
+    {
+      "startMs": 6760,
+      "endMs": 7480,
+      "startChar": 106,
+      "endChar": 111
+    },
+    {
+      "startMs": 7480,
+      "endMs": 7880,
+      "startChar": 111,
+      "endChar": 115
+    },
+    {
+      "startMs": 7880,
+      "endMs": 8240,
+      "startChar": 115,
+      "endChar": 122
+    },
+    {
+      "startMs": 8240,
+      "endMs": 8380,
+      "startChar": 122,
+      "endChar": 125
+    },
+    {
+      "startMs": 8380,
+      "endMs": 8520,
+      "startChar": 125,
+      "endChar": 129
+    },
+    {
+      "startMs": 8520,
+      "endMs": 8760,
+      "startChar": 129,
+      "endChar": 136
+    },
+    {
+      "startMs": 8760,
+      "endMs": 9280,
+      "startChar": 136,
+      "endChar": 144
+    },
+    {
+      "startMs": 9280,
+      "endMs": 10200,
+      "startChar": 144,
+      "endChar": 150
+    },
+    {
+      "startMs": 10200,
+      "endMs": 10440,
+      "startChar": 150,
+      "endChar": 162
+    },
+    {
+      "startMs": 10440,
+      "endMs": 11040,
+      "startChar": 162,
+      "endChar": 167
+    }
+  ]
+}

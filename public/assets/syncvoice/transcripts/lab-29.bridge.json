@@ -1,0 +1,218 @@
+{
+  "version": 1,
+  "externalId": "lab-29.bridge",
+  "text": "Modern NVIDIA GPUs contain dedicated DMA copy engines completely separate from the SM math cores. Pairing multiple CUDA streams with page-locked cudaMallocHost buffers keeps PCIe wires and math silicon busy at the exact same time.",
+  "durationMs": 17400,
+  "cues": [
+    {
+      "startMs": 0,
+      "endMs": 75,
+      "startChar": 0,
+      "endChar": 7
+    },
+    {
+      "startMs": 75,
+      "endMs": 150,
+      "startChar": 7,
+      "endChar": 14
+    },
+    {
+      "startMs": 150,
+      "endMs": 1120,
+      "startChar": 14,
+      "endChar": 19
+    },
+    {
+      "startMs": 1120,
+      "endMs": 1880,
+      "startChar": 19,
+      "endChar": 27
+    },
+    {
+      "startMs": 1880,
+      "endMs": 2480,
+      "startChar": 27,
+      "endChar": 37
+    },
+    {
+      "startMs": 2480,
+      "endMs": 3240,
+      "startChar": 37,
+      "endChar": 41
+    },
+    {
+      "startMs": 3240,
+      "endMs": 3800,
+      "startChar": 41,
+      "endChar": 46
+    },
+    {
+      "startMs": 3800,
+      "endMs": 4200,
+      "startChar": 46,
+      "endChar": 54
+    },
+    {
+      "startMs": 4200,
+      "endMs": 4760,
+      "startChar": 54,
+      "endChar": 65
+    },
+    {
+      "startMs": 4760,
+      "endMs": 5440,
+      "startChar": 65,
+      "endChar": 74
+    },
+    {
+      "startMs": 5440,
+      "endMs": 5920,
+      "startChar": 74,
+      "endChar": 79
+    },
+    {
+      "startMs": 5920,
+      "endMs": 6000,
+      "startChar": 79,
+      "endChar": 83
+    },
+    {
+      "startMs": 6000,
+      "endMs": 6080,
+      "startChar": 83,
+      "endChar": 86
+    },
+    {
+      "startMs": 6080,
+      "endMs": 6560,
+      "startChar": 86,
+      "endChar": 91
+    },
+    {
+      "startMs": 6560,
+      "endMs": 6800,
+      "startChar": 91,
+      "endChar": 98
+    },
+    {
+      "startMs": 6800,
+      "endMs": 7240,
+      "startChar": 98,
+      "endChar": 106
+    },
+    {
+      "startMs": 7240,
+      "endMs": 7315,
+      "startChar": 106,
+      "endChar": 115
+    },
+    {
+      "startMs": 7315,
+      "endMs": 8720,
+      "startChar": 115,
+      "endChar": 120
+    },
+    {
+      "startMs": 8720,
+      "endMs": 9040,
+      "startChar": 120,
+      "endChar": 128
+    },
+    {
+      "startMs": 9040,
+      "endMs": 9560,
+      "startChar": 128,
+      "endChar": 133
+    },
+    {
+      "startMs": 9560,
+      "endMs": 9840,
+      "startChar": 133,
+      "endChar": 145
+    },
+    {
+      "startMs": 9840,
+      "endMs": 10520,
+      "startChar": 145,
+      "endChar": 160
+    },
+    {
+      "startMs": 10520,
+      "endMs": 11520,
+      "startChar": 160,
+      "endChar": 168
+    },
+    {
+      "startMs": 11520,
+      "endMs": 12040,
+      "startChar": 168,
+      "endChar": 174
+    },
+    {
+      "startMs": 12040,
+      "endMs": 12680,
+      "startChar": 174,
+      "endChar": 179
+    },
+    {
+      "startMs": 12680,
+      "endMs": 13480,
+      "startChar": 179,
+      "endChar": 185
+    },
+    {
+      "startMs": 13480,
+      "endMs": 13960,
+      "startChar": 185,
+      "endChar": 189
+    },
+    {
+      "startMs": 13960,
+      "endMs": 14280,
+      "startChar": 189,
+      "endChar": 194
+    },
+    {
+      "startMs": 14280,
+      "endMs": 14560,
+      "startChar": 194,
+      "endChar": 202
+    },
+    {
+      "startMs": 14560,
+      "endMs": 15120,
+      "startChar": 202,
+      "endChar": 207
+    },
+    {
+      "startMs": 15120,
+      "endMs": 15640,
+      "startChar": 207,
+      "endChar": 210
+    },
+    {
+      "startMs": 15640,
+      "endMs": 15880,
+      "startChar": 210,
+      "endChar": 214
+    },
+    {
+      "startMs": 15880,
+      "endMs": 16080,
+      "startChar": 214,
+      "endChar": 220
+    },
+    {
+      "startMs": 16080,
+      "endMs": 16600,
+      "startChar": 220,
+      "endChar": 225
+    },
+    {
+      "startMs": 16600,
+      "endMs": 16800,
+      "startChar": 225,
+      "endChar": 230
+    }
+  ]
+}

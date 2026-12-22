@@ -1,0 +1,200 @@
+{
+  "version": 1,
+  "externalId": "lab-16.aha",
+  "text": "Two barriers guard every shared-memory loop: wait after filling the table, and wait before clearing it. Next, what happens if you accidentally put that traffic light inside an if-statement? Let us see.",
+  "durationMs": 15880,
+  "cues": [
+    {
+      "startMs": 0,
+      "endMs": 75,
+      "startChar": 0,
+      "endChar": 4
+    },
+    {
+      "startMs": 75,
+      "endMs": 150,
+      "startChar": 4,
+      "endChar": 13
+    },
+    {
+      "startMs": 150,
+      "endMs": 1440,
+      "startChar": 13,
+      "endChar": 19
+    },
+    {
+      "startMs": 1440,
+      "endMs": 1920,
+      "startChar": 19,
+      "endChar": 25
+    },
+    {
+      "startMs": 1920,
+      "endMs": 2360,
+      "startChar": 25,
+      "endChar": 39
+    },
+    {
+      "startMs": 2360,
+      "endMs": 3160,
+      "startChar": 39,
+      "endChar": 45
+    },
+    {
+      "startMs": 3160,
+      "endMs": 3640,
+      "startChar": 45,
+      "endChar": 50
+    },
+    {
+      "startMs": 3640,
+      "endMs": 4520,
+      "startChar": 50,
+      "endChar": 56
+    },
+    {
+      "startMs": 4520,
+      "endMs": 4920,
+      "startChar": 56,
+      "endChar": 64
+    },
+    {
+      "startMs": 4920,
+      "endMs": 5080,
+      "startChar": 64,
+      "endChar": 68
+    },
+    {
+      "startMs": 5080,
+      "endMs": 5240,
+      "startChar": 68,
+      "endChar": 75
+    },
+    {
+      "startMs": 5240,
+      "endMs": 5840,
+      "startChar": 75,
+      "endChar": 79
+    },
+    {
+      "startMs": 5840,
+      "endMs": 6480,
+      "startChar": 79,
+      "endChar": 84
+    },
+    {
+      "startMs": 6480,
+      "endMs": 6960,
+      "startChar": 84,
+      "endChar": 91
+    },
+    {
+      "startMs": 6960,
+      "endMs": 7440,
+      "startChar": 91,
+      "endChar": 100
+    },
+    {
+      "startMs": 7440,
+      "endMs": 7800,
+      "startChar": 100,
+      "endChar": 104
+    },
+    {
+      "startMs": 7800,
+      "endMs": 8080,
+      "startChar": 104,
+      "endChar": 110
+    },
+    {
+      "startMs": 8080,
+      "endMs": 8160,
+      "startChar": 110,
+      "endChar": 115
+    },
+    {
+      "startMs": 8160,
+      "endMs": 8360,
+      "startChar": 115,
+      "endChar": 123
+    },
+    {
+      "startMs": 8360,
+      "endMs": 10200,
+      "startChar": 123,
+      "endChar": 126
+    },
+    {
+      "startMs": 10200,
+      "endMs": 10400,
+      "startChar": 126,
+      "endChar": 130
+    },
+    {
+      "startMs": 10400,
+      "endMs": 10720,
+      "startChar": 130,
+      "endChar": 143
+    },
+    {
+      "startMs": 10720,
+      "endMs": 12000,
+      "startChar": 143,
+      "endChar": 147
+    },
+    {
+      "startMs": 12000,
+      "endMs": 12320,
+      "startChar": 147,
+      "endChar": 152
+    },
+    {
+      "startMs": 12320,
+      "endMs": 12520,
+      "startChar": 152,
+      "endChar": 160
+    },
+    {
+      "startMs": 12520,
+      "endMs": 12960,
+      "startChar": 160,
+      "endChar": 166
+    },
+    {
+      "startMs": 12960,
+      "endMs": 13280,
+      "startChar": 166,
+      "endChar": 173
+    },
+    {
+      "startMs": 13280,
+      "endMs": 13540,
+      "startChar": 173,
+      "endChar": 176
+    },
+    {
+      "startMs": 13540,
+      "endMs": 13800,
+      "startChar": 176,
+      "endChar": 190
+    },
+    {
+      "startMs": 13800,
+      "endMs": 14760,
+      "startChar": 190,
+      "endChar": 194
+    },
+    {
+      "startMs": 14760,
+      "endMs": 15200,
+      "startChar": 194,
+      "endChar": 197
+    },
+    {
+      "startMs": 15200,
+      "endMs": 15360,
+      "startChar": 197,
+      "endChar": 201
+    }
+  ]
+}

@@ -1,0 +1,332 @@
+{
+  "version": 1,
+  "externalId": "lab-29.eli5",
+  "text": "Doing four loads of laundry one by one takes all day if you wait for load one to wash, dry, AND fold before washing load two. If you wash load two while load one is drying, all three machines hum together — provided your laundry baskets are locked down so nobody moves them mid-pickup.",
+  "durationMs": 19280,
+  "cues": [
+    {
+      "startMs": 0,
+      "endMs": 75,
+      "startChar": 0,
+      "endChar": 6
+    },
+    {
+      "startMs": 75,
+      "endMs": 150,
+      "startChar": 6,
+      "endChar": 11
+    },
+    {
+      "startMs": 150,
+      "endMs": 225,
+      "startChar": 11,
+      "endChar": 17
+    },
+    {
+      "startMs": 225,
+      "endMs": 673,
+      "startChar": 17,
+      "endChar": 20
+    },
+    {
+      "startMs": 673,
+      "endMs": 1120,
+      "startChar": 20,
+      "endChar": 28
+    },
+    {
+      "startMs": 1120,
+      "endMs": 1720,
+      "startChar": 28,
+      "endChar": 32
+    },
+    {
+      "startMs": 1720,
+      "endMs": 2000,
+      "startChar": 32,
+      "endChar": 35
+    },
+    {
+      "startMs": 2000,
+      "endMs": 2200,
+      "startChar": 35,
+      "endChar": 39
+    },
+    {
+      "startMs": 2200,
+      "endMs": 2680,
+      "startChar": 39,
+      "endChar": 45
+    },
+    {
+      "startMs": 2680,
+      "endMs": 3160,
+      "startChar": 45,
+      "endChar": 49
+    },
+    {
+      "startMs": 3160,
+      "endMs": 3440,
+      "startChar": 49,
+      "endChar": 53
+    },
+    {
+      "startMs": 3440,
+      "endMs": 3840,
+      "startChar": 53,
+      "endChar": 56
+    },
+    {
+      "startMs": 3840,
+      "endMs": 3960,
+      "startChar": 56,
+      "endChar": 60
+    },
+    {
+      "startMs": 3960,
+      "endMs": 4080,
+      "startChar": 60,
+      "endChar": 65
+    },
+    {
+      "startMs": 4080,
+      "endMs": 4260,
+      "startChar": 65,
+      "endChar": 69
+    },
+    {
+      "startMs": 4260,
+      "endMs": 4440,
+      "startChar": 69,
+      "endChar": 74
+    },
+    {
+      "startMs": 4440,
+      "endMs": 4920,
+      "startChar": 74,
+      "endChar": 78
+    },
+    {
+      "startMs": 4920,
+      "endMs": 5320,
+      "startChar": 78,
+      "endChar": 81
+    },
+    {
+      "startMs": 5320,
+      "endMs": 5680,
+      "startChar": 81,
+      "endChar": 87
+    },
+    {
+      "startMs": 5680,
+      "endMs": 6320,
+      "startChar": 87,
+      "endChar": 92
+    },
+    {
+      "startMs": 6320,
+      "endMs": 6840,
+      "startChar": 92,
+      "endChar": 96
+    },
+    {
+      "startMs": 6840,
+      "endMs": 7120,
+      "startChar": 96,
+      "endChar": 101
+    },
+    {
+      "startMs": 7120,
+      "endMs": 7600,
+      "startChar": 101,
+      "endChar": 108
+    },
+    {
+      "startMs": 7600,
+      "endMs": 7920,
+      "startChar": 108,
+      "endChar": 116
+    },
+    {
+      "startMs": 7920,
+      "endMs": 8280,
+      "startChar": 116,
+      "endChar": 121
+    },
+    {
+      "startMs": 8280,
+      "endMs": 8560,
+      "startChar": 121,
+      "endChar": 126
+    },
+    {
+      "startMs": 8560,
+      "endMs": 8840,
+      "startChar": 126,
+      "endChar": 129
+    },
+    {
+      "startMs": 8840,
+      "endMs": 8915,
+      "startChar": 129,
+      "endChar": 133
+    },
+    {
+      "startMs": 8915,
+      "endMs": 8990,
+      "startChar": 133,
+      "endChar": 138
+    },
+    {
+      "startMs": 8990,
+      "endMs": 9065,
+      "startChar": 138,
+      "endChar": 143
+    },
+    {
+      "startMs": 9065,
+      "endMs": 10440,
+      "startChar": 143,
+      "endChar": 147
+    },
+    {
+      "startMs": 10440,
+      "endMs": 10800,
+      "startChar": 147,
+      "endChar": 153
+    },
+    {
+      "startMs": 10800,
+      "endMs": 11080,
+      "startChar": 153,
+      "endChar": 158
+    },
+    {
+      "startMs": 11080,
+      "endMs": 11360,
+      "startChar": 158,
+      "endChar": 162
+    },
+    {
+      "startMs": 11360,
+      "endMs": 11640,
+      "startChar": 162,
+      "endChar": 165
+    },
+    {
+      "startMs": 11640,
+      "endMs": 11840,
+      "startChar": 165,
+      "endChar": 173
+    },
+    {
+      "startMs": 11840,
+      "endMs": 12360,
+      "startChar": 173,
+      "endChar": 177
+    },
+    {
+      "startMs": 12360,
+      "endMs": 12480,
+      "startChar": 177,
+      "endChar": 183
+    },
+    {
+      "startMs": 12480,
+      "endMs": 13160,
+      "startChar": 183,
+      "endChar": 192
+    },
+    {
+      "startMs": 13160,
+      "endMs": 13720,
+      "startChar": 192,
+      "endChar": 196
+    },
+    {
+      "startMs": 13720,
+      "endMs": 13840,
+      "startChar": 196,
+      "endChar": 205
+    },
+    {
+      "startMs": 13840,
+      "endMs": 13960,
+      "startChar": 205,
+      "endChar": 207
+    },
+    {
+      "startMs": 13960,
+      "endMs": 14520,
+      "startChar": 207,
+      "endChar": 216
+    },
+    {
+      "startMs": 14520,
+      "endMs": 14595,
+      "startChar": 216,
+      "endChar": 221
+    },
+    {
+      "startMs": 14595,
+      "endMs": 15480,
+      "startChar": 221,
+      "endChar": 229
+    },
+    {
+      "startMs": 15480,
+      "endMs": 15840,
+      "startChar": 229,
+      "endChar": 237
+    },
+    {
+      "startMs": 15840,
+      "endMs": 16080,
+      "startChar": 237,
+      "endChar": 241
+    },
+    {
+      "startMs": 16080,
+      "endMs": 16320,
+      "startChar": 241,
+      "endChar": 248
+    },
+    {
+      "startMs": 16320,
+      "endMs": 16760,
+      "startChar": 248,
+      "endChar": 253
+    },
+    {
+      "startMs": 16760,
+      "endMs": 17120,
+      "startChar": 253,
+      "endChar": 256
+    },
+    {
+      "startMs": 17120,
+      "endMs": 17440,
+      "startChar": 256,
+      "endChar": 263
+    },
+    {
+      "startMs": 17440,
+      "endMs": 17880,
+      "startChar": 263,
+      "endChar": 269
+    },
+    {
+      "startMs": 17880,
+      "endMs": 18200,
+      "startChar": 269,
+      "endChar": 274
+    },
+    {
+      "startMs": 18200,
+      "endMs": 18360,
+      "startChar": 274,
+      "endChar": 285
+    }
+  ]
+}

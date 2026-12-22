@@ -6,6 +6,8 @@ import { LabWorkbench } from './components/LabWorkbench';
 import { RampDrawer } from './components/Ramps/RampDrawer';
 import { MasteryReportModal } from './components/MasteryReportModal';
 import { VerifyReceiptView } from './components/VerifyReceiptView';
+import { CopilotTelemetryProvider, useCopilotTelemetry } from './copilot/telemetryContext';
+import { CopilotOverlay } from './copilot/CopilotOverlay';
 
 type RouteState =
   | { view: 'home' }
@@ -30,6 +32,7 @@ function parseHashRoute(): RouteState {
 function AppRouter() {
   const [route, setRoute] = useState<RouteState>(parseHashRoute);
   const [reportOpen, setReportOpen] = useState(false);
+  const { updateTelemetry, registerCallbacks } = useCopilotTelemetry();
 
   useEffect(() => {
     const onHashChange = () => setRoute(parseHashRoute());
@@ -41,6 +44,22 @@ function AppRouter() {
     window.location.hash = hash;
     setRoute(parseHashRoute());
   };
+
+  useEffect(() => {
+    registerCallbacks({
+      onOpenLab: (labId) => navigate(`#/lab/${labId}`),
+    });
+  }, [registerCallbacks]);
+
+  useEffect(() => {
+    if (route.view !== 'lab') {
+      updateTelemetry({
+        surface: route.view,
+        labId: undefined,
+        diagnosticCode: null,
+      });
+    }
+  }, [route.view, updateTelemetry]);
 
   return (
     <>
@@ -74,6 +93,7 @@ function AppRouter() {
 
       <RampDrawer />
       <MasteryReportModal open={reportOpen} onClose={() => setReportOpen(false)} />
+      <CopilotOverlay />
     </>
   );
 }
@@ -81,7 +101,9 @@ function AppRouter() {
 export default function App() {
   return (
     <CourseProvider>
-      <AppRouter />
+      <CopilotTelemetryProvider>
+        <AppRouter />
+      </CopilotTelemetryProvider>
     </CourseProvider>
   );
 }

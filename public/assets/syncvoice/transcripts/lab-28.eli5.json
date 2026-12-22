@@ -1,0 +1,356 @@
+{
+  "version": 1,
+  "externalId": "lab-28.eli5",
+  "text": "Imagine a thousand kids voting on favorite ice cream by walking up to one chalkboard at the front of the gym. When ninety percent of kids pick chocolate, nine hundred kids stand in one giant single-file line waiting for the chalk — unless each table tallies on a scratchpad first and adds eight table totals at the end.",
+  "durationMs": 22000,
+  "cues": [
+    {
+      "startMs": 0,
+      "endMs": 75,
+      "startChar": 0,
+      "endChar": 8
+    },
+    {
+      "startMs": 75,
+      "endMs": 150,
+      "startChar": 8,
+      "endChar": 10
+    },
+    {
+      "startMs": 150,
+      "endMs": 225,
+      "startChar": 10,
+      "endChar": 19
+    },
+    {
+      "startMs": 225,
+      "endMs": 1640,
+      "startChar": 19,
+      "endChar": 24
+    },
+    {
+      "startMs": 1640,
+      "endMs": 2160,
+      "startChar": 24,
+      "endChar": 31
+    },
+    {
+      "startMs": 2160,
+      "endMs": 2600,
+      "startChar": 31,
+      "endChar": 34
+    },
+    {
+      "startMs": 2600,
+      "endMs": 2760,
+      "startChar": 34,
+      "endChar": 43
+    },
+    {
+      "startMs": 2760,
+      "endMs": 3200,
+      "startChar": 43,
+      "endChar": 47
+    },
+    {
+      "startMs": 3200,
+      "endMs": 3400,
+      "startChar": 47,
+      "endChar": 53
+    },
+    {
+      "startMs": 3400,
+      "endMs": 3800,
+      "startChar": 53,
+      "endChar": 56
+    },
+    {
+      "startMs": 3800,
+      "endMs": 4040,
+      "startChar": 56,
+      "endChar": 64
+    },
+    {
+      "startMs": 4040,
+      "endMs": 4520,
+      "startChar": 64,
+      "endChar": 67
+    },
+    {
+      "startMs": 4520,
+      "endMs": 4680,
+      "startChar": 67,
+      "endChar": 70
+    },
+    {
+      "startMs": 4680,
+      "endMs": 4920,
+      "startChar": 70,
+      "endChar": 74
+    },
+    {
+      "startMs": 4920,
+      "endMs": 5160,
+      "startChar": 74,
+      "endChar": 85
+    },
+    {
+      "startMs": 5160,
+      "endMs": 5420,
+      "startChar": 85,
+      "endChar": 88
+    },
+    {
+      "startMs": 5420,
+      "endMs": 5680,
+      "startChar": 88,
+      "endChar": 92
+    },
+    {
+      "startMs": 5680,
+      "endMs": 5880,
+      "startChar": 92,
+      "endChar": 98
+    },
+    {
+      "startMs": 5880,
+      "endMs": 5955,
+      "startChar": 98,
+      "endChar": 101
+    },
+    {
+      "startMs": 5955,
+      "endMs": 6030,
+      "startChar": 101,
+      "endChar": 105
+    },
+    {
+      "startMs": 6030,
+      "endMs": 6105,
+      "startChar": 105,
+      "endChar": 110
+    },
+    {
+      "startMs": 6105,
+      "endMs": 6640,
+      "startChar": 110,
+      "endChar": 115
+    },
+    {
+      "startMs": 6640,
+      "endMs": 6720,
+      "startChar": 115,
+      "endChar": 122
+    },
+    {
+      "startMs": 6720,
+      "endMs": 6795,
+      "startChar": 122,
+      "endChar": 130
+    },
+    {
+      "startMs": 6795,
+      "endMs": 6870,
+      "startChar": 130,
+      "endChar": 133
+    },
+    {
+      "startMs": 6870,
+      "endMs": 6945,
+      "startChar": 133,
+      "endChar": 138
+    },
+    {
+      "startMs": 6945,
+      "endMs": 7920,
+      "startChar": 138,
+      "endChar": 143
+    },
+    {
+      "startMs": 7920,
+      "endMs": 9320,
+      "startChar": 143,
+      "endChar": 154
+    },
+    {
+      "startMs": 9320,
+      "endMs": 10040,
+      "startChar": 154,
+      "endChar": 159
+    },
+    {
+      "startMs": 10040,
+      "endMs": 10800,
+      "startChar": 159,
+      "endChar": 167
+    },
+    {
+      "startMs": 10800,
+      "endMs": 11200,
+      "startChar": 167,
+      "endChar": 172
+    },
+    {
+      "startMs": 11200,
+      "endMs": 11600,
+      "startChar": 172,
+      "endChar": 178
+    },
+    {
+      "startMs": 11600,
+      "endMs": 12040,
+      "startChar": 178,
+      "endChar": 181
+    },
+    {
+      "startMs": 12040,
+      "endMs": 12280,
+      "startChar": 181,
+      "endChar": 185
+    },
+    {
+      "startMs": 12280,
+      "endMs": 12680,
+      "startChar": 185,
+      "endChar": 191
+    },
+    {
+      "startMs": 12680,
+      "endMs": 13240,
+      "startChar": 191,
+      "endChar": 203
+    },
+    {
+      "startMs": 13240,
+      "endMs": 13960,
+      "startChar": 203,
+      "endChar": 208
+    },
+    {
+      "startMs": 13960,
+      "endMs": 14360,
+      "startChar": 208,
+      "endChar": 216
+    },
+    {
+      "startMs": 14360,
+      "endMs": 14520,
+      "startChar": 216,
+      "endChar": 220
+    },
+    {
+      "startMs": 14520,
+      "endMs": 14680,
+      "startChar": 220,
+      "endChar": 224
+    },
+    {
+      "startMs": 14680,
+      "endMs": 14920,
+      "startChar": 224,
+      "endChar": 230
+    },
+    {
+      "startMs": 14920,
+      "endMs": 15400,
+      "startChar": 230,
+      "endChar": 232
+    },
+    {
+      "startMs": 15400,
+      "endMs": 15480,
+      "startChar": 232,
+      "endChar": 239
+    },
+    {
+      "startMs": 15480,
+      "endMs": 16440,
+      "startChar": 239,
+      "endChar": 244
+    },
+    {
+      "startMs": 16440,
+      "endMs": 16880,
+      "startChar": 244,
+      "endChar": 250
+    },
+    {
+      "startMs": 16880,
+      "endMs": 17360,
+      "startChar": 250,
+      "endChar": 258
+    },
+    {
+      "startMs": 17360,
+      "endMs": 17960,
+      "startChar": 258,
+      "endChar": 261
+    },
+    {
+      "startMs": 17960,
+      "endMs": 18040,
+      "startChar": 261,
+      "endChar": 263
+    },
+    {
+      "startMs": 18040,
+      "endMs": 18120,
+      "startChar": 263,
+      "endChar": 274
+    },
+    {
+      "startMs": 18120,
+      "endMs": 18920,
+      "startChar": 274,
+      "endChar": 280
+    },
+    {
+      "startMs": 18920,
+      "endMs": 19480,
+      "startChar": 280,
+      "endChar": 284
+    },
+    {
+      "startMs": 19480,
+      "endMs": 19920,
+      "startChar": 284,
+      "endChar": 289
+    },
+    {
+      "startMs": 19920,
+      "endMs": 20320,
+      "startChar": 289,
+      "endChar": 295
+    },
+    {
+      "startMs": 20320,
+      "endMs": 20600,
+      "startChar": 295,
+      "endChar": 301
+    },
+    {
+      "startMs": 20600,
+      "endMs": 20880,
+      "startChar": 301,
+      "endChar": 308
+    },
+    {
+      "startMs": 20880,
+      "endMs": 21060,
+      "startChar": 308,
+      "endChar": 311
+    },
+    {
+      "startMs": 21060,
+      "endMs": 21240,
+      "startChar": 311,
+      "endChar": 315
+    },
+    {
+      "startMs": 21240,
+      "endMs": 21520,
+      "startChar": 315,
+      "endChar": 319
+    }
+  ]
+}

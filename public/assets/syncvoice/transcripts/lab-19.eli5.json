@@ -1,0 +1,326 @@
+{
+  "version": 1,
+  "externalId": "lab-19.eli5",
+  "text": "Remember our transpose dilemma where flipping rows into columns always broke either pickup or drop-off? Now we have the full three-step forge: haul one full green crate onto our fast chip table, turn the tile sideways on a thirty-three-wide padded mat after ringing the dinner bell, and ship one full green crate out.",
+  "durationMs": 24160,
+  "cues": [
+    {
+      "startMs": 0,
+      "endMs": 75,
+      "startChar": 0,
+      "endChar": 9
+    },
+    {
+      "startMs": 75,
+      "endMs": 150,
+      "startChar": 9,
+      "endChar": 13
+    },
+    {
+      "startMs": 150,
+      "endMs": 225,
+      "startChar": 13,
+      "endChar": 23
+    },
+    {
+      "startMs": 225,
+      "endMs": 1640,
+      "startChar": 23,
+      "endChar": 31
+    },
+    {
+      "startMs": 1640,
+      "endMs": 2200,
+      "startChar": 31,
+      "endChar": 37
+    },
+    {
+      "startMs": 2200,
+      "endMs": 2800,
+      "startChar": 37,
+      "endChar": 46
+    },
+    {
+      "startMs": 2800,
+      "endMs": 3360,
+      "startChar": 46,
+      "endChar": 51
+    },
+    {
+      "startMs": 3360,
+      "endMs": 3880,
+      "startChar": 51,
+      "endChar": 56
+    },
+    {
+      "startMs": 3880,
+      "endMs": 4160,
+      "startChar": 56,
+      "endChar": 64
+    },
+    {
+      "startMs": 4160,
+      "endMs": 4840,
+      "startChar": 64,
+      "endChar": 71
+    },
+    {
+      "startMs": 4840,
+      "endMs": 5400,
+      "startChar": 71,
+      "endChar": 77
+    },
+    {
+      "startMs": 5400,
+      "endMs": 5960,
+      "startChar": 77,
+      "endChar": 84
+    },
+    {
+      "startMs": 5960,
+      "endMs": 6280,
+      "startChar": 84,
+      "endChar": 91
+    },
+    {
+      "startMs": 6280,
+      "endMs": 6840,
+      "startChar": 91,
+      "endChar": 94
+    },
+    {
+      "startMs": 6840,
+      "endMs": 7080,
+      "startChar": 94,
+      "endChar": 104
+    },
+    {
+      "startMs": 7080,
+      "endMs": 7720,
+      "startChar": 104,
+      "endChar": 108
+    },
+    {
+      "startMs": 7720,
+      "endMs": 7795,
+      "startChar": 108,
+      "endChar": 111
+    },
+    {
+      "startMs": 7795,
+      "endMs": 7870,
+      "startChar": 111,
+      "endChar": 116
+    },
+    {
+      "startMs": 7870,
+      "endMs": 9120,
+      "startChar": 116,
+      "endChar": 120
+    },
+    {
+      "startMs": 9120,
+      "endMs": 9280,
+      "startChar": 120,
+      "endChar": 125
+    },
+    {
+      "startMs": 9280,
+      "endMs": 9840,
+      "startChar": 125,
+      "endChar": 136
+    },
+    {
+      "startMs": 9840,
+      "endMs": 10840,
+      "startChar": 136,
+      "endChar": 143
+    },
+    {
+      "startMs": 10840,
+      "endMs": 11440,
+      "startChar": 143,
+      "endChar": 148
+    },
+    {
+      "startMs": 11440,
+      "endMs": 11560,
+      "startChar": 148,
+      "endChar": 152
+    },
+    {
+      "startMs": 11560,
+      "endMs": 12520,
+      "startChar": 152,
+      "endChar": 157
+    },
+    {
+      "startMs": 12520,
+      "endMs": 12920,
+      "startChar": 157,
+      "endChar": 163
+    },
+    {
+      "startMs": 12920,
+      "endMs": 13240,
+      "startChar": 163,
+      "endChar": 169
+    },
+    {
+      "startMs": 13240,
+      "endMs": 13680,
+      "startChar": 169,
+      "endChar": 174
+    },
+    {
+      "startMs": 13680,
+      "endMs": 14040,
+      "startChar": 174,
+      "endChar": 178
+    },
+    {
+      "startMs": 14040,
+      "endMs": 14240,
+      "startChar": 178,
+      "endChar": 183
+    },
+    {
+      "startMs": 14240,
+      "endMs": 14600,
+      "startChar": 183,
+      "endChar": 188
+    },
+    {
+      "startMs": 14600,
+      "endMs": 14880,
+      "startChar": 188,
+      "endChar": 195
+    },
+    {
+      "startMs": 14880,
+      "endMs": 15360,
+      "startChar": 195,
+      "endChar": 200
+    },
+    {
+      "startMs": 15360,
+      "endMs": 15435,
+      "startChar": 200,
+      "endChar": 204
+    },
+    {
+      "startMs": 15435,
+      "endMs": 15510,
+      "startChar": 204,
+      "endChar": 209
+    },
+    {
+      "startMs": 15510,
+      "endMs": 16600,
+      "startChar": 209,
+      "endChar": 218
+    },
+    {
+      "startMs": 16600,
+      "endMs": 17000,
+      "startChar": 218,
+      "endChar": 221
+    },
+    {
+      "startMs": 17000,
+      "endMs": 17400,
+      "startChar": 221,
+      "endChar": 223
+    },
+    {
+      "startMs": 17400,
+      "endMs": 17680,
+      "startChar": 223,
+      "endChar": 241
+    },
+    {
+      "startMs": 17680,
+      "endMs": 18960,
+      "startChar": 241,
+      "endChar": 248
+    },
+    {
+      "startMs": 18960,
+      "endMs": 19320,
+      "startChar": 248,
+      "endChar": 252
+    },
+    {
+      "startMs": 19320,
+      "endMs": 19720,
+      "startChar": 252,
+      "endChar": 258
+    },
+    {
+      "startMs": 19720,
+      "endMs": 20080,
+      "startChar": 258,
+      "endChar": 266
+    },
+    {
+      "startMs": 20080,
+      "endMs": 20220,
+      "startChar": 266,
+      "endChar": 270
+    },
+    {
+      "startMs": 20220,
+      "endMs": 20360,
+      "startChar": 270,
+      "endChar": 277
+    },
+    {
+      "startMs": 20360,
+      "endMs": 20720,
+      "startChar": 277,
+      "endChar": 283
+    },
+    {
+      "startMs": 20720,
+      "endMs": 21080,
+      "startChar": 283,
+      "endChar": 287
+    },
+    {
+      "startMs": 21080,
+      "endMs": 21155,
+      "startChar": 287,
+      "endChar": 292
+    },
+    {
+      "startMs": 21155,
+      "endMs": 22320,
+      "startChar": 292,
+      "endChar": 296
+    },
+    {
+      "startMs": 22320,
+      "endMs": 22600,
+      "startChar": 296,
+      "endChar": 301
+    },
+    {
+      "startMs": 22600,
+      "endMs": 22920,
+      "startChar": 301,
+      "endChar": 307
+    },
+    {
+      "startMs": 22920,
+      "endMs": 23200,
+      "startChar": 307,
+      "endChar": 313
+    },
+    {
+      "startMs": 23200,
+      "endMs": 23640,
+      "startChar": 313,
+      "endChar": 317
+    }
+  ]
+}

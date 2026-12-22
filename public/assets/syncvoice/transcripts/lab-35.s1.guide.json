@@ -1,0 +1,206 @@
+{
+  "version": 1,
+  "externalId": "lab-35.s1.guide",
+  "text": "Switch from Symmetric Legacy to Hopper TMA Copy. Notice address registers per thread drop from twenty-eight down to six because the dedicated TMA hardware unit handles multi-dimensional coordinates and bounds checks in silicon.",
+  "durationMs": 16000,
+  "cues": [
+    {
+      "startMs": 0,
+      "endMs": 75,
+      "startChar": 0,
+      "endChar": 7
+    },
+    {
+      "startMs": 75,
+      "endMs": 150,
+      "startChar": 7,
+      "endChar": 12
+    },
+    {
+      "startMs": 150,
+      "endMs": 225,
+      "startChar": 12,
+      "endChar": 22
+    },
+    {
+      "startMs": 225,
+      "endMs": 1640,
+      "startChar": 22,
+      "endChar": 29
+    },
+    {
+      "startMs": 1640,
+      "endMs": 2280,
+      "startChar": 29,
+      "endChar": 32
+    },
+    {
+      "startMs": 2280,
+      "endMs": 2640,
+      "startChar": 32,
+      "endChar": 39
+    },
+    {
+      "startMs": 2640,
+      "endMs": 3080,
+      "startChar": 39,
+      "endChar": 43
+    },
+    {
+      "startMs": 3080,
+      "endMs": 3600,
+      "startChar": 43,
+      "endChar": 49
+    },
+    {
+      "startMs": 3600,
+      "endMs": 4080,
+      "startChar": 49,
+      "endChar": 56
+    },
+    {
+      "startMs": 4080,
+      "endMs": 4155,
+      "startChar": 56,
+      "endChar": 64
+    },
+    {
+      "startMs": 4155,
+      "endMs": 5600,
+      "startChar": 64,
+      "endChar": 74
+    },
+    {
+      "startMs": 5600,
+      "endMs": 6120,
+      "startChar": 74,
+      "endChar": 78
+    },
+    {
+      "startMs": 6120,
+      "endMs": 6400,
+      "startChar": 78,
+      "endChar": 85
+    },
+    {
+      "startMs": 6400,
+      "endMs": 6880,
+      "startChar": 85,
+      "endChar": 90
+    },
+    {
+      "startMs": 6880,
+      "endMs": 7200,
+      "startChar": 90,
+      "endChar": 95
+    },
+    {
+      "startMs": 7200,
+      "endMs": 7480,
+      "startChar": 95,
+      "endChar": 108
+    },
+    {
+      "startMs": 7480,
+      "endMs": 8160,
+      "startChar": 108,
+      "endChar": 113
+    },
+    {
+      "startMs": 8160,
+      "endMs": 8520,
+      "startChar": 113,
+      "endChar": 116
+    },
+    {
+      "startMs": 8520,
+      "endMs": 8680,
+      "startChar": 116,
+      "endChar": 120
+    },
+    {
+      "startMs": 8680,
+      "endMs": 9160,
+      "startChar": 120,
+      "endChar": 128
+    },
+    {
+      "startMs": 9160,
+      "endMs": 9235,
+      "startChar": 128,
+      "endChar": 132
+    },
+    {
+      "startMs": 9235,
+      "endMs": 9310,
+      "startChar": 132,
+      "endChar": 142
+    },
+    {
+      "startMs": 9310,
+      "endMs": 10560,
+      "startChar": 142,
+      "endChar": 146
+    },
+    {
+      "startMs": 10560,
+      "endMs": 11080,
+      "startChar": 146,
+      "endChar": 155
+    },
+    {
+      "startMs": 11080,
+      "endMs": 11560,
+      "startChar": 155,
+      "endChar": 160
+    },
+    {
+      "startMs": 11560,
+      "endMs": 12000,
+      "startChar": 160,
+      "endChar": 168
+    },
+    {
+      "startMs": 12000,
+      "endMs": 12480,
+      "startChar": 168,
+      "endChar": 186
+    },
+    {
+      "startMs": 12480,
+      "endMs": 13480,
+      "startChar": 186,
+      "endChar": 198
+    },
+    {
+      "startMs": 13480,
+      "endMs": 14160,
+      "startChar": 198,
+      "endChar": 202
+    },
+    {
+      "startMs": 14160,
+      "endMs": 14400,
+      "startChar": 202,
+      "endChar": 209
+    },
+    {
+      "startMs": 14400,
+      "endMs": 14720,
+      "startChar": 209,
+      "endChar": 216
+    },
+    {
+      "startMs": 14720,
+      "endMs": 14900,
+      "startChar": 216,
+      "endChar": 219
+    },
+    {
+      "startMs": 14900,
+      "endMs": 15080,
+      "startChar": 219,
+      "endChar": 227
+    }
+  ]
+}

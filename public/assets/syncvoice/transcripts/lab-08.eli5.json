@@ -1,0 +1,290 @@
+{
+  "version": 1,
+  "externalId": "lab-08.eli5",
+  "text": "Running a GPU job is like asking a bakery across town to bake cookies: first reserve empty trays at the bakery, second send your dough over, third turn on the ovens, fourth make sure trays do not spill over the edge, and fifth bring warm cookies home.",
+  "durationMs": 17400,
+  "cues": [
+    {
+      "startMs": 0,
+      "endMs": 75,
+      "startChar": 0,
+      "endChar": 8
+    },
+    {
+      "startMs": 75,
+      "endMs": 150,
+      "startChar": 8,
+      "endChar": 10
+    },
+    {
+      "startMs": 150,
+      "endMs": 225,
+      "startChar": 10,
+      "endChar": 14
+    },
+    {
+      "startMs": 225,
+      "endMs": 1240,
+      "startChar": 14,
+      "endChar": 18
+    },
+    {
+      "startMs": 1240,
+      "endMs": 1720,
+      "startChar": 18,
+      "endChar": 21
+    },
+    {
+      "startMs": 1720,
+      "endMs": 2000,
+      "startChar": 21,
+      "endChar": 26
+    },
+    {
+      "startMs": 2000,
+      "endMs": 2360,
+      "startChar": 26,
+      "endChar": 33
+    },
+    {
+      "startMs": 2360,
+      "endMs": 2620,
+      "startChar": 33,
+      "endChar": 35
+    },
+    {
+      "startMs": 2620,
+      "endMs": 2880,
+      "startChar": 35,
+      "endChar": 42
+    },
+    {
+      "startMs": 2880,
+      "endMs": 3560,
+      "startChar": 42,
+      "endChar": 49
+    },
+    {
+      "startMs": 3560,
+      "endMs": 3960,
+      "startChar": 49,
+      "endChar": 54
+    },
+    {
+      "startMs": 3960,
+      "endMs": 4120,
+      "startChar": 54,
+      "endChar": 57
+    },
+    {
+      "startMs": 4120,
+      "endMs": 4280,
+      "startChar": 57,
+      "endChar": 62
+    },
+    {
+      "startMs": 4280,
+      "endMs": 4640,
+      "startChar": 62,
+      "endChar": 71
+    },
+    {
+      "startMs": 4640,
+      "endMs": 5120,
+      "startChar": 71,
+      "endChar": 77
+    },
+    {
+      "startMs": 5120,
+      "endMs": 5240,
+      "startChar": 77,
+      "endChar": 85
+    },
+    {
+      "startMs": 5240,
+      "endMs": 6480,
+      "startChar": 85,
+      "endChar": 91
+    },
+    {
+      "startMs": 6480,
+      "endMs": 6800,
+      "startChar": 91,
+      "endChar": 97
+    },
+    {
+      "startMs": 6800,
+      "endMs": 7000,
+      "startChar": 97,
+      "endChar": 100
+    },
+    {
+      "startMs": 7000,
+      "endMs": 7200,
+      "startChar": 100,
+      "endChar": 104
+    },
+    {
+      "startMs": 7200,
+      "endMs": 7360,
+      "startChar": 104,
+      "endChar": 112
+    },
+    {
+      "startMs": 7360,
+      "endMs": 7880,
+      "startChar": 112,
+      "endChar": 119
+    },
+    {
+      "startMs": 7880,
+      "endMs": 7960,
+      "startChar": 119,
+      "endChar": 124
+    },
+    {
+      "startMs": 7960,
+      "endMs": 8500,
+      "startChar": 124,
+      "endChar": 129
+    },
+    {
+      "startMs": 8500,
+      "endMs": 9040,
+      "startChar": 129,
+      "endChar": 135
+    },
+    {
+      "startMs": 9040,
+      "endMs": 9400,
+      "startChar": 135,
+      "endChar": 141
+    },
+    {
+      "startMs": 9400,
+      "endMs": 9840,
+      "startChar": 141,
+      "endChar": 147
+    },
+    {
+      "startMs": 9840,
+      "endMs": 9915,
+      "startChar": 147,
+      "endChar": 152
+    },
+    {
+      "startMs": 9915,
+      "endMs": 10418,
+      "startChar": 152,
+      "endChar": 155
+    },
+    {
+      "startMs": 10418,
+      "endMs": 10920,
+      "startChar": 155,
+      "endChar": 159
+    },
+    {
+      "startMs": 10920,
+      "endMs": 11200,
+      "startChar": 159,
+      "endChar": 166
+    },
+    {
+      "startMs": 11200,
+      "endMs": 11680,
+      "startChar": 166,
+      "endChar": 173
+    },
+    {
+      "startMs": 11680,
+      "endMs": 12520,
+      "startChar": 173,
+      "endChar": 178
+    },
+    {
+      "startMs": 12520,
+      "endMs": 12760,
+      "startChar": 178,
+      "endChar": 183
+    },
+    {
+      "startMs": 12760,
+      "endMs": 12960,
+      "startChar": 183,
+      "endChar": 189
+    },
+    {
+      "startMs": 12960,
+      "endMs": 13160,
+      "startChar": 189,
+      "endChar": 192
+    },
+    {
+      "startMs": 13160,
+      "endMs": 13360,
+      "startChar": 192,
+      "endChar": 196
+    },
+    {
+      "startMs": 13360,
+      "endMs": 13720,
+      "startChar": 196,
+      "endChar": 202
+    },
+    {
+      "startMs": 13720,
+      "endMs": 14160,
+      "startChar": 202,
+      "endChar": 207
+    },
+    {
+      "startMs": 14160,
+      "endMs": 14260,
+      "startChar": 207,
+      "endChar": 211
+    },
+    {
+      "startMs": 14260,
+      "endMs": 14360,
+      "startChar": 211,
+      "endChar": 217
+    },
+    {
+      "startMs": 14360,
+      "endMs": 14920,
+      "startChar": 217,
+      "endChar": 221
+    },
+    {
+      "startMs": 14920,
+      "endMs": 15400,
+      "startChar": 221,
+      "endChar": 227
+    },
+    {
+      "startMs": 15400,
+      "endMs": 15840,
+      "startChar": 227,
+      "endChar": 233
+    },
+    {
+      "startMs": 15840,
+      "endMs": 16160,
+      "startChar": 233,
+      "endChar": 238
+    },
+    {
+      "startMs": 16160,
+      "endMs": 16400,
+      "startChar": 238,
+      "endChar": 246
+    },
+    {
+      "startMs": 16400,
+      "endMs": 16800,
+      "startChar": 246,
+      "endChar": 251
+    }
+  ]
+}

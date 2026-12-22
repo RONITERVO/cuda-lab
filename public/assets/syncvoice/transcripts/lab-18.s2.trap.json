@@ -1,0 +1,272 @@
+{
+  "version": 1,
+  "externalId": "lab-18.s2.trap",
+  "text": "Toggle Broadcast Mode ON so all thirty-two threads ask for the exact same word zero on Bank 0. Notice there is zero slowdown — hardware hands one shared value to everyone at once; jams only happen when threads ask one bank for DIFFERENT items.",
+  "durationMs": 19320,
+  "cues": [
+    {
+      "startMs": 0,
+      "endMs": 75,
+      "startChar": 0,
+      "endChar": 7
+    },
+    {
+      "startMs": 75,
+      "endMs": 150,
+      "startChar": 7,
+      "endChar": 17
+    },
+    {
+      "startMs": 150,
+      "endMs": 1200,
+      "startChar": 17,
+      "endChar": 22
+    },
+    {
+      "startMs": 1200,
+      "endMs": 1640,
+      "startChar": 22,
+      "endChar": 25
+    },
+    {
+      "startMs": 1640,
+      "endMs": 2160,
+      "startChar": 25,
+      "endChar": 28
+    },
+    {
+      "startMs": 2160,
+      "endMs": 2520,
+      "startChar": 28,
+      "endChar": 32
+    },
+    {
+      "startMs": 2520,
+      "endMs": 2880,
+      "startChar": 32,
+      "endChar": 43
+    },
+    {
+      "startMs": 2880,
+      "endMs": 3600,
+      "startChar": 43,
+      "endChar": 51
+    },
+    {
+      "startMs": 3600,
+      "endMs": 4120,
+      "startChar": 51,
+      "endChar": 55
+    },
+    {
+      "startMs": 4120,
+      "endMs": 4280,
+      "startChar": 55,
+      "endChar": 59
+    },
+    {
+      "startMs": 4280,
+      "endMs": 4440,
+      "startChar": 59,
+      "endChar": 63
+    },
+    {
+      "startMs": 4440,
+      "endMs": 4840,
+      "startChar": 63,
+      "endChar": 69
+    },
+    {
+      "startMs": 4840,
+      "endMs": 5600,
+      "startChar": 69,
+      "endChar": 74
+    },
+    {
+      "startMs": 5600,
+      "endMs": 5920,
+      "startChar": 74,
+      "endChar": 79
+    },
+    {
+      "startMs": 5920,
+      "endMs": 6320,
+      "startChar": 79,
+      "endChar": 84
+    },
+    {
+      "startMs": 6320,
+      "endMs": 6880,
+      "startChar": 84,
+      "endChar": 87
+    },
+    {
+      "startMs": 6880,
+      "endMs": 7200,
+      "startChar": 87,
+      "endChar": 92
+    },
+    {
+      "startMs": 7200,
+      "endMs": 7440,
+      "startChar": 92,
+      "endChar": 95
+    },
+    {
+      "startMs": 7440,
+      "endMs": 7600,
+      "startChar": 95,
+      "endChar": 102
+    },
+    {
+      "startMs": 7600,
+      "endMs": 7760,
+      "startChar": 102,
+      "endChar": 108
+    },
+    {
+      "startMs": 7760,
+      "endMs": 7920,
+      "startChar": 108,
+      "endChar": 111
+    },
+    {
+      "startMs": 7920,
+      "endMs": 8000,
+      "startChar": 111,
+      "endChar": 116
+    },
+    {
+      "startMs": 8000,
+      "endMs": 8075,
+      "startChar": 116,
+      "endChar": 125
+    },
+    {
+      "startMs": 8075,
+      "endMs": 10560,
+      "startChar": 125,
+      "endChar": 127
+    },
+    {
+      "startMs": 10560,
+      "endMs": 10800,
+      "startChar": 127,
+      "endChar": 136
+    },
+    {
+      "startMs": 10800,
+      "endMs": 11320,
+      "startChar": 136,
+      "endChar": 142
+    },
+    {
+      "startMs": 11320,
+      "endMs": 11760,
+      "startChar": 142,
+      "endChar": 146
+    },
+    {
+      "startMs": 11760,
+      "endMs": 12240,
+      "startChar": 146,
+      "endChar": 153
+    },
+    {
+      "startMs": 12240,
+      "endMs": 12640,
+      "startChar": 153,
+      "endChar": 159
+    },
+    {
+      "startMs": 12640,
+      "endMs": 13040,
+      "startChar": 159,
+      "endChar": 162
+    },
+    {
+      "startMs": 13040,
+      "endMs": 13360,
+      "startChar": 162,
+      "endChar": 171
+    },
+    {
+      "startMs": 13360,
+      "endMs": 13580,
+      "startChar": 171,
+      "endChar": 174
+    },
+    {
+      "startMs": 13580,
+      "endMs": 13800,
+      "startChar": 174,
+      "endChar": 180
+    },
+    {
+      "startMs": 13800,
+      "endMs": 14320,
+      "startChar": 180,
+      "endChar": 185
+    },
+    {
+      "startMs": 14320,
+      "endMs": 14400,
+      "startChar": 185,
+      "endChar": 190
+    },
+    {
+      "startMs": 14400,
+      "endMs": 15760,
+      "startChar": 190,
+      "endChar": 197
+    },
+    {
+      "startMs": 15760,
+      "endMs": 16200,
+      "startChar": 197,
+      "endChar": 202
+    },
+    {
+      "startMs": 16200,
+      "endMs": 16400,
+      "startChar": 202,
+      "endChar": 210
+    },
+    {
+      "startMs": 16400,
+      "endMs": 16800,
+      "startChar": 210,
+      "endChar": 214
+    },
+    {
+      "startMs": 16800,
+      "endMs": 17160,
+      "startChar": 214,
+      "endChar": 218
+    },
+    {
+      "startMs": 17160,
+      "endMs": 17440,
+      "startChar": 218,
+      "endChar": 223
+    },
+    {
+      "startMs": 17440,
+      "endMs": 17760,
+      "startChar": 223,
+      "endChar": 227
+    },
+    {
+      "startMs": 17760,
+      "endMs": 18080,
+      "startChar": 227,
+      "endChar": 237
+    },
+    {
+      "startMs": 18080,
+      "endMs": 18640,
+      "startChar": 237,
+      "endChar": 243
+    }
+  ]
+}

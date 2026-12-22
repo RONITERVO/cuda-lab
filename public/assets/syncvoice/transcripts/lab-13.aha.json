@@ -1,0 +1,212 @@
+{
+  "version": 1,
+  "externalId": "lab-13.aha",
+  "text": "Always match thread I D dot X to your consecutive horizontal memory axis. Next, what happens when you HAVE to read horizontally AND write vertically at the same time — like flipping a matrix?",
+  "durationMs": 14640,
+  "cues": [
+    {
+      "startMs": 0,
+      "endMs": 75,
+      "startChar": 0,
+      "endChar": 7
+    },
+    {
+      "startMs": 75,
+      "endMs": 150,
+      "startChar": 7,
+      "endChar": 13
+    },
+    {
+      "startMs": 150,
+      "endMs": 960,
+      "startChar": 13,
+      "endChar": 20
+    },
+    {
+      "startMs": 960,
+      "endMs": 1520,
+      "startChar": 20,
+      "endChar": 22
+    },
+    {
+      "startMs": 1520,
+      "endMs": 1800,
+      "startChar": 22,
+      "endChar": 24
+    },
+    {
+      "startMs": 1800,
+      "endMs": 2240,
+      "startChar": 24,
+      "endChar": 28
+    },
+    {
+      "startMs": 2240,
+      "endMs": 2680,
+      "startChar": 28,
+      "endChar": 30
+    },
+    {
+      "startMs": 2680,
+      "endMs": 3160,
+      "startChar": 30,
+      "endChar": 33
+    },
+    {
+      "startMs": 3160,
+      "endMs": 3240,
+      "startChar": 33,
+      "endChar": 38
+    },
+    {
+      "startMs": 3240,
+      "endMs": 3320,
+      "startChar": 38,
+      "endChar": 50
+    },
+    {
+      "startMs": 3320,
+      "endMs": 4320,
+      "startChar": 50,
+      "endChar": 61
+    },
+    {
+      "startMs": 4320,
+      "endMs": 5040,
+      "startChar": 61,
+      "endChar": 68
+    },
+    {
+      "startMs": 5040,
+      "endMs": 5440,
+      "startChar": 68,
+      "endChar": 74
+    },
+    {
+      "startMs": 5440,
+      "endMs": 6040,
+      "startChar": 74,
+      "endChar": 80
+    },
+    {
+      "startMs": 6040,
+      "endMs": 6115,
+      "startChar": 80,
+      "endChar": 85
+    },
+    {
+      "startMs": 6115,
+      "endMs": 6200,
+      "startChar": 85,
+      "endChar": 93
+    },
+    {
+      "startMs": 6200,
+      "endMs": 6360,
+      "startChar": 93,
+      "endChar": 98
+    },
+    {
+      "startMs": 6360,
+      "endMs": 8160,
+      "startChar": 98,
+      "endChar": 102
+    },
+    {
+      "startMs": 8160,
+      "endMs": 8400,
+      "startChar": 102,
+      "endChar": 107
+    },
+    {
+      "startMs": 8400,
+      "endMs": 8800,
+      "startChar": 107,
+      "endChar": 110
+    },
+    {
+      "startMs": 8800,
+      "endMs": 9000,
+      "startChar": 110,
+      "endChar": 115
+    },
+    {
+      "startMs": 9000,
+      "endMs": 9240,
+      "startChar": 115,
+      "endChar": 128
+    },
+    {
+      "startMs": 9240,
+      "endMs": 10200,
+      "startChar": 128,
+      "endChar": 132
+    },
+    {
+      "startMs": 10200,
+      "endMs": 10760,
+      "startChar": 132,
+      "endChar": 138
+    },
+    {
+      "startMs": 10760,
+      "endMs": 11080,
+      "startChar": 138,
+      "endChar": 149
+    },
+    {
+      "startMs": 11080,
+      "endMs": 11400,
+      "startChar": 149,
+      "endChar": 152
+    },
+    {
+      "startMs": 11400,
+      "endMs": 11720,
+      "startChar": 152,
+      "endChar": 156
+    },
+    {
+      "startMs": 11720,
+      "endMs": 11960,
+      "startChar": 156,
+      "endChar": 161
+    },
+    {
+      "startMs": 11960,
+      "endMs": 12160,
+      "startChar": 161,
+      "endChar": 166
+    },
+    {
+      "startMs": 12160,
+      "endMs": 12380,
+      "startChar": 166,
+      "endChar": 168
+    },
+    {
+      "startMs": 12380,
+      "endMs": 12600,
+      "startChar": 168,
+      "endChar": 173
+    },
+    {
+      "startMs": 12600,
+      "endMs": 13360,
+      "startChar": 173,
+      "endChar": 182
+    },
+    {
+      "startMs": 13360,
+      "endMs": 13540,
+      "startChar": 182,
+      "endChar": 184
+    },
+    {
+      "startMs": 13540,
+      "endMs": 13720,
+      "startChar": 184,
+      "endChar": 191
+    }
+  ]
+}

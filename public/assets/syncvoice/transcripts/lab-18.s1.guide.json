@@ -1,0 +1,230 @@
+{
+  "version": 1,
+  "externalId": "lab-18.s1.guide",
+  "text": "Drag the Access Stride slider from one up through two, four, and thirty-two. Watch the bars stack up taller and taller on Bank 0 as every thirty-second word wraps right back into the exact same checkout lane.",
+  "durationMs": 17240,
+  "cues": [
+    {
+      "startMs": 0,
+      "endMs": 75,
+      "startChar": 0,
+      "endChar": 5
+    },
+    {
+      "startMs": 75,
+      "endMs": 150,
+      "startChar": 5,
+      "endChar": 9
+    },
+    {
+      "startMs": 150,
+      "endMs": 225,
+      "startChar": 9,
+      "endChar": 16
+    },
+    {
+      "startMs": 225,
+      "endMs": 1280,
+      "startChar": 16,
+      "endChar": 23
+    },
+    {
+      "startMs": 1280,
+      "endMs": 1720,
+      "startChar": 23,
+      "endChar": 30
+    },
+    {
+      "startMs": 1720,
+      "endMs": 2160,
+      "startChar": 30,
+      "endChar": 35
+    },
+    {
+      "startMs": 2160,
+      "endMs": 2640,
+      "startChar": 35,
+      "endChar": 39
+    },
+    {
+      "startMs": 2640,
+      "endMs": 3200,
+      "startChar": 39,
+      "endChar": 42
+    },
+    {
+      "startMs": 3200,
+      "endMs": 3480,
+      "startChar": 42,
+      "endChar": 50
+    },
+    {
+      "startMs": 3480,
+      "endMs": 3920,
+      "startChar": 50,
+      "endChar": 55
+    },
+    {
+      "startMs": 3920,
+      "endMs": 4520,
+      "startChar": 55,
+      "endChar": 61
+    },
+    {
+      "startMs": 4520,
+      "endMs": 5200,
+      "startChar": 61,
+      "endChar": 65
+    },
+    {
+      "startMs": 5200,
+      "endMs": 5560,
+      "startChar": 65,
+      "endChar": 77
+    },
+    {
+      "startMs": 5560,
+      "endMs": 6200,
+      "startChar": 77,
+      "endChar": 83
+    },
+    {
+      "startMs": 6200,
+      "endMs": 6320,
+      "startChar": 83,
+      "endChar": 87
+    },
+    {
+      "startMs": 6320,
+      "endMs": 6400,
+      "startChar": 87,
+      "endChar": 92
+    },
+    {
+      "startMs": 6400,
+      "endMs": 7800,
+      "startChar": 92,
+      "endChar": 98
+    },
+    {
+      "startMs": 7800,
+      "endMs": 8280,
+      "startChar": 98,
+      "endChar": 101
+    },
+    {
+      "startMs": 8280,
+      "endMs": 8520,
+      "startChar": 101,
+      "endChar": 108
+    },
+    {
+      "startMs": 8520,
+      "endMs": 9160,
+      "startChar": 108,
+      "endChar": 112
+    },
+    {
+      "startMs": 9160,
+      "endMs": 9440,
+      "startChar": 112,
+      "endChar": 119
+    },
+    {
+      "startMs": 9440,
+      "endMs": 9960,
+      "startChar": 119,
+      "endChar": 122
+    },
+    {
+      "startMs": 9960,
+      "endMs": 10200,
+      "startChar": 122,
+      "endChar": 127
+    },
+    {
+      "startMs": 10200,
+      "endMs": 10520,
+      "startChar": 127,
+      "endChar": 129
+    },
+    {
+      "startMs": 10520,
+      "endMs": 10780,
+      "startChar": 129,
+      "endChar": 132
+    },
+    {
+      "startMs": 10780,
+      "endMs": 11040,
+      "startChar": 132,
+      "endChar": 138
+    },
+    {
+      "startMs": 11040,
+      "endMs": 12040,
+      "startChar": 138,
+      "endChar": 152
+    },
+    {
+      "startMs": 12040,
+      "endMs": 12960,
+      "startChar": 152,
+      "endChar": 157
+    },
+    {
+      "startMs": 12960,
+      "endMs": 13400,
+      "startChar": 157,
+      "endChar": 163
+    },
+    {
+      "startMs": 13400,
+      "endMs": 13840,
+      "startChar": 163,
+      "endChar": 169
+    },
+    {
+      "startMs": 13840,
+      "endMs": 14200,
+      "startChar": 169,
+      "endChar": 174
+    },
+    {
+      "startMs": 14200,
+      "endMs": 14600,
+      "startChar": 174,
+      "endChar": 179
+    },
+    {
+      "startMs": 14600,
+      "endMs": 14880,
+      "startChar": 179,
+      "endChar": 183
+    },
+    {
+      "startMs": 14880,
+      "endMs": 15080,
+      "startChar": 183,
+      "endChar": 189
+    },
+    {
+      "startMs": 15080,
+      "endMs": 15800,
+      "startChar": 189,
+      "endChar": 194
+    },
+    {
+      "startMs": 15800,
+      "endMs": 16200,
+      "startChar": 194,
+      "endChar": 203
+    },
+    {
+      "startMs": 16200,
+      "endMs": 16640,
+      "startChar": 203,
+      "endChar": 208
+    }
+  ]
+}

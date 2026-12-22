@@ -1,0 +1,308 @@
+{
+  "version": 1,
+  "externalId": "lab-36.s2.trap",
+  "text": "Drag the Ring Wave scrubber from Wave 1 through Wave 6. During Waves 1 to 3 — Reduce-Scatter — slices circulate and add up until each GPU holds one finished quarter; during Waves 4 to 6 — All-Gather — those finished quarters circle around so every GPU owns all four.",
+  "durationMs": 21640,
+  "cues": [
+    {
+      "startMs": 0,
+      "endMs": 75,
+      "startChar": 0,
+      "endChar": 5
+    },
+    {
+      "startMs": 75,
+      "endMs": 150,
+      "startChar": 5,
+      "endChar": 9
+    },
+    {
+      "startMs": 150,
+      "endMs": 225,
+      "startChar": 9,
+      "endChar": 14
+    },
+    {
+      "startMs": 225,
+      "endMs": 1160,
+      "startChar": 14,
+      "endChar": 19
+    },
+    {
+      "startMs": 1160,
+      "endMs": 1480,
+      "startChar": 19,
+      "endChar": 28
+    },
+    {
+      "startMs": 1480,
+      "endMs": 2000,
+      "startChar": 28,
+      "endChar": 33
+    },
+    {
+      "startMs": 2000,
+      "endMs": 2360,
+      "startChar": 33,
+      "endChar": 38
+    },
+    {
+      "startMs": 2360,
+      "endMs": 2640,
+      "startChar": 38,
+      "endChar": 40
+    },
+    {
+      "startMs": 2640,
+      "endMs": 3160,
+      "startChar": 40,
+      "endChar": 48
+    },
+    {
+      "startMs": 3160,
+      "endMs": 3520,
+      "startChar": 48,
+      "endChar": 53
+    },
+    {
+      "startMs": 3520,
+      "endMs": 3840,
+      "startChar": 53,
+      "endChar": 56
+    },
+    {
+      "startMs": 3840,
+      "endMs": 4320,
+      "startChar": 56,
+      "endChar": 63
+    },
+    {
+      "startMs": 4320,
+      "endMs": 4395,
+      "startChar": 63,
+      "endChar": 69
+    },
+    {
+      "startMs": 4395,
+      "endMs": 5720,
+      "startChar": 69,
+      "endChar": 71
+    },
+    {
+      "startMs": 5720,
+      "endMs": 5860,
+      "startChar": 71,
+      "endChar": 74
+    },
+    {
+      "startMs": 5860,
+      "endMs": 6000,
+      "startChar": 74,
+      "endChar": 76
+    },
+    {
+      "startMs": 6000,
+      "endMs": 6600,
+      "startChar": 76,
+      "endChar": 78
+    },
+    {
+      "startMs": 6600,
+      "endMs": 6800,
+      "startChar": 78,
+      "endChar": 93
+    },
+    {
+      "startMs": 6800,
+      "endMs": 7300,
+      "startChar": 93,
+      "endChar": 95
+    },
+    {
+      "startMs": 7300,
+      "endMs": 7800,
+      "startChar": 95,
+      "endChar": 102
+    },
+    {
+      "startMs": 7800,
+      "endMs": 7875,
+      "startChar": 102,
+      "endChar": 112
+    },
+    {
+      "startMs": 7875,
+      "endMs": 9400,
+      "startChar": 112,
+      "endChar": 116
+    },
+    {
+      "startMs": 9400,
+      "endMs": 9680,
+      "startChar": 116,
+      "endChar": 120
+    },
+    {
+      "startMs": 9680,
+      "endMs": 9920,
+      "startChar": 120,
+      "endChar": 123
+    },
+    {
+      "startMs": 9920,
+      "endMs": 10200,
+      "startChar": 123,
+      "endChar": 129
+    },
+    {
+      "startMs": 10200,
+      "endMs": 10640,
+      "startChar": 129,
+      "endChar": 134
+    },
+    {
+      "startMs": 10640,
+      "endMs": 11000,
+      "startChar": 134,
+      "endChar": 138
+    },
+    {
+      "startMs": 11000,
+      "endMs": 11720,
+      "startChar": 138,
+      "endChar": 144
+    },
+    {
+      "startMs": 11720,
+      "endMs": 12160,
+      "startChar": 144,
+      "endChar": 148
+    },
+    {
+      "startMs": 12160,
+      "endMs": 12520,
+      "startChar": 148,
+      "endChar": 157
+    },
+    {
+      "startMs": 12520,
+      "endMs": 12920,
+      "startChar": 157,
+      "endChar": 166
+    },
+    {
+      "startMs": 12920,
+      "endMs": 13360,
+      "startChar": 166,
+      "endChar": 173
+    },
+    {
+      "startMs": 13360,
+      "endMs": 13480,
+      "startChar": 173,
+      "endChar": 179
+    },
+    {
+      "startMs": 13480,
+      "endMs": 14560,
+      "startChar": 179,
+      "endChar": 181
+    },
+    {
+      "startMs": 14560,
+      "endMs": 14680,
+      "startChar": 181,
+      "endChar": 184
+    },
+    {
+      "startMs": 14680,
+      "endMs": 14800,
+      "startChar": 184,
+      "endChar": 186
+    },
+    {
+      "startMs": 14800,
+      "endMs": 15520,
+      "startChar": 186,
+      "endChar": 188
+    },
+    {
+      "startMs": 15520,
+      "endMs": 15600,
+      "startChar": 188,
+      "endChar": 199
+    },
+    {
+      "startMs": 15600,
+      "endMs": 15960,
+      "startChar": 199,
+      "endChar": 201
+    },
+    {
+      "startMs": 15960,
+      "endMs": 16320,
+      "startChar": 201,
+      "endChar": 207
+    },
+    {
+      "startMs": 16320,
+      "endMs": 17120,
+      "startChar": 207,
+      "endChar": 216
+    },
+    {
+      "startMs": 17120,
+      "endMs": 17520,
+      "startChar": 216,
+      "endChar": 225
+    },
+    {
+      "startMs": 17520,
+      "endMs": 18040,
+      "startChar": 225,
+      "endChar": 232
+    },
+    {
+      "startMs": 18040,
+      "endMs": 18480,
+      "startChar": 232,
+      "endChar": 239
+    },
+    {
+      "startMs": 18480,
+      "endMs": 19000,
+      "startChar": 239,
+      "endChar": 242
+    },
+    {
+      "startMs": 19000,
+      "endMs": 19360,
+      "startChar": 242,
+      "endChar": 248
+    },
+    {
+      "startMs": 19360,
+      "endMs": 19680,
+      "startChar": 248,
+      "endChar": 252
+    },
+    {
+      "startMs": 19680,
+      "endMs": 20400,
+      "startChar": 252,
+      "endChar": 257
+    },
+    {
+      "startMs": 20400,
+      "endMs": 20880,
+      "startChar": 257,
+      "endChar": 261
+    },
+    {
+      "startMs": 20880,
+      "endMs": 21040,
+      "startChar": 261,
+      "endChar": 266
+    }
+  ]
+}

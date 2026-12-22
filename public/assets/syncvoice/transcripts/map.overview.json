@@ -1,0 +1,314 @@
+{
+  "version": 1,
+  "externalId": "map.overview",
+  "text": "Here is the whole road ahead. Modules 1 through 5 teach how threads march and share fast memory, then Module 6 climbs matrix multiply while Module 7 unlocks streams and shuffles, all meeting in Tensor Cores and modern AI clusters at the bottom. Tap any lab chip to jump straight in.",
+  "durationMs": 21760,
+  "cues": [
+    {
+      "startMs": 0,
+      "endMs": 75,
+      "startChar": 0,
+      "endChar": 5
+    },
+    {
+      "startMs": 75,
+      "endMs": 150,
+      "startChar": 5,
+      "endChar": 8
+    },
+    {
+      "startMs": 150,
+      "endMs": 225,
+      "startChar": 8,
+      "endChar": 12
+    },
+    {
+      "startMs": 225,
+      "endMs": 300,
+      "startChar": 12,
+      "endChar": 18
+    },
+    {
+      "startMs": 300,
+      "endMs": 1200,
+      "startChar": 18,
+      "endChar": 23
+    },
+    {
+      "startMs": 1200,
+      "endMs": 1600,
+      "startChar": 23,
+      "endChar": 30
+    },
+    {
+      "startMs": 1600,
+      "endMs": 2160,
+      "startChar": 30,
+      "endChar": 38
+    },
+    {
+      "startMs": 2160,
+      "endMs": 2235,
+      "startChar": 38,
+      "endChar": 40
+    },
+    {
+      "startMs": 2235,
+      "endMs": 3600,
+      "startChar": 40,
+      "endChar": 48
+    },
+    {
+      "startMs": 3600,
+      "endMs": 3840,
+      "startChar": 48,
+      "endChar": 50
+    },
+    {
+      "startMs": 3840,
+      "endMs": 4320,
+      "startChar": 50,
+      "endChar": 56
+    },
+    {
+      "startMs": 4320,
+      "endMs": 4680,
+      "startChar": 56,
+      "endChar": 60
+    },
+    {
+      "startMs": 4680,
+      "endMs": 4880,
+      "startChar": 60,
+      "endChar": 68
+    },
+    {
+      "startMs": 4880,
+      "endMs": 5440,
+      "startChar": 68,
+      "endChar": 74
+    },
+    {
+      "startMs": 5440,
+      "endMs": 5680,
+      "startChar": 74,
+      "endChar": 78
+    },
+    {
+      "startMs": 5680,
+      "endMs": 5920,
+      "startChar": 78,
+      "endChar": 84
+    },
+    {
+      "startMs": 5920,
+      "endMs": 6400,
+      "startChar": 84,
+      "endChar": 89
+    },
+    {
+      "startMs": 6400,
+      "endMs": 6760,
+      "startChar": 89,
+      "endChar": 97
+    },
+    {
+      "startMs": 6760,
+      "endMs": 7000,
+      "startChar": 97,
+      "endChar": 102
+    },
+    {
+      "startMs": 7000,
+      "endMs": 7240,
+      "startChar": 102,
+      "endChar": 109
+    },
+    {
+      "startMs": 7240,
+      "endMs": 7315,
+      "startChar": 109,
+      "endChar": 111
+    },
+    {
+      "startMs": 7315,
+      "endMs": 8960,
+      "startChar": 111,
+      "endChar": 118
+    },
+    {
+      "startMs": 8960,
+      "endMs": 9480,
+      "startChar": 118,
+      "endChar": 125
+    },
+    {
+      "startMs": 9480,
+      "endMs": 9960,
+      "startChar": 125,
+      "endChar": 134
+    },
+    {
+      "startMs": 9960,
+      "endMs": 10560,
+      "startChar": 134,
+      "endChar": 140
+    },
+    {
+      "startMs": 10560,
+      "endMs": 11120,
+      "startChar": 140,
+      "endChar": 147
+    },
+    {
+      "startMs": 11120,
+      "endMs": 11560,
+      "startChar": 147,
+      "endChar": 149
+    },
+    {
+      "startMs": 11560,
+      "endMs": 12120,
+      "startChar": 149,
+      "endChar": 157
+    },
+    {
+      "startMs": 12120,
+      "endMs": 12720,
+      "startChar": 157,
+      "endChar": 165
+    },
+    {
+      "startMs": 12720,
+      "endMs": 13020,
+      "startChar": 165,
+      "endChar": 169
+    },
+    {
+      "startMs": 13020,
+      "endMs": 13320,
+      "startChar": 169,
+      "endChar": 179
+    },
+    {
+      "startMs": 13320,
+      "endMs": 14000,
+      "startChar": 179,
+      "endChar": 183
+    },
+    {
+      "startMs": 14000,
+      "endMs": 14075,
+      "startChar": 183,
+      "endChar": 191
+    },
+    {
+      "startMs": 14075,
+      "endMs": 15040,
+      "startChar": 191,
+      "endChar": 194
+    },
+    {
+      "startMs": 15040,
+      "endMs": 15280,
+      "startChar": 194,
+      "endChar": 201
+    },
+    {
+      "startMs": 15280,
+      "endMs": 15760,
+      "startChar": 201,
+      "endChar": 207
+    },
+    {
+      "startMs": 15760,
+      "endMs": 16280,
+      "startChar": 207,
+      "endChar": 211
+    },
+    {
+      "startMs": 16280,
+      "endMs": 16640,
+      "startChar": 211,
+      "endChar": 218
+    },
+    {
+      "startMs": 16640,
+      "endMs": 17080,
+      "startChar": 218,
+      "endChar": 221
+    },
+    {
+      "startMs": 17080,
+      "endMs": 17320,
+      "startChar": 221,
+      "endChar": 230
+    },
+    {
+      "startMs": 17320,
+      "endMs": 17600,
+      "startChar": 230,
+      "endChar": 233
+    },
+    {
+      "startMs": 17600,
+      "endMs": 17880,
+      "startChar": 233,
+      "endChar": 237
+    },
+    {
+      "startMs": 17880,
+      "endMs": 18120,
+      "startChar": 237,
+      "endChar": 245
+    },
+    {
+      "startMs": 18120,
+      "endMs": 18560,
+      "startChar": 245,
+      "endChar": 249
+    },
+    {
+      "startMs": 18560,
+      "endMs": 18640,
+      "startChar": 249,
+      "endChar": 253
+    },
+    {
+      "startMs": 18640,
+      "endMs": 19800,
+      "startChar": 253,
+      "endChar": 257
+    },
+    {
+      "startMs": 19800,
+      "endMs": 20080,
+      "startChar": 257,
+      "endChar": 262
+    },
+    {
+      "startMs": 20080,
+      "endMs": 20260,
+      "startChar": 262,
+      "endChar": 265
+    },
+    {
+      "startMs": 20260,
+      "endMs": 20440,
+      "startChar": 265,
+      "endChar": 270
+    },
+    {
+      "startMs": 20440,
+      "endMs": 20880,
+      "startChar": 270,
+      "endChar": 279
+    },
+    {
+      "startMs": 20880,
+      "endMs": 21280,
+      "startChar": 279,
+      "endChar": 282
+    }
+  ]
+}

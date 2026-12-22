@@ -1,0 +1,260 @@
+{
+  "version": 1,
+  "externalId": "lab-27.s2.trap",
+  "text": "Now tap Stage 3 First Add on Load. Notice why Stage 2 was still wasteful: half its threads loaded one number and went straight home without doing a single addition. Letting each thread add two numbers on arrival halves the blocks needed.",
+  "durationMs": 17560,
+  "cues": [
+    {
+      "startMs": 0,
+      "endMs": 75,
+      "startChar": 0,
+      "endChar": 4
+    },
+    {
+      "startMs": 75,
+      "endMs": 150,
+      "startChar": 4,
+      "endChar": 8
+    },
+    {
+      "startMs": 150,
+      "endMs": 225,
+      "startChar": 8,
+      "endChar": 14
+    },
+    {
+      "startMs": 225,
+      "endMs": 1400,
+      "startChar": 14,
+      "endChar": 16
+    },
+    {
+      "startMs": 1400,
+      "endMs": 2040,
+      "startChar": 16,
+      "endChar": 22
+    },
+    {
+      "startMs": 2040,
+      "endMs": 2600,
+      "startChar": 22,
+      "endChar": 26
+    },
+    {
+      "startMs": 2600,
+      "endMs": 2920,
+      "startChar": 26,
+      "endChar": 29
+    },
+    {
+      "startMs": 2920,
+      "endMs": 3120,
+      "startChar": 29,
+      "endChar": 35
+    },
+    {
+      "startMs": 3120,
+      "endMs": 3600,
+      "startChar": 35,
+      "endChar": 42
+    },
+    {
+      "startMs": 3600,
+      "endMs": 4400,
+      "startChar": 42,
+      "endChar": 46
+    },
+    {
+      "startMs": 4400,
+      "endMs": 4600,
+      "startChar": 46,
+      "endChar": 52
+    },
+    {
+      "startMs": 4600,
+      "endMs": 5080,
+      "startChar": 52,
+      "endChar": 54
+    },
+    {
+      "startMs": 5080,
+      "endMs": 5480,
+      "startChar": 54,
+      "endChar": 58
+    },
+    {
+      "startMs": 5480,
+      "endMs": 5720,
+      "startChar": 58,
+      "endChar": 64
+    },
+    {
+      "startMs": 5720,
+      "endMs": 6000,
+      "startChar": 64,
+      "endChar": 74
+    },
+    {
+      "startMs": 6000,
+      "endMs": 6600,
+      "startChar": 74,
+      "endChar": 79
+    },
+    {
+      "startMs": 6600,
+      "endMs": 6675,
+      "startChar": 79,
+      "endChar": 83
+    },
+    {
+      "startMs": 6675,
+      "endMs": 7480,
+      "startChar": 83,
+      "endChar": 91
+    },
+    {
+      "startMs": 7480,
+      "endMs": 7920,
+      "startChar": 91,
+      "endChar": 98
+    },
+    {
+      "startMs": 7920,
+      "endMs": 8400,
+      "startChar": 98,
+      "endChar": 102
+    },
+    {
+      "startMs": 8400,
+      "endMs": 8680,
+      "startChar": 102,
+      "endChar": 109
+    },
+    {
+      "startMs": 8680,
+      "endMs": 9240,
+      "startChar": 109,
+      "endChar": 113
+    },
+    {
+      "startMs": 9240,
+      "endMs": 9600,
+      "startChar": 113,
+      "endChar": 118
+    },
+    {
+      "startMs": 9600,
+      "endMs": 9800,
+      "startChar": 118,
+      "endChar": 127
+    },
+    {
+      "startMs": 9800,
+      "endMs": 10160,
+      "startChar": 127,
+      "endChar": 132
+    },
+    {
+      "startMs": 10160,
+      "endMs": 10480,
+      "startChar": 132,
+      "endChar": 140
+    },
+    {
+      "startMs": 10480,
+      "endMs": 10880,
+      "startChar": 140,
+      "endChar": 146
+    },
+    {
+      "startMs": 10880,
+      "endMs": 11060,
+      "startChar": 146,
+      "endChar": 148
+    },
+    {
+      "startMs": 11060,
+      "endMs": 11240,
+      "startChar": 148,
+      "endChar": 155
+    },
+    {
+      "startMs": 11240,
+      "endMs": 11760,
+      "startChar": 155,
+      "endChar": 165
+    },
+    {
+      "startMs": 11760,
+      "endMs": 12320,
+      "startChar": 165,
+      "endChar": 173
+    },
+    {
+      "startMs": 12320,
+      "endMs": 12400,
+      "startChar": 173,
+      "endChar": 178
+    },
+    {
+      "startMs": 12400,
+      "endMs": 12475,
+      "startChar": 178,
+      "endChar": 185
+    },
+    {
+      "startMs": 12475,
+      "endMs": 14120,
+      "startChar": 185,
+      "endChar": 189
+    },
+    {
+      "startMs": 14120,
+      "endMs": 14480,
+      "startChar": 189,
+      "endChar": 193
+    },
+    {
+      "startMs": 14480,
+      "endMs": 14760,
+      "startChar": 193,
+      "endChar": 201
+    },
+    {
+      "startMs": 14760,
+      "endMs": 14980,
+      "startChar": 201,
+      "endChar": 204
+    },
+    {
+      "startMs": 14980,
+      "endMs": 15200,
+      "startChar": 204,
+      "endChar": 212
+    },
+    {
+      "startMs": 15200,
+      "endMs": 15920,
+      "startChar": 212,
+      "endChar": 219
+    },
+    {
+      "startMs": 15920,
+      "endMs": 16220,
+      "startChar": 219,
+      "endChar": 223
+    },
+    {
+      "startMs": 16220,
+      "endMs": 16520,
+      "startChar": 223,
+      "endChar": 230
+    },
+    {
+      "startMs": 16520,
+      "endMs": 16960,
+      "startChar": 230,
+      "endChar": 237
+    }
+  ]
+}

@@ -1,0 +1,182 @@
+{
+  "version": 1,
+  "externalId": "lab-08.bridge",
+  "text": "One dot-C-U file holds two worlds: CPU host code reserves VRAM and dispatches work, while double-underscore global marks the entry door where thousands of GPU threads wake up together.",
+  "durationMs": 15200,
+  "cues": [
+    {
+      "startMs": 0,
+      "endMs": 75,
+      "startChar": 0,
+      "endChar": 4
+    },
+    {
+      "startMs": 75,
+      "endMs": 150,
+      "startChar": 4,
+      "endChar": 12
+    },
+    {
+      "startMs": 150,
+      "endMs": 1520,
+      "startChar": 12,
+      "endChar": 17
+    },
+    {
+      "startMs": 1520,
+      "endMs": 2000,
+      "startChar": 17,
+      "endChar": 23
+    },
+    {
+      "startMs": 2000,
+      "endMs": 2520,
+      "startChar": 23,
+      "endChar": 27
+    },
+    {
+      "startMs": 2520,
+      "endMs": 2840,
+      "startChar": 27,
+      "endChar": 35
+    },
+    {
+      "startMs": 2840,
+      "endMs": 3440,
+      "startChar": 35,
+      "endChar": 39
+    },
+    {
+      "startMs": 3440,
+      "endMs": 4480,
+      "startChar": 39,
+      "endChar": 44
+    },
+    {
+      "startMs": 4480,
+      "endMs": 4840,
+      "startChar": 44,
+      "endChar": 49
+    },
+    {
+      "startMs": 4840,
+      "endMs": 5160,
+      "startChar": 49,
+      "endChar": 58
+    },
+    {
+      "startMs": 5160,
+      "endMs": 5680,
+      "startChar": 58,
+      "endChar": 63
+    },
+    {
+      "startMs": 5680,
+      "endMs": 6280,
+      "startChar": 63,
+      "endChar": 67
+    },
+    {
+      "startMs": 6280,
+      "endMs": 6560,
+      "startChar": 67,
+      "endChar": 78
+    },
+    {
+      "startMs": 6560,
+      "endMs": 7080,
+      "startChar": 78,
+      "endChar": 84
+    },
+    {
+      "startMs": 7080,
+      "endMs": 7560,
+      "startChar": 84,
+      "endChar": 90
+    },
+    {
+      "startMs": 7560,
+      "endMs": 8240,
+      "startChar": 90,
+      "endChar": 108
+    },
+    {
+      "startMs": 8240,
+      "endMs": 9400,
+      "startChar": 108,
+      "endChar": 115
+    },
+    {
+      "startMs": 9400,
+      "endMs": 10120,
+      "startChar": 115,
+      "endChar": 121
+    },
+    {
+      "startMs": 10120,
+      "endMs": 10340,
+      "startChar": 121,
+      "endChar": 125
+    },
+    {
+      "startMs": 10340,
+      "endMs": 10560,
+      "startChar": 125,
+      "endChar": 131
+    },
+    {
+      "startMs": 10560,
+      "endMs": 11040,
+      "startChar": 131,
+      "endChar": 136
+    },
+    {
+      "startMs": 11040,
+      "endMs": 11400,
+      "startChar": 136,
+      "endChar": 142
+    },
+    {
+      "startMs": 11400,
+      "endMs": 11800,
+      "startChar": 142,
+      "endChar": 152
+    },
+    {
+      "startMs": 11800,
+      "endMs": 12640,
+      "startChar": 152,
+      "endChar": 155
+    },
+    {
+      "startMs": 12640,
+      "endMs": 12840,
+      "startChar": 155,
+      "endChar": 159
+    },
+    {
+      "startMs": 12840,
+      "endMs": 13400,
+      "startChar": 159,
+      "endChar": 167
+    },
+    {
+      "startMs": 13400,
+      "endMs": 13960,
+      "startChar": 167,
+      "endChar": 172
+    },
+    {
+      "startMs": 13960,
+      "endMs": 14100,
+      "startChar": 172,
+      "endChar": 175
+    },
+    {
+      "startMs": 14100,
+      "endMs": 14240,
+      "startChar": 175,
+      "endChar": 184
+    }
+  ]
+}

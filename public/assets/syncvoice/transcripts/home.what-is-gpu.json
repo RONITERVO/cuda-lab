@@ -1,0 +1,284 @@
+{
+  "version": 1,
+  "externalId": "home.what-is-gpu",
+  "text": "Picture painting a giant fence with two million boards. A CPU is four super-fast master painters, while a GPU is ten thousand helpers each holding their own brush. When everyone can paint their own board at the same time, the thousand helpers finish in a blink.",
+  "durationMs": 21560,
+  "cues": [
+    {
+      "startMs": 0,
+      "endMs": 75,
+      "startChar": 0,
+      "endChar": 8
+    },
+    {
+      "startMs": 75,
+      "endMs": 150,
+      "startChar": 8,
+      "endChar": 17
+    },
+    {
+      "startMs": 150,
+      "endMs": 1200,
+      "startChar": 17,
+      "endChar": 19
+    },
+    {
+      "startMs": 1200,
+      "endMs": 1360,
+      "startChar": 19,
+      "endChar": 25
+    },
+    {
+      "startMs": 1360,
+      "endMs": 2160,
+      "startChar": 25,
+      "endChar": 31
+    },
+    {
+      "startMs": 2160,
+      "endMs": 2720,
+      "startChar": 31,
+      "endChar": 36
+    },
+    {
+      "startMs": 2720,
+      "endMs": 3040,
+      "startChar": 36,
+      "endChar": 40
+    },
+    {
+      "startMs": 3040,
+      "endMs": 3560,
+      "startChar": 40,
+      "endChar": 48
+    },
+    {
+      "startMs": 3560,
+      "endMs": 4200,
+      "startChar": 48,
+      "endChar": 56
+    },
+    {
+      "startMs": 4200,
+      "endMs": 4800,
+      "startChar": 56,
+      "endChar": 58
+    },
+    {
+      "startMs": 4800,
+      "endMs": 4875,
+      "startChar": 58,
+      "endChar": 62
+    },
+    {
+      "startMs": 4875,
+      "endMs": 4950,
+      "startChar": 62,
+      "endChar": 65
+    },
+    {
+      "startMs": 4950,
+      "endMs": 5025,
+      "startChar": 65,
+      "endChar": 70
+    },
+    {
+      "startMs": 5025,
+      "endMs": 7280,
+      "startChar": 70,
+      "endChar": 81
+    },
+    {
+      "startMs": 7280,
+      "endMs": 8120,
+      "startChar": 81,
+      "endChar": 88
+    },
+    {
+      "startMs": 8120,
+      "endMs": 8560,
+      "startChar": 88,
+      "endChar": 98
+    },
+    {
+      "startMs": 8560,
+      "endMs": 9160,
+      "startChar": 98,
+      "endChar": 104
+    },
+    {
+      "startMs": 9160,
+      "endMs": 9240,
+      "startChar": 104,
+      "endChar": 106
+    },
+    {
+      "startMs": 9240,
+      "endMs": 9840,
+      "startChar": 106,
+      "endChar": 110
+    },
+    {
+      "startMs": 9840,
+      "endMs": 10680,
+      "startChar": 110,
+      "endChar": 113
+    },
+    {
+      "startMs": 10680,
+      "endMs": 11000,
+      "startChar": 113,
+      "endChar": 117
+    },
+    {
+      "startMs": 11000,
+      "endMs": 11440,
+      "startChar": 117,
+      "endChar": 126
+    },
+    {
+      "startMs": 11440,
+      "endMs": 12080,
+      "startChar": 126,
+      "endChar": 134
+    },
+    {
+      "startMs": 12080,
+      "endMs": 12640,
+      "startChar": 134,
+      "endChar": 139
+    },
+    {
+      "startMs": 12640,
+      "endMs": 13120,
+      "startChar": 139,
+      "endChar": 147
+    },
+    {
+      "startMs": 13120,
+      "endMs": 13480,
+      "startChar": 147,
+      "endChar": 153
+    },
+    {
+      "startMs": 13480,
+      "endMs": 13720,
+      "startChar": 153,
+      "endChar": 157
+    },
+    {
+      "startMs": 13720,
+      "endMs": 13920,
+      "startChar": 157,
+      "endChar": 164
+    },
+    {
+      "startMs": 13920,
+      "endMs": 14360,
+      "startChar": 164,
+      "endChar": 169
+    },
+    {
+      "startMs": 14360,
+      "endMs": 14435,
+      "startChar": 169,
+      "endChar": 178
+    },
+    {
+      "startMs": 14435,
+      "endMs": 15800,
+      "startChar": 178,
+      "endChar": 182
+    },
+    {
+      "startMs": 15800,
+      "endMs": 16000,
+      "startChar": 182,
+      "endChar": 188
+    },
+    {
+      "startMs": 16000,
+      "endMs": 16360,
+      "startChar": 188,
+      "endChar": 194
+    },
+    {
+      "startMs": 16360,
+      "endMs": 16640,
+      "startChar": 194,
+      "endChar": 198
+    },
+    {
+      "startMs": 16640,
+      "endMs": 16920,
+      "startChar": 198,
+      "endChar": 204
+    },
+    {
+      "startMs": 16920,
+      "endMs": 17280,
+      "startChar": 204,
+      "endChar": 207
+    },
+    {
+      "startMs": 17280,
+      "endMs": 17355,
+      "startChar": 207,
+      "endChar": 211
+    },
+    {
+      "startMs": 17355,
+      "endMs": 17430,
+      "startChar": 211,
+      "endChar": 216
+    },
+    {
+      "startMs": 17430,
+      "endMs": 17960,
+      "startChar": 216,
+      "endChar": 222
+    },
+    {
+      "startMs": 17960,
+      "endMs": 18180,
+      "startChar": 222,
+      "endChar": 226
+    },
+    {
+      "startMs": 18180,
+      "endMs": 18400,
+      "startChar": 226,
+      "endChar": 235
+    },
+    {
+      "startMs": 18400,
+      "endMs": 18475,
+      "startChar": 235,
+      "endChar": 243
+    },
+    {
+      "startMs": 18475,
+      "endMs": 20000,
+      "startChar": 243,
+      "endChar": 250
+    },
+    {
+      "startMs": 20000,
+      "endMs": 20640,
+      "startChar": 250,
+      "endChar": 253
+    },
+    {
+      "startMs": 20640,
+      "endMs": 20740,
+      "startChar": 253,
+      "endChar": 255
+    },
+    {
+      "startMs": 20740,
+      "endMs": 20840,
+      "startChar": 255,
+      "endChar": 261
+    }
+  ]
+}

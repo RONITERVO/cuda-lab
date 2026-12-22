@@ -1,0 +1,206 @@
+{
+  "version": 1,
+  "externalId": "lab-28.s1.guide",
+  "text": "Keep Direct Global atomicAdd selected and drag Hot-Bin Data Skew up to ninety percent. Watch Bin 0 tower up in red as over nine hundred threads serialize single-file on one global memory address.",
+  "durationMs": 16920,
+  "cues": [
+    {
+      "startMs": 0,
+      "endMs": 75,
+      "startChar": 0,
+      "endChar": 5
+    },
+    {
+      "startMs": 75,
+      "endMs": 150,
+      "startChar": 5,
+      "endChar": 12
+    },
+    {
+      "startMs": 150,
+      "endMs": 1080,
+      "startChar": 12,
+      "endChar": 19
+    },
+    {
+      "startMs": 1080,
+      "endMs": 1600,
+      "startChar": 19,
+      "endChar": 29
+    },
+    {
+      "startMs": 1600,
+      "endMs": 2480,
+      "startChar": 29,
+      "endChar": 38
+    },
+    {
+      "startMs": 2480,
+      "endMs": 3200,
+      "startChar": 38,
+      "endChar": 42
+    },
+    {
+      "startMs": 3200,
+      "endMs": 3800,
+      "startChar": 42,
+      "endChar": 47
+    },
+    {
+      "startMs": 3800,
+      "endMs": 4320,
+      "startChar": 47,
+      "endChar": 55
+    },
+    {
+      "startMs": 4320,
+      "endMs": 5040,
+      "startChar": 55,
+      "endChar": 60
+    },
+    {
+      "startMs": 5040,
+      "endMs": 5360,
+      "startChar": 60,
+      "endChar": 65
+    },
+    {
+      "startMs": 5360,
+      "endMs": 5840,
+      "startChar": 65,
+      "endChar": 68
+    },
+    {
+      "startMs": 5840,
+      "endMs": 6160,
+      "startChar": 68,
+      "endChar": 71
+    },
+    {
+      "startMs": 6160,
+      "endMs": 6320,
+      "startChar": 71,
+      "endChar": 78
+    },
+    {
+      "startMs": 6320,
+      "endMs": 6680,
+      "startChar": 78,
+      "endChar": 87
+    },
+    {
+      "startMs": 6680,
+      "endMs": 7320,
+      "startChar": 87,
+      "endChar": 93
+    },
+    {
+      "startMs": 7320,
+      "endMs": 8160,
+      "startChar": 93,
+      "endChar": 97
+    },
+    {
+      "startMs": 8160,
+      "endMs": 8520,
+      "startChar": 97,
+      "endChar": 99
+    },
+    {
+      "startMs": 8520,
+      "endMs": 9000,
+      "startChar": 99,
+      "endChar": 105
+    },
+    {
+      "startMs": 9000,
+      "endMs": 9680,
+      "startChar": 105,
+      "endChar": 108
+    },
+    {
+      "startMs": 9680,
+      "endMs": 9960,
+      "startChar": 108,
+      "endChar": 111
+    },
+    {
+      "startMs": 9960,
+      "endMs": 10200,
+      "startChar": 111,
+      "endChar": 115
+    },
+    {
+      "startMs": 10200,
+      "endMs": 10640,
+      "startChar": 115,
+      "endChar": 118
+    },
+    {
+      "startMs": 10640,
+      "endMs": 11120,
+      "startChar": 118,
+      "endChar": 123
+    },
+    {
+      "startMs": 11120,
+      "endMs": 11400,
+      "startChar": 123,
+      "endChar": 128
+    },
+    {
+      "startMs": 11400,
+      "endMs": 11920,
+      "startChar": 128,
+      "endChar": 136
+    },
+    {
+      "startMs": 11920,
+      "endMs": 12440,
+      "startChar": 136,
+      "endChar": 144
+    },
+    {
+      "startMs": 12440,
+      "endMs": 13040,
+      "startChar": 144,
+      "endChar": 154
+    },
+    {
+      "startMs": 13040,
+      "endMs": 13960,
+      "startChar": 154,
+      "endChar": 166
+    },
+    {
+      "startMs": 13960,
+      "endMs": 14840,
+      "startChar": 166,
+      "endChar": 169
+    },
+    {
+      "startMs": 14840,
+      "endMs": 15120,
+      "startChar": 169,
+      "endChar": 173
+    },
+    {
+      "startMs": 15120,
+      "endMs": 15440,
+      "startChar": 173,
+      "endChar": 180
+    },
+    {
+      "startMs": 15440,
+      "endMs": 15800,
+      "startChar": 180,
+      "endChar": 187
+    },
+    {
+      "startMs": 15800,
+      "endMs": 16160,
+      "startChar": 187,
+      "endChar": 195
+    }
+  ]
+}

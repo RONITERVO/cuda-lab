@@ -1,0 +1,224 @@
+{
+  "version": 1,
+  "externalId": "lab-27.s1.guide",
+  "text": "Look at Stage 1 Interleaved Modulo: active threads sit scattered every second, fourth, and eighth seat, splitting warps and hitting bank conflicts. Tap Stage 2 Sequential Contiguous to pack active players tightly into the front warps.",
+  "durationMs": 17920,
+  "cues": [
+    {
+      "startMs": 0,
+      "endMs": 75,
+      "startChar": 0,
+      "endChar": 5
+    },
+    {
+      "startMs": 75,
+      "endMs": 150,
+      "startChar": 5,
+      "endChar": 8
+    },
+    {
+      "startMs": 150,
+      "endMs": 225,
+      "startChar": 8,
+      "endChar": 14
+    },
+    {
+      "startMs": 225,
+      "endMs": 1080,
+      "startChar": 14,
+      "endChar": 16
+    },
+    {
+      "startMs": 1080,
+      "endMs": 1520,
+      "startChar": 16,
+      "endChar": 28
+    },
+    {
+      "startMs": 1520,
+      "endMs": 2280,
+      "startChar": 28,
+      "endChar": 36
+    },
+    {
+      "startMs": 2280,
+      "endMs": 2960,
+      "startChar": 36,
+      "endChar": 43
+    },
+    {
+      "startMs": 2960,
+      "endMs": 3035,
+      "startChar": 43,
+      "endChar": 51
+    },
+    {
+      "startMs": 3035,
+      "endMs": 4280,
+      "startChar": 51,
+      "endChar": 55
+    },
+    {
+      "startMs": 4280,
+      "endMs": 4600,
+      "startChar": 55,
+      "endChar": 65
+    },
+    {
+      "startMs": 4600,
+      "endMs": 5280,
+      "startChar": 65,
+      "endChar": 71
+    },
+    {
+      "startMs": 5280,
+      "endMs": 5760,
+      "startChar": 71,
+      "endChar": 79
+    },
+    {
+      "startMs": 5760,
+      "endMs": 6520,
+      "startChar": 79,
+      "endChar": 87
+    },
+    {
+      "startMs": 6520,
+      "endMs": 7040,
+      "startChar": 87,
+      "endChar": 91
+    },
+    {
+      "startMs": 7040,
+      "endMs": 7440,
+      "startChar": 91,
+      "endChar": 98
+    },
+    {
+      "startMs": 7440,
+      "endMs": 7680,
+      "startChar": 98,
+      "endChar": 104
+    },
+    {
+      "startMs": 7680,
+      "endMs": 8120,
+      "startChar": 104,
+      "endChar": 114
+    },
+    {
+      "startMs": 8120,
+      "endMs": 8840,
+      "startChar": 114,
+      "endChar": 120
+    },
+    {
+      "startMs": 8840,
+      "endMs": 9360,
+      "startChar": 120,
+      "endChar": 124
+    },
+    {
+      "startMs": 9360,
+      "endMs": 9600,
+      "startChar": 124,
+      "endChar": 132
+    },
+    {
+      "startMs": 9600,
+      "endMs": 9960,
+      "startChar": 132,
+      "endChar": 137
+    },
+    {
+      "startMs": 9960,
+      "endMs": 10240,
+      "startChar": 137,
+      "endChar": 148
+    },
+    {
+      "startMs": 10240,
+      "endMs": 10880,
+      "startChar": 148,
+      "endChar": 152
+    },
+    {
+      "startMs": 10880,
+      "endMs": 10955,
+      "startChar": 152,
+      "endChar": 158
+    },
+    {
+      "startMs": 10955,
+      "endMs": 12320,
+      "startChar": 158,
+      "endChar": 160
+    },
+    {
+      "startMs": 12320,
+      "endMs": 12680,
+      "startChar": 160,
+      "endChar": 171
+    },
+    {
+      "startMs": 12680,
+      "endMs": 13440,
+      "startChar": 171,
+      "endChar": 182
+    },
+    {
+      "startMs": 13440,
+      "endMs": 13880,
+      "startChar": 182,
+      "endChar": 185
+    },
+    {
+      "startMs": 13880,
+      "endMs": 14320,
+      "startChar": 185,
+      "endChar": 190
+    },
+    {
+      "startMs": 14320,
+      "endMs": 15000,
+      "startChar": 190,
+      "endChar": 197
+    },
+    {
+      "startMs": 15000,
+      "endMs": 15440,
+      "startChar": 197,
+      "endChar": 205
+    },
+    {
+      "startMs": 15440,
+      "endMs": 15960,
+      "startChar": 205,
+      "endChar": 213
+    },
+    {
+      "startMs": 15960,
+      "endMs": 16440,
+      "startChar": 213,
+      "endChar": 218
+    },
+    {
+      "startMs": 16440,
+      "endMs": 16620,
+      "startChar": 218,
+      "endChar": 222
+    },
+    {
+      "startMs": 16620,
+      "endMs": 16800,
+      "startChar": 222,
+      "endChar": 228
+    },
+    {
+      "startMs": 16800,
+      "endMs": 17160,
+      "startChar": 228,
+      "endChar": 234
+    }
+  ]
+}

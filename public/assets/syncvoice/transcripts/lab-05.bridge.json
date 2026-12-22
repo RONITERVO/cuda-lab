@@ -1,0 +1,278 @@
+{
+  "version": 1,
+  "externalId": "lab-05.bridge",
+  "text": "Every 1D CUDA kernel starts with the same two lines: block I D times block size plus thread I D gives each thread its global seat number, and if index is less than N protects memory whenever N does not divide evenly by block size.",
+  "durationMs": 18320,
+  "cues": [
+    {
+      "startMs": 0,
+      "endMs": 407,
+      "startChar": 0,
+      "endChar": 6
+    },
+    {
+      "startMs": 407,
+      "endMs": 814,
+      "startChar": 6,
+      "endChar": 9
+    },
+    {
+      "startMs": 814,
+      "endMs": 1221,
+      "startChar": 9,
+      "endChar": 14
+    },
+    {
+      "startMs": 1221,
+      "endMs": 1628,
+      "startChar": 14,
+      "endChar": 21
+    },
+    {
+      "startMs": 1628,
+      "endMs": 2036,
+      "startChar": 21,
+      "endChar": 28
+    },
+    {
+      "startMs": 2036,
+      "endMs": 2443,
+      "startChar": 28,
+      "endChar": 33
+    },
+    {
+      "startMs": 2443,
+      "endMs": 2850,
+      "startChar": 33,
+      "endChar": 37
+    },
+    {
+      "startMs": 2850,
+      "endMs": 3257,
+      "startChar": 37,
+      "endChar": 42
+    },
+    {
+      "startMs": 3257,
+      "endMs": 3664,
+      "startChar": 42,
+      "endChar": 46
+    },
+    {
+      "startMs": 3664,
+      "endMs": 4071,
+      "startChar": 46,
+      "endChar": 53
+    },
+    {
+      "startMs": 4071,
+      "endMs": 4478,
+      "startChar": 53,
+      "endChar": 59
+    },
+    {
+      "startMs": 4478,
+      "endMs": 4885,
+      "startChar": 59,
+      "endChar": 61
+    },
+    {
+      "startMs": 4885,
+      "endMs": 5292,
+      "startChar": 61,
+      "endChar": 63
+    },
+    {
+      "startMs": 5292,
+      "endMs": 5700,
+      "startChar": 63,
+      "endChar": 69
+    },
+    {
+      "startMs": 5700,
+      "endMs": 6107,
+      "startChar": 69,
+      "endChar": 75
+    },
+    {
+      "startMs": 6107,
+      "endMs": 6514,
+      "startChar": 75,
+      "endChar": 80
+    },
+    {
+      "startMs": 6514,
+      "endMs": 6921,
+      "startChar": 80,
+      "endChar": 85
+    },
+    {
+      "startMs": 6921,
+      "endMs": 7328,
+      "startChar": 85,
+      "endChar": 92
+    },
+    {
+      "startMs": 7328,
+      "endMs": 7735,
+      "startChar": 92,
+      "endChar": 94
+    },
+    {
+      "startMs": 7735,
+      "endMs": 8142,
+      "startChar": 94,
+      "endChar": 96
+    },
+    {
+      "startMs": 8142,
+      "endMs": 8549,
+      "startChar": 96,
+      "endChar": 102
+    },
+    {
+      "startMs": 8549,
+      "endMs": 8956,
+      "startChar": 102,
+      "endChar": 107
+    },
+    {
+      "startMs": 8956,
+      "endMs": 9364,
+      "startChar": 107,
+      "endChar": 114
+    },
+    {
+      "startMs": 9364,
+      "endMs": 9771,
+      "startChar": 114,
+      "endChar": 118
+    },
+    {
+      "startMs": 9771,
+      "endMs": 10178,
+      "startChar": 118,
+      "endChar": 125
+    },
+    {
+      "startMs": 10178,
+      "endMs": 10585,
+      "startChar": 125,
+      "endChar": 130
+    },
+    {
+      "startMs": 10585,
+      "endMs": 10992,
+      "startChar": 130,
+      "endChar": 138
+    },
+    {
+      "startMs": 10992,
+      "endMs": 11399,
+      "startChar": 138,
+      "endChar": 142
+    },
+    {
+      "startMs": 11399,
+      "endMs": 11806,
+      "startChar": 142,
+      "endChar": 145
+    },
+    {
+      "startMs": 11806,
+      "endMs": 12213,
+      "startChar": 145,
+      "endChar": 151
+    },
+    {
+      "startMs": 12213,
+      "endMs": 12620,
+      "startChar": 151,
+      "endChar": 154
+    },
+    {
+      "startMs": 12620,
+      "endMs": 13028,
+      "startChar": 154,
+      "endChar": 159
+    },
+    {
+      "startMs": 13028,
+      "endMs": 13435,
+      "startChar": 159,
+      "endChar": 164
+    },
+    {
+      "startMs": 13435,
+      "endMs": 13842,
+      "startChar": 164,
+      "endChar": 166
+    },
+    {
+      "startMs": 13842,
+      "endMs": 14249,
+      "startChar": 166,
+      "endChar": 175
+    },
+    {
+      "startMs": 14249,
+      "endMs": 14656,
+      "startChar": 175,
+      "endChar": 182
+    },
+    {
+      "startMs": 14656,
+      "endMs": 15063,
+      "startChar": 182,
+      "endChar": 191
+    },
+    {
+      "startMs": 15063,
+      "endMs": 15470,
+      "startChar": 191,
+      "endChar": 193
+    },
+    {
+      "startMs": 15470,
+      "endMs": 15877,
+      "startChar": 193,
+      "endChar": 198
+    },
+    {
+      "startMs": 15877,
+      "endMs": 16284,
+      "startChar": 198,
+      "endChar": 202
+    },
+    {
+      "startMs": 16284,
+      "endMs": 16692,
+      "startChar": 202,
+      "endChar": 209
+    },
+    {
+      "startMs": 16692,
+      "endMs": 17099,
+      "startChar": 209,
+      "endChar": 216
+    },
+    {
+      "startMs": 17099,
+      "endMs": 17506,
+      "startChar": 216,
+      "endChar": 219
+    },
+    {
+      "startMs": 17506,
+      "endMs": 17913,
+      "startChar": 219,
+      "endChar": 225
+    },
+    {
+      "startMs": 17913,
+      "endMs": 18320,
+      "startChar": 225,
+      "endChar": 230
+    }
+  ]
+}

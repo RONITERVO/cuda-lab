@@ -1,0 +1,260 @@
+{
+  "version": 1,
+  "externalId": "lab-35.s2.trap",
+  "text": "Now tap Warp-Specialized — two TMA Producers plus six WGMMA Consumers — and set Circular SRAM Ring Stages to 1 Stage. With only one slot on the lazy-Susan, runners cannot load the next tile until chefs finish eating from that lone slot.",
+  "durationMs": 19160,
+  "cues": [
+    {
+      "startMs": 0,
+      "endMs": 75,
+      "startChar": 0,
+      "endChar": 4
+    },
+    {
+      "startMs": 75,
+      "endMs": 150,
+      "startChar": 4,
+      "endChar": 8
+    },
+    {
+      "startMs": 150,
+      "endMs": 1120,
+      "startChar": 8,
+      "endChar": 25
+    },
+    {
+      "startMs": 1120,
+      "endMs": 2520,
+      "startChar": 25,
+      "endChar": 27
+    },
+    {
+      "startMs": 2520,
+      "endMs": 2720,
+      "startChar": 27,
+      "endChar": 31
+    },
+    {
+      "startMs": 2720,
+      "endMs": 3040,
+      "startChar": 31,
+      "endChar": 35
+    },
+    {
+      "startMs": 3040,
+      "endMs": 3600,
+      "startChar": 35,
+      "endChar": 45
+    },
+    {
+      "startMs": 3600,
+      "endMs": 4320,
+      "startChar": 45,
+      "endChar": 50
+    },
+    {
+      "startMs": 4320,
+      "endMs": 4920,
+      "startChar": 50,
+      "endChar": 54
+    },
+    {
+      "startMs": 4920,
+      "endMs": 5440,
+      "startChar": 54,
+      "endChar": 60
+    },
+    {
+      "startMs": 5440,
+      "endMs": 6720,
+      "startChar": 60,
+      "endChar": 70
+    },
+    {
+      "startMs": 6720,
+      "endMs": 7440,
+      "startChar": 70,
+      "endChar": 72
+    },
+    {
+      "startMs": 7440,
+      "endMs": 7680,
+      "startChar": 72,
+      "endChar": 76
+    },
+    {
+      "startMs": 7680,
+      "endMs": 7960,
+      "startChar": 76,
+      "endChar": 80
+    },
+    {
+      "startMs": 7960,
+      "endMs": 8240,
+      "startChar": 80,
+      "endChar": 89
+    },
+    {
+      "startMs": 8240,
+      "endMs": 8920,
+      "startChar": 89,
+      "endChar": 94
+    },
+    {
+      "startMs": 8920,
+      "endMs": 9520,
+      "startChar": 94,
+      "endChar": 99
+    },
+    {
+      "startMs": 9520,
+      "endMs": 9840,
+      "startChar": 99,
+      "endChar": 106
+    },
+    {
+      "startMs": 9840,
+      "endMs": 10440,
+      "startChar": 106,
+      "endChar": 109
+    },
+    {
+      "startMs": 10440,
+      "endMs": 10760,
+      "startChar": 109,
+      "endChar": 111
+    },
+    {
+      "startMs": 10760,
+      "endMs": 11000,
+      "startChar": 111,
+      "endChar": 118
+    },
+    {
+      "startMs": 11000,
+      "endMs": 11520,
+      "startChar": 118,
+      "endChar": 123
+    },
+    {
+      "startMs": 11520,
+      "endMs": 11600,
+      "startChar": 123,
+      "endChar": 128
+    },
+    {
+      "startMs": 11600,
+      "endMs": 12400,
+      "startChar": 128,
+      "endChar": 132
+    },
+    {
+      "startMs": 12400,
+      "endMs": 12680,
+      "startChar": 132,
+      "endChar": 137
+    },
+    {
+      "startMs": 12680,
+      "endMs": 12880,
+      "startChar": 137,
+      "endChar": 140
+    },
+    {
+      "startMs": 12880,
+      "endMs": 13080,
+      "startChar": 140,
+      "endChar": 144
+    },
+    {
+      "startMs": 13080,
+      "endMs": 13280,
+      "startChar": 144,
+      "endChar": 156
+    },
+    {
+      "startMs": 13280,
+      "endMs": 14120,
+      "startChar": 156,
+      "endChar": 164
+    },
+    {
+      "startMs": 14120,
+      "endMs": 14800,
+      "startChar": 164,
+      "endChar": 171
+    },
+    {
+      "startMs": 14800,
+      "endMs": 15320,
+      "startChar": 171,
+      "endChar": 176
+    },
+    {
+      "startMs": 15320,
+      "endMs": 15460,
+      "startChar": 176,
+      "endChar": 180
+    },
+    {
+      "startMs": 15460,
+      "endMs": 15600,
+      "startChar": 180,
+      "endChar": 185
+    },
+    {
+      "startMs": 15600,
+      "endMs": 16000,
+      "startChar": 185,
+      "endChar": 190
+    },
+    {
+      "startMs": 16000,
+      "endMs": 16360,
+      "startChar": 190,
+      "endChar": 196
+    },
+    {
+      "startMs": 16360,
+      "endMs": 16800,
+      "startChar": 196,
+      "endChar": 202
+    },
+    {
+      "startMs": 16800,
+      "endMs": 17200,
+      "startChar": 202,
+      "endChar": 209
+    },
+    {
+      "startMs": 17200,
+      "endMs": 17560,
+      "startChar": 209,
+      "endChar": 216
+    },
+    {
+      "startMs": 17560,
+      "endMs": 17880,
+      "startChar": 216,
+      "endChar": 221
+    },
+    {
+      "startMs": 17880,
+      "endMs": 18080,
+      "startChar": 221,
+      "endChar": 226
+    },
+    {
+      "startMs": 18080,
+      "endMs": 18320,
+      "startChar": 226,
+      "endChar": 231
+    },
+    {
+      "startMs": 18320,
+      "endMs": 18520,
+      "startChar": 231,
+      "endChar": 236
+    }
+  ]
+}

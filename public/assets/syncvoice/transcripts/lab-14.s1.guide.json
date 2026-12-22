@@ -1,0 +1,206 @@
+{
+  "version": 1,
+  "externalId": "lab-14.s1.guide",
+  "text": "Toggle back and forth between Read-Coalesced and Write-Coalesced modes. Watch the Read Bus and Write Bus meters trade places — whichever one is green forces the other one straight into thirty-two red sectors.",
+  "durationMs": 15520,
+  "cues": [
+    {
+      "startMs": 0,
+      "endMs": 75,
+      "startChar": 0,
+      "endChar": 7
+    },
+    {
+      "startMs": 75,
+      "endMs": 150,
+      "startChar": 7,
+      "endChar": 12
+    },
+    {
+      "startMs": 150,
+      "endMs": 225,
+      "startChar": 12,
+      "endChar": 16
+    },
+    {
+      "startMs": 225,
+      "endMs": 1000,
+      "startChar": 16,
+      "endChar": 22
+    },
+    {
+      "startMs": 1000,
+      "endMs": 1400,
+      "startChar": 22,
+      "endChar": 30
+    },
+    {
+      "startMs": 1400,
+      "endMs": 2040,
+      "startChar": 30,
+      "endChar": 45
+    },
+    {
+      "startMs": 2040,
+      "endMs": 3280,
+      "startChar": 45,
+      "endChar": 49
+    },
+    {
+      "startMs": 3280,
+      "endMs": 3760,
+      "startChar": 49,
+      "endChar": 65
+    },
+    {
+      "startMs": 3760,
+      "endMs": 4640,
+      "startChar": 65,
+      "endChar": 72
+    },
+    {
+      "startMs": 4640,
+      "endMs": 5160,
+      "startChar": 72,
+      "endChar": 78
+    },
+    {
+      "startMs": 5160,
+      "endMs": 5240,
+      "startChar": 78,
+      "endChar": 82
+    },
+    {
+      "startMs": 5240,
+      "endMs": 6240,
+      "startChar": 82,
+      "endChar": 87
+    },
+    {
+      "startMs": 6240,
+      "endMs": 6640,
+      "startChar": 87,
+      "endChar": 91
+    },
+    {
+      "startMs": 6640,
+      "endMs": 7080,
+      "startChar": 91,
+      "endChar": 95
+    },
+    {
+      "startMs": 7080,
+      "endMs": 7440,
+      "startChar": 95,
+      "endChar": 101
+    },
+    {
+      "startMs": 7440,
+      "endMs": 7760,
+      "startChar": 101,
+      "endChar": 105
+    },
+    {
+      "startMs": 7760,
+      "endMs": 8040,
+      "startChar": 105,
+      "endChar": 112
+    },
+    {
+      "startMs": 8040,
+      "endMs": 8480,
+      "startChar": 112,
+      "endChar": 118
+    },
+    {
+      "startMs": 8480,
+      "endMs": 8840,
+      "startChar": 118,
+      "endChar": 125
+    },
+    {
+      "startMs": 8840,
+      "endMs": 9400,
+      "startChar": 125,
+      "endChar": 127
+    },
+    {
+      "startMs": 9400,
+      "endMs": 9475,
+      "startChar": 127,
+      "endChar": 137
+    },
+    {
+      "startMs": 9475,
+      "endMs": 9550,
+      "startChar": 137,
+      "endChar": 141
+    },
+    {
+      "startMs": 9550,
+      "endMs": 10055,
+      "startChar": 141,
+      "endChar": 144
+    },
+    {
+      "startMs": 10055,
+      "endMs": 10560,
+      "startChar": 144,
+      "endChar": 150
+    },
+    {
+      "startMs": 10560,
+      "endMs": 11200,
+      "startChar": 150,
+      "endChar": 157
+    },
+    {
+      "startMs": 11200,
+      "endMs": 11800,
+      "startChar": 157,
+      "endChar": 161
+    },
+    {
+      "startMs": 11800,
+      "endMs": 12000,
+      "startChar": 161,
+      "endChar": 167
+    },
+    {
+      "startMs": 12000,
+      "endMs": 12320,
+      "startChar": 167,
+      "endChar": 171
+    },
+    {
+      "startMs": 12320,
+      "endMs": 12680,
+      "startChar": 171,
+      "endChar": 180
+    },
+    {
+      "startMs": 12680,
+      "endMs": 13240,
+      "startChar": 180,
+      "endChar": 185
+    },
+    {
+      "startMs": 13240,
+      "endMs": 13520,
+      "startChar": 185,
+      "endChar": 196
+    },
+    {
+      "startMs": 13520,
+      "endMs": 14280,
+      "startChar": 196,
+      "endChar": 200
+    },
+    {
+      "startMs": 14280,
+      "endMs": 14640,
+      "startChar": 200,
+      "endChar": 208
+    }
+  ]
+}

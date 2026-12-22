@@ -1,0 +1,224 @@
+{
+  "version": 1,
+  "externalId": "lab-16.bridge",
+  "text": "In CUDA, double-underscore syncthreads is a block-wide traffic light. Every sliding-tile loop in Shared SRAM needs two syncthreads calls: one right after loading the tile, and a second right before the next loop iteration overwrites it.",
+  "durationMs": 17960,
+  "cues": [
+    {
+      "startMs": 0,
+      "endMs": 499,
+      "startChar": 0,
+      "endChar": 3
+    },
+    {
+      "startMs": 499,
+      "endMs": 998,
+      "startChar": 3,
+      "endChar": 9
+    },
+    {
+      "startMs": 998,
+      "endMs": 1497,
+      "startChar": 9,
+      "endChar": 27
+    },
+    {
+      "startMs": 1497,
+      "endMs": 1996,
+      "startChar": 27,
+      "endChar": 39
+    },
+    {
+      "startMs": 1996,
+      "endMs": 2494,
+      "startChar": 39,
+      "endChar": 42
+    },
+    {
+      "startMs": 2494,
+      "endMs": 2993,
+      "startChar": 42,
+      "endChar": 44
+    },
+    {
+      "startMs": 2993,
+      "endMs": 3492,
+      "startChar": 44,
+      "endChar": 55
+    },
+    {
+      "startMs": 3492,
+      "endMs": 3991,
+      "startChar": 55,
+      "endChar": 63
+    },
+    {
+      "startMs": 3991,
+      "endMs": 4490,
+      "startChar": 63,
+      "endChar": 70
+    },
+    {
+      "startMs": 4490,
+      "endMs": 4989,
+      "startChar": 70,
+      "endChar": 76
+    },
+    {
+      "startMs": 4989,
+      "endMs": 5488,
+      "startChar": 76,
+      "endChar": 89
+    },
+    {
+      "startMs": 5488,
+      "endMs": 5987,
+      "startChar": 89,
+      "endChar": 94
+    },
+    {
+      "startMs": 5987,
+      "endMs": 6486,
+      "startChar": 94,
+      "endChar": 97
+    },
+    {
+      "startMs": 6486,
+      "endMs": 6984,
+      "startChar": 97,
+      "endChar": 104
+    },
+    {
+      "startMs": 6984,
+      "endMs": 7483,
+      "startChar": 104,
+      "endChar": 109
+    },
+    {
+      "startMs": 7483,
+      "endMs": 7982,
+      "startChar": 109,
+      "endChar": 115
+    },
+    {
+      "startMs": 7982,
+      "endMs": 8481,
+      "startChar": 115,
+      "endChar": 119
+    },
+    {
+      "startMs": 8481,
+      "endMs": 8980,
+      "startChar": 119,
+      "endChar": 131
+    },
+    {
+      "startMs": 8980,
+      "endMs": 9479,
+      "startChar": 131,
+      "endChar": 138
+    },
+    {
+      "startMs": 9479,
+      "endMs": 9978,
+      "startChar": 138,
+      "endChar": 142
+    },
+    {
+      "startMs": 9978,
+      "endMs": 10477,
+      "startChar": 142,
+      "endChar": 148
+    },
+    {
+      "startMs": 10477,
+      "endMs": 10976,
+      "startChar": 148,
+      "endChar": 154
+    },
+    {
+      "startMs": 10976,
+      "endMs": 11474,
+      "startChar": 154,
+      "endChar": 162
+    },
+    {
+      "startMs": 11474,
+      "endMs": 11973,
+      "startChar": 162,
+      "endChar": 166
+    },
+    {
+      "startMs": 11973,
+      "endMs": 12472,
+      "startChar": 166,
+      "endChar": 172
+    },
+    {
+      "startMs": 12472,
+      "endMs": 12971,
+      "startChar": 172,
+      "endChar": 176
+    },
+    {
+      "startMs": 12971,
+      "endMs": 13470,
+      "startChar": 176,
+      "endChar": 178
+    },
+    {
+      "startMs": 13470,
+      "endMs": 13969,
+      "startChar": 178,
+      "endChar": 185
+    },
+    {
+      "startMs": 13969,
+      "endMs": 14468,
+      "startChar": 185,
+      "endChar": 191
+    },
+    {
+      "startMs": 14468,
+      "endMs": 14967,
+      "startChar": 191,
+      "endChar": 198
+    },
+    {
+      "startMs": 14967,
+      "endMs": 15466,
+      "startChar": 198,
+      "endChar": 202
+    },
+    {
+      "startMs": 15466,
+      "endMs": 15964,
+      "startChar": 202,
+      "endChar": 207
+    },
+    {
+      "startMs": 15964,
+      "endMs": 16463,
+      "startChar": 207,
+      "endChar": 212
+    },
+    {
+      "startMs": 16463,
+      "endMs": 16962,
+      "startChar": 212,
+      "endChar": 222
+    },
+    {
+      "startMs": 16962,
+      "endMs": 17461,
+      "startChar": 222,
+      "endChar": 233
+    },
+    {
+      "startMs": 17461,
+      "endMs": 17960,
+      "startChar": 233,
+      "endChar": 236
+    }
+  ]
+}

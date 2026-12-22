@@ -1,0 +1,200 @@
+{
+  "version": 1,
+  "externalId": "lab-31.s2.trap",
+  "text": "Toggle Ping-Pong Double Buffering ON. Watch Load K-plus-one slide directly underneath Compute K on the timeline so the next tray is already waiting on the table the instant the current bite finishes.",
+  "durationMs": 14640,
+  "cues": [
+    {
+      "startMs": 0,
+      "endMs": 75,
+      "startChar": 0,
+      "endChar": 7
+    },
+    {
+      "startMs": 75,
+      "endMs": 150,
+      "startChar": 7,
+      "endChar": 17
+    },
+    {
+      "startMs": 150,
+      "endMs": 1160,
+      "startChar": 17,
+      "endChar": 24
+    },
+    {
+      "startMs": 1160,
+      "endMs": 1440,
+      "startChar": 24,
+      "endChar": 34
+    },
+    {
+      "startMs": 1440,
+      "endMs": 1960,
+      "startChar": 34,
+      "endChar": 38
+    },
+    {
+      "startMs": 1960,
+      "endMs": 2360,
+      "startChar": 38,
+      "endChar": 44
+    },
+    {
+      "startMs": 2360,
+      "endMs": 2435,
+      "startChar": 44,
+      "endChar": 49
+    },
+    {
+      "startMs": 2435,
+      "endMs": 3800,
+      "startChar": 49,
+      "endChar": 60
+    },
+    {
+      "startMs": 3800,
+      "endMs": 4840,
+      "startChar": 60,
+      "endChar": 66
+    },
+    {
+      "startMs": 4840,
+      "endMs": 5400,
+      "startChar": 66,
+      "endChar": 75
+    },
+    {
+      "startMs": 5400,
+      "endMs": 6200,
+      "startChar": 75,
+      "endChar": 86
+    },
+    {
+      "startMs": 6200,
+      "endMs": 6880,
+      "startChar": 86,
+      "endChar": 94
+    },
+    {
+      "startMs": 6880,
+      "endMs": 7360,
+      "startChar": 94,
+      "endChar": 96
+    },
+    {
+      "startMs": 7360,
+      "endMs": 7760,
+      "startChar": 96,
+      "endChar": 99
+    },
+    {
+      "startMs": 7760,
+      "endMs": 7860,
+      "startChar": 99,
+      "endChar": 103
+    },
+    {
+      "startMs": 7860,
+      "endMs": 7960,
+      "startChar": 103,
+      "endChar": 112
+    },
+    {
+      "startMs": 7960,
+      "endMs": 8640,
+      "startChar": 112,
+      "endChar": 115
+    },
+    {
+      "startMs": 8640,
+      "endMs": 8715,
+      "startChar": 115,
+      "endChar": 119
+    },
+    {
+      "startMs": 8715,
+      "endMs": 8790,
+      "startChar": 119,
+      "endChar": 124
+    },
+    {
+      "startMs": 8790,
+      "endMs": 9680,
+      "startChar": 124,
+      "endChar": 129
+    },
+    {
+      "startMs": 9680,
+      "endMs": 10040,
+      "startChar": 129,
+      "endChar": 132
+    },
+    {
+      "startMs": 10040,
+      "endMs": 10360,
+      "startChar": 132,
+      "endChar": 140
+    },
+    {
+      "startMs": 10360,
+      "endMs": 10960,
+      "startChar": 140,
+      "endChar": 148
+    },
+    {
+      "startMs": 10960,
+      "endMs": 11360,
+      "startChar": 148,
+      "endChar": 151
+    },
+    {
+      "startMs": 11360,
+      "endMs": 11440,
+      "startChar": 151,
+      "endChar": 155
+    },
+    {
+      "startMs": 11440,
+      "endMs": 11520,
+      "startChar": 155,
+      "endChar": 161
+    },
+    {
+      "startMs": 11520,
+      "endMs": 11800,
+      "startChar": 161,
+      "endChar": 165
+    },
+    {
+      "startMs": 11800,
+      "endMs": 12080,
+      "startChar": 165,
+      "endChar": 173
+    },
+    {
+      "startMs": 12080,
+      "endMs": 12520,
+      "startChar": 173,
+      "endChar": 177
+    },
+    {
+      "startMs": 12520,
+      "endMs": 12960,
+      "startChar": 177,
+      "endChar": 185
+    },
+    {
+      "startMs": 12960,
+      "endMs": 13560,
+      "startChar": 185,
+      "endChar": 190
+    },
+    {
+      "startMs": 13560,
+      "endMs": 13840,
+      "startChar": 190,
+      "endChar": 199
+    }
+  ]
+}

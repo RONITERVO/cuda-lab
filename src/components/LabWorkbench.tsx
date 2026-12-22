@@ -24,6 +24,7 @@ import { AppHeader } from './AppHeader';
 import { CodeMirrorPanel } from './CodeMirrorPanel';
 import { RooflineHud } from './RooflineHud';
 import { InlineCodeText } from './InlineCodeText';
+import { useCopilotTelemetry } from '../copilot/telemetryContext';
 
 interface LabWorkbenchProps {
   labId: string;
@@ -78,6 +79,7 @@ export function LabWorkbench({
   const [liveRoofline, setLiveRoofline] = useState<RooflinePoint | null>(null);
   const [mobileSheet, setMobileSheet] = useState<'code' | 'roofline' | null>(null);
   const [hadStage0Mistake, setHadStage0Mistake] = useState(false);
+  const { updateTelemetry, registerCallbacks } = useCopilotTelemetry();
 
   // Sync lab visit + reset per-lab local UI state on lab change
   useEffect(() => {
@@ -145,7 +147,52 @@ export function LabWorkbench({
     [recordRooflinePoint]
   );
 
-  if (!lab || !mod) {
+  const progress = lab ? getLabProgress(lab.id) : null;
+  const currentStageDone = progress ? progress.stagesCompleted.includes(stageIndex) : false;
+  const labMastered = lab ? isLabMastered(lab.id) : false;
+  const nextLabId = lab ? getNextLabId(lab.id) : null;
+  const prevLabId = lab ? getPrevLabId(lab.id) : null;
+
+  const advanceNext = useCallback(() => {
+    setDiagnostic(null);
+    setShowHint(false);
+    if (stageIndex < 2) {
+      setStageIndex(stageIndex + 1);
+    } else if (nextLabId) {
+      onOpenLab(nextLabId);
+    } else {
+      onOpenReport();
+    }
+  }, [stageIndex, nextLabId, onOpenLab, onOpenReport]);
+
+  // Stream live lab telemetry + workbench actions to the overscreen Silicon Pet Copilot
+  useEffect(() => {
+    if (!lab) return;
+    updateTelemetry({
+      surface: 'lab',
+      labId: lab.id,
+      stageIndex,
+      sandboxMode,
+      currentStageDone,
+      labMastered,
+      diagnosticCode: diagnostic?.code ?? null,
+    });
+  }, [lab, stageIndex, sandboxMode, currentStageDone, labMastered, diagnostic?.code, updateTelemetry]);
+
+  useEffect(() => {
+    registerCallbacks({
+      onAdvanceStage: advanceNext,
+      onOpenLab,
+      onOpenRamp: (rampId) => setActiveRamp(rampId),
+      onToggleSandbox: () => {
+        setSandboxMode((v) => !v);
+        setDiagnostic(null);
+      },
+      onHighlightToken: setHighlightedToken,
+    });
+  }, [advanceNext, onOpenLab, registerCallbacks, setActiveRamp]);
+
+  if (!lab || !mod || !progress) {
     return (
       <>
         <AppHeader onBrandClick={onGoHome} />
@@ -160,12 +207,7 @@ export function LabWorkbench({
   }
 
   const LabComponent = LAB_REGISTRY[lab.id];
-  const progress = getLabProgress(lab.id);
   const currentStage = lab.stages[stageIndex];
-  const currentStageDone = progress.stagesCompleted.includes(stageIndex);
-  const labMastered = isLabMastered(lab.id);
-  const nextLabId = getNextLabId(lab.id);
-  const prevLabId = getPrevLabId(lab.id);
   const nextLab = nextLabId ? getLabById(nextLabId) : undefined;
   const showGpuBar = Boolean(lab.supportsMultiGpu || sandboxMode);
   const depthMeta = DEPTH_LABELS.find((d) => d.id === state.depth) ?? DEPTH_LABELS[0];
@@ -181,18 +223,6 @@ export function LabWorkbench({
     setStageIndex(idx);
     setDiagnostic(null);
     setShowHint(false);
-  };
-
-  const advanceNext = () => {
-    setDiagnostic(null);
-    setShowHint(false);
-    if (stageIndex < 2) {
-      setStageIndex(stageIndex + 1);
-    } else if (nextLabId) {
-      onOpenLab(nextLabId);
-    } else {
-      onOpenReport();
-    }
   };
 
   const nextLabel =

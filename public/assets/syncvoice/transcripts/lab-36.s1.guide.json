@@ -1,0 +1,242 @@
+{
+  "version": 1,
+  "externalId": "lab-36.s1.guide",
+  "text": "Look at GPU 0 choking in red under PCIe Parameter Server mode, where one leader has to receive and resend everything. Switch topology to PCIe Pipelined Ring so all four links carry equal quarter-slices at the exact same time.",
+  "durationMs": 19040,
+  "cues": [
+    {
+      "startMs": 0,
+      "endMs": 75,
+      "startChar": 0,
+      "endChar": 5
+    },
+    {
+      "startMs": 75,
+      "endMs": 150,
+      "startChar": 5,
+      "endChar": 8
+    },
+    {
+      "startMs": 150,
+      "endMs": 225,
+      "startChar": 8,
+      "endChar": 12
+    },
+    {
+      "startMs": 225,
+      "endMs": 1320,
+      "startChar": 12,
+      "endChar": 14
+    },
+    {
+      "startMs": 1320,
+      "endMs": 1840,
+      "startChar": 14,
+      "endChar": 22
+    },
+    {
+      "startMs": 1840,
+      "endMs": 2640,
+      "startChar": 22,
+      "endChar": 25
+    },
+    {
+      "startMs": 2640,
+      "endMs": 2880,
+      "startChar": 25,
+      "endChar": 29
+    },
+    {
+      "startMs": 2880,
+      "endMs": 3320,
+      "startChar": 29,
+      "endChar": 35
+    },
+    {
+      "startMs": 3320,
+      "endMs": 3720,
+      "startChar": 35,
+      "endChar": 40
+    },
+    {
+      "startMs": 3720,
+      "endMs": 4600,
+      "startChar": 40,
+      "endChar": 50
+    },
+    {
+      "startMs": 4600,
+      "endMs": 5160,
+      "startChar": 50,
+      "endChar": 57
+    },
+    {
+      "startMs": 5160,
+      "endMs": 5480,
+      "startChar": 57,
+      "endChar": 63
+    },
+    {
+      "startMs": 5480,
+      "endMs": 5880,
+      "startChar": 63,
+      "endChar": 69
+    },
+    {
+      "startMs": 5880,
+      "endMs": 6360,
+      "startChar": 69,
+      "endChar": 73
+    },
+    {
+      "startMs": 6360,
+      "endMs": 6720,
+      "startChar": 73,
+      "endChar": 80
+    },
+    {
+      "startMs": 6720,
+      "endMs": 7120,
+      "startChar": 80,
+      "endChar": 84
+    },
+    {
+      "startMs": 7120,
+      "endMs": 7240,
+      "startChar": 84,
+      "endChar": 87
+    },
+    {
+      "startMs": 7240,
+      "endMs": 7360,
+      "startChar": 87,
+      "endChar": 95
+    },
+    {
+      "startMs": 7360,
+      "endMs": 8160,
+      "startChar": 95,
+      "endChar": 99
+    },
+    {
+      "startMs": 8160,
+      "endMs": 8520,
+      "startChar": 99,
+      "endChar": 106
+    },
+    {
+      "startMs": 8520,
+      "endMs": 9160,
+      "startChar": 106,
+      "endChar": 118
+    },
+    {
+      "startMs": 9160,
+      "endMs": 9800,
+      "startChar": 118,
+      "endChar": 125
+    },
+    {
+      "startMs": 9800,
+      "endMs": 9880,
+      "startChar": 125,
+      "endChar": 134
+    },
+    {
+      "startMs": 9880,
+      "endMs": 11360,
+      "startChar": 134,
+      "endChar": 137
+    },
+    {
+      "startMs": 11360,
+      "endMs": 11560,
+      "startChar": 137,
+      "endChar": 142
+    },
+    {
+      "startMs": 11560,
+      "endMs": 12480,
+      "startChar": 142,
+      "endChar": 152
+    },
+    {
+      "startMs": 12480,
+      "endMs": 13080,
+      "startChar": 152,
+      "endChar": 157
+    },
+    {
+      "startMs": 13080,
+      "endMs": 13480,
+      "startChar": 157,
+      "endChar": 160
+    },
+    {
+      "startMs": 13480,
+      "endMs": 13960,
+      "startChar": 160,
+      "endChar": 164
+    },
+    {
+      "startMs": 13960,
+      "endMs": 14280,
+      "startChar": 164,
+      "endChar": 169
+    },
+    {
+      "startMs": 14280,
+      "endMs": 14560,
+      "startChar": 169,
+      "endChar": 175
+    },
+    {
+      "startMs": 14560,
+      "endMs": 14920,
+      "startChar": 175,
+      "endChar": 181
+    },
+    {
+      "startMs": 14920,
+      "endMs": 15400,
+      "startChar": 181,
+      "endChar": 187
+    },
+    {
+      "startMs": 15400,
+      "endMs": 15960,
+      "startChar": 187,
+      "endChar": 202
+    },
+    {
+      "startMs": 15960,
+      "endMs": 16960,
+      "startChar": 202,
+      "endChar": 205
+    },
+    {
+      "startMs": 16960,
+      "endMs": 17060,
+      "startChar": 205,
+      "endChar": 209
+    },
+    {
+      "startMs": 17060,
+      "endMs": 17160,
+      "startChar": 209,
+      "endChar": 215
+    },
+    {
+      "startMs": 17160,
+      "endMs": 18000,
+      "startChar": 215,
+      "endChar": 220
+    },
+    {
+      "startMs": 18000,
+      "endMs": 18320,
+      "startChar": 220,
+      "endChar": 225
+    }
+  ]
+}

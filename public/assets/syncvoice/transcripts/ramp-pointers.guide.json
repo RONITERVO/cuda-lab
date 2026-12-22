@@ -1,0 +1,230 @@
+{
+  "version": 1,
+  "externalId": "ramp-pointers.guide",
+  "text": "Drag the index slider or tap different lockers in the grid, then try switching the base address button. No matter where the row starts, slot I always lives at the start address plus I times four bytes.",
+  "durationMs": 13760,
+  "cues": [
+    {
+      "startMs": 0,
+      "endMs": 75,
+      "startChar": 0,
+      "endChar": 5
+    },
+    {
+      "startMs": 75,
+      "endMs": 150,
+      "startChar": 5,
+      "endChar": 9
+    },
+    {
+      "startMs": 150,
+      "endMs": 225,
+      "startChar": 9,
+      "endChar": 15
+    },
+    {
+      "startMs": 225,
+      "endMs": 1200,
+      "startChar": 15,
+      "endChar": 22
+    },
+    {
+      "startMs": 1200,
+      "endMs": 1720,
+      "startChar": 22,
+      "endChar": 25
+    },
+    {
+      "startMs": 1720,
+      "endMs": 2000,
+      "startChar": 25,
+      "endChar": 29
+    },
+    {
+      "startMs": 2000,
+      "endMs": 2400,
+      "startChar": 29,
+      "endChar": 39
+    },
+    {
+      "startMs": 2400,
+      "endMs": 2720,
+      "startChar": 39,
+      "endChar": 47
+    },
+    {
+      "startMs": 2720,
+      "endMs": 2900,
+      "startChar": 47,
+      "endChar": 50
+    },
+    {
+      "startMs": 2900,
+      "endMs": 3080,
+      "startChar": 50,
+      "endChar": 54
+    },
+    {
+      "startMs": 3080,
+      "endMs": 3240,
+      "startChar": 54,
+      "endChar": 60
+    },
+    {
+      "startMs": 3240,
+      "endMs": 3680,
+      "startChar": 60,
+      "endChar": 65
+    },
+    {
+      "startMs": 3680,
+      "endMs": 3760,
+      "startChar": 65,
+      "endChar": 69
+    },
+    {
+      "startMs": 3760,
+      "endMs": 4560,
+      "startChar": 69,
+      "endChar": 79
+    },
+    {
+      "startMs": 4560,
+      "endMs": 4800,
+      "startChar": 79,
+      "endChar": 83
+    },
+    {
+      "startMs": 4800,
+      "endMs": 5040,
+      "startChar": 83,
+      "endChar": 88
+    },
+    {
+      "startMs": 5040,
+      "endMs": 5480,
+      "startChar": 88,
+      "endChar": 96
+    },
+    {
+      "startMs": 5480,
+      "endMs": 5800,
+      "startChar": 96,
+      "endChar": 104
+    },
+    {
+      "startMs": 5800,
+      "endMs": 5947,
+      "startChar": 104,
+      "endChar": 107
+    },
+    {
+      "startMs": 5947,
+      "endMs": 6093,
+      "startChar": 107,
+      "endChar": 114
+    },
+    {
+      "startMs": 6093,
+      "endMs": 6240,
+      "startChar": 114,
+      "endChar": 120
+    },
+    {
+      "startMs": 6240,
+      "endMs": 6315,
+      "startChar": 120,
+      "endChar": 124
+    },
+    {
+      "startMs": 6315,
+      "endMs": 6390,
+      "startChar": 124,
+      "endChar": 128
+    },
+    {
+      "startMs": 6390,
+      "endMs": 6465,
+      "startChar": 128,
+      "endChar": 136
+    },
+    {
+      "startMs": 6465,
+      "endMs": 8360,
+      "startChar": 136,
+      "endChar": 141
+    },
+    {
+      "startMs": 8360,
+      "endMs": 8920,
+      "startChar": 141,
+      "endChar": 143
+    },
+    {
+      "startMs": 8920,
+      "endMs": 9360,
+      "startChar": 143,
+      "endChar": 150
+    },
+    {
+      "startMs": 9360,
+      "endMs": 10000,
+      "startChar": 150,
+      "endChar": 156
+    },
+    {
+      "startMs": 10000,
+      "endMs": 10400,
+      "startChar": 156,
+      "endChar": 159
+    },
+    {
+      "startMs": 10400,
+      "endMs": 10475,
+      "startChar": 159,
+      "endChar": 163
+    },
+    {
+      "startMs": 10475,
+      "endMs": 10550,
+      "startChar": 163,
+      "endChar": 169
+    },
+    {
+      "startMs": 10550,
+      "endMs": 11040,
+      "startChar": 169,
+      "endChar": 177
+    },
+    {
+      "startMs": 11040,
+      "endMs": 11520,
+      "startChar": 177,
+      "endChar": 182
+    },
+    {
+      "startMs": 11520,
+      "endMs": 12000,
+      "startChar": 182,
+      "endChar": 184
+    },
+    {
+      "startMs": 12000,
+      "endMs": 12400,
+      "startChar": 184,
+      "endChar": 190
+    },
+    {
+      "startMs": 12400,
+      "endMs": 12800,
+      "startChar": 190,
+      "endChar": 195
+    },
+    {
+      "startMs": 12800,
+      "endMs": 13040,
+      "startChar": 195,
+      "endChar": 201
+    }
+  ]
+}

@@ -1,0 +1,242 @@
+{
+  "version": 1,
+  "externalId": "lab-15.s3.fix",
+  "text": "Switch the eight-field dataset to Struct of Arrays and tap any field like dot-Y or dot-Z. Every single field now streams at one hundred percent sector efficiency — eight times less memory traffic without changing a single math equation.",
+  "durationMs": 17200,
+  "cues": [
+    {
+      "startMs": 0,
+      "endMs": 441,
+      "startChar": 0,
+      "endChar": 7
+    },
+    {
+      "startMs": 441,
+      "endMs": 882,
+      "startChar": 7,
+      "endChar": 11
+    },
+    {
+      "startMs": 882,
+      "endMs": 1323,
+      "startChar": 11,
+      "endChar": 23
+    },
+    {
+      "startMs": 1323,
+      "endMs": 1764,
+      "startChar": 23,
+      "endChar": 31
+    },
+    {
+      "startMs": 1764,
+      "endMs": 2205,
+      "startChar": 31,
+      "endChar": 34
+    },
+    {
+      "startMs": 2205,
+      "endMs": 2646,
+      "startChar": 34,
+      "endChar": 41
+    },
+    {
+      "startMs": 2646,
+      "endMs": 3087,
+      "startChar": 41,
+      "endChar": 44
+    },
+    {
+      "startMs": 3087,
+      "endMs": 3528,
+      "startChar": 44,
+      "endChar": 51
+    },
+    {
+      "startMs": 3528,
+      "endMs": 3969,
+      "startChar": 51,
+      "endChar": 55
+    },
+    {
+      "startMs": 3969,
+      "endMs": 4410,
+      "startChar": 55,
+      "endChar": 59
+    },
+    {
+      "startMs": 4410,
+      "endMs": 4851,
+      "startChar": 59,
+      "endChar": 63
+    },
+    {
+      "startMs": 4851,
+      "endMs": 5292,
+      "startChar": 63,
+      "endChar": 69
+    },
+    {
+      "startMs": 5292,
+      "endMs": 5733,
+      "startChar": 69,
+      "endChar": 74
+    },
+    {
+      "startMs": 5733,
+      "endMs": 6174,
+      "startChar": 74,
+      "endChar": 80
+    },
+    {
+      "startMs": 6174,
+      "endMs": 6615,
+      "startChar": 80,
+      "endChar": 83
+    },
+    {
+      "startMs": 6615,
+      "endMs": 7056,
+      "startChar": 83,
+      "endChar": 90
+    },
+    {
+      "startMs": 7056,
+      "endMs": 7497,
+      "startChar": 90,
+      "endChar": 96
+    },
+    {
+      "startMs": 7497,
+      "endMs": 7938,
+      "startChar": 96,
+      "endChar": 103
+    },
+    {
+      "startMs": 7938,
+      "endMs": 8379,
+      "startChar": 103,
+      "endChar": 109
+    },
+    {
+      "startMs": 8379,
+      "endMs": 8821,
+      "startChar": 109,
+      "endChar": 113
+    },
+    {
+      "startMs": 8821,
+      "endMs": 9262,
+      "startChar": 113,
+      "endChar": 121
+    },
+    {
+      "startMs": 9262,
+      "endMs": 9703,
+      "startChar": 121,
+      "endChar": 124
+    },
+    {
+      "startMs": 9703,
+      "endMs": 10144,
+      "startChar": 124,
+      "endChar": 128
+    },
+    {
+      "startMs": 10144,
+      "endMs": 10585,
+      "startChar": 128,
+      "endChar": 136
+    },
+    {
+      "startMs": 10585,
+      "endMs": 11026,
+      "startChar": 136,
+      "endChar": 144
+    },
+    {
+      "startMs": 11026,
+      "endMs": 11467,
+      "startChar": 144,
+      "endChar": 151
+    },
+    {
+      "startMs": 11467,
+      "endMs": 11908,
+      "startChar": 151,
+      "endChar": 162
+    },
+    {
+      "startMs": 11908,
+      "endMs": 12349,
+      "startChar": 162,
+      "endChar": 164
+    },
+    {
+      "startMs": 12349,
+      "endMs": 12790,
+      "startChar": 164,
+      "endChar": 170
+    },
+    {
+      "startMs": 12790,
+      "endMs": 13231,
+      "startChar": 170,
+      "endChar": 176
+    },
+    {
+      "startMs": 13231,
+      "endMs": 13672,
+      "startChar": 176,
+      "endChar": 181
+    },
+    {
+      "startMs": 13672,
+      "endMs": 14113,
+      "startChar": 181,
+      "endChar": 188
+    },
+    {
+      "startMs": 14113,
+      "endMs": 14554,
+      "startChar": 188,
+      "endChar": 196
+    },
+    {
+      "startMs": 14554,
+      "endMs": 14995,
+      "startChar": 196,
+      "endChar": 204
+    },
+    {
+      "startMs": 14995,
+      "endMs": 15436,
+      "startChar": 204,
+      "endChar": 213
+    },
+    {
+      "startMs": 15436,
+      "endMs": 15877,
+      "startChar": 213,
+      "endChar": 215
+    },
+    {
+      "startMs": 15877,
+      "endMs": 16318,
+      "startChar": 215,
+      "endChar": 222
+    },
+    {
+      "startMs": 16318,
+      "endMs": 16759,
+      "startChar": 222,
+      "endChar": 227
+    },
+    {
+      "startMs": 16759,
+      "endMs": 17200,
+      "startChar": 227,
+      "endChar": 236
+    }
+  ]
+}

@@ -1,0 +1,182 @@
+{
+  "version": 1,
+  "externalId": "lab-35.aha",
+  "text": "Specialize light producer warps on TMA delivery and heavy consumer warps on multi-stage WGMMA math. One final lab awaits: linking multiple GPUs together at nine hundred gigabytes per second.",
+  "durationMs": 16960,
+  "cues": [
+    {
+      "startMs": 0,
+      "endMs": 585,
+      "startChar": 0,
+      "endChar": 11
+    },
+    {
+      "startMs": 585,
+      "endMs": 1170,
+      "startChar": 11,
+      "endChar": 17
+    },
+    {
+      "startMs": 1170,
+      "endMs": 1754,
+      "startChar": 17,
+      "endChar": 26
+    },
+    {
+      "startMs": 1754,
+      "endMs": 2339,
+      "startChar": 26,
+      "endChar": 32
+    },
+    {
+      "startMs": 2339,
+      "endMs": 2924,
+      "startChar": 32,
+      "endChar": 35
+    },
+    {
+      "startMs": 2924,
+      "endMs": 3509,
+      "startChar": 35,
+      "endChar": 39
+    },
+    {
+      "startMs": 3509,
+      "endMs": 4094,
+      "startChar": 39,
+      "endChar": 48
+    },
+    {
+      "startMs": 4094,
+      "endMs": 4679,
+      "startChar": 48,
+      "endChar": 52
+    },
+    {
+      "startMs": 4679,
+      "endMs": 5263,
+      "startChar": 52,
+      "endChar": 58
+    },
+    {
+      "startMs": 5263,
+      "endMs": 5848,
+      "startChar": 58,
+      "endChar": 67
+    },
+    {
+      "startMs": 5848,
+      "endMs": 6433,
+      "startChar": 67,
+      "endChar": 73
+    },
+    {
+      "startMs": 6433,
+      "endMs": 7018,
+      "startChar": 73,
+      "endChar": 76
+    },
+    {
+      "startMs": 7018,
+      "endMs": 7603,
+      "startChar": 76,
+      "endChar": 88
+    },
+    {
+      "startMs": 7603,
+      "endMs": 8188,
+      "startChar": 88,
+      "endChar": 94
+    },
+    {
+      "startMs": 8188,
+      "endMs": 8772,
+      "startChar": 94,
+      "endChar": 100
+    },
+    {
+      "startMs": 8772,
+      "endMs": 9357,
+      "startChar": 100,
+      "endChar": 104
+    },
+    {
+      "startMs": 9357,
+      "endMs": 9942,
+      "startChar": 104,
+      "endChar": 110
+    },
+    {
+      "startMs": 9942,
+      "endMs": 10527,
+      "startChar": 110,
+      "endChar": 114
+    },
+    {
+      "startMs": 10527,
+      "endMs": 11112,
+      "startChar": 114,
+      "endChar": 122
+    },
+    {
+      "startMs": 11112,
+      "endMs": 11697,
+      "startChar": 122,
+      "endChar": 130
+    },
+    {
+      "startMs": 11697,
+      "endMs": 12281,
+      "startChar": 130,
+      "endChar": 139
+    },
+    {
+      "startMs": 12281,
+      "endMs": 12866,
+      "startChar": 139,
+      "endChar": 144
+    },
+    {
+      "startMs": 12866,
+      "endMs": 13451,
+      "startChar": 144,
+      "endChar": 153
+    },
+    {
+      "startMs": 13451,
+      "endMs": 14036,
+      "startChar": 153,
+      "endChar": 156
+    },
+    {
+      "startMs": 14036,
+      "endMs": 14621,
+      "startChar": 156,
+      "endChar": 161
+    },
+    {
+      "startMs": 14621,
+      "endMs": 15206,
+      "startChar": 161,
+      "endChar": 169
+    },
+    {
+      "startMs": 15206,
+      "endMs": 15790,
+      "startChar": 169,
+      "endChar": 179
+    },
+    {
+      "startMs": 15790,
+      "endMs": 16375,
+      "startChar": 179,
+      "endChar": 183
+    },
+    {
+      "startMs": 16375,
+      "endMs": 16960,
+      "startChar": 183,
+      "endChar": 190
+    }
+  ]
+}

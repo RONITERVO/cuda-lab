@@ -1,0 +1,206 @@
+{
+  "version": 1,
+  "externalId": "lab-10.bridge",
+  "text": "Production GPU engines like ray tracers use stream compaction for big branches, and predicated select instructions — SASS FSELP — for tiny branches, keeping all thirty-two lanes marching without a single control-flow stall.",
+  "durationMs": 17360,
+  "cues": [
+    {
+      "startMs": 0,
+      "endMs": 75,
+      "startChar": 0,
+      "endChar": 11
+    },
+    {
+      "startMs": 75,
+      "endMs": 150,
+      "startChar": 11,
+      "endChar": 15
+    },
+    {
+      "startMs": 150,
+      "endMs": 1240,
+      "startChar": 15,
+      "endChar": 23
+    },
+    {
+      "startMs": 1240,
+      "endMs": 1840,
+      "startChar": 23,
+      "endChar": 28
+    },
+    {
+      "startMs": 1840,
+      "endMs": 2160,
+      "startChar": 28,
+      "endChar": 32
+    },
+    {
+      "startMs": 2160,
+      "endMs": 2360,
+      "startChar": 32,
+      "endChar": 40
+    },
+    {
+      "startMs": 2360,
+      "endMs": 3040,
+      "startChar": 40,
+      "endChar": 44
+    },
+    {
+      "startMs": 3040,
+      "endMs": 3680,
+      "startChar": 44,
+      "endChar": 51
+    },
+    {
+      "startMs": 3680,
+      "endMs": 4160,
+      "startChar": 51,
+      "endChar": 62
+    },
+    {
+      "startMs": 4160,
+      "endMs": 4840,
+      "startChar": 62,
+      "endChar": 66
+    },
+    {
+      "startMs": 4840,
+      "endMs": 5040,
+      "startChar": 66,
+      "endChar": 70
+    },
+    {
+      "startMs": 5040,
+      "endMs": 5400,
+      "startChar": 70,
+      "endChar": 80
+    },
+    {
+      "startMs": 5400,
+      "endMs": 6000,
+      "startChar": 80,
+      "endChar": 84
+    },
+    {
+      "startMs": 6000,
+      "endMs": 6520,
+      "startChar": 84,
+      "endChar": 95
+    },
+    {
+      "startMs": 6520,
+      "endMs": 7200,
+      "startChar": 95,
+      "endChar": 102
+    },
+    {
+      "startMs": 7200,
+      "endMs": 7600,
+      "startChar": 102,
+      "endChar": 115
+    },
+    {
+      "startMs": 7600,
+      "endMs": 8400,
+      "startChar": 115,
+      "endChar": 117
+    },
+    {
+      "startMs": 8400,
+      "endMs": 8560,
+      "startChar": 117,
+      "endChar": 122
+    },
+    {
+      "startMs": 8560,
+      "endMs": 9200,
+      "startChar": 122,
+      "endChar": 128
+    },
+    {
+      "startMs": 9200,
+      "endMs": 9920,
+      "startChar": 128,
+      "endChar": 130
+    },
+    {
+      "startMs": 9920,
+      "endMs": 10640,
+      "startChar": 130,
+      "endChar": 134
+    },
+    {
+      "startMs": 10640,
+      "endMs": 11080,
+      "startChar": 134,
+      "endChar": 139
+    },
+    {
+      "startMs": 11080,
+      "endMs": 11440,
+      "startChar": 139,
+      "endChar": 149
+    },
+    {
+      "startMs": 11440,
+      "endMs": 12000,
+      "startChar": 149,
+      "endChar": 157
+    },
+    {
+      "startMs": 12000,
+      "endMs": 12080,
+      "startChar": 157,
+      "endChar": 161
+    },
+    {
+      "startMs": 12080,
+      "endMs": 13160,
+      "startChar": 161,
+      "endChar": 172
+    },
+    {
+      "startMs": 13160,
+      "endMs": 13880,
+      "startChar": 172,
+      "endChar": 178
+    },
+    {
+      "startMs": 13880,
+      "endMs": 14320,
+      "startChar": 178,
+      "endChar": 187
+    },
+    {
+      "startMs": 14320,
+      "endMs": 14880,
+      "startChar": 187,
+      "endChar": 195
+    },
+    {
+      "startMs": 14880,
+      "endMs": 15120,
+      "startChar": 195,
+      "endChar": 197
+    },
+    {
+      "startMs": 15120,
+      "endMs": 15360,
+      "startChar": 197,
+      "endChar": 204
+    },
+    {
+      "startMs": 15360,
+      "endMs": 16080,
+      "startChar": 204,
+      "endChar": 217
+    },
+    {
+      "startMs": 16080,
+      "endMs": 16720,
+      "startChar": 217,
+      "endChar": 223
+    }
+  ]
+}

@@ -1,0 +1,302 @@
+{
+  "version": 1,
+  "externalId": "lab-27.eli5",
+  "text": "To add a thousand piggy banks fast, pair players up like a tournament bracket so five hundred sums happen at once, then two hundred fifty, down to one winner. Even better, once only thirty-two finalists remain on one warp rope, they pass totals straight hand-to-hand without touching the table.",
+  "durationMs": 21520,
+  "cues": [
+    {
+      "startMs": 0,
+      "endMs": 75,
+      "startChar": 0,
+      "endChar": 3
+    },
+    {
+      "startMs": 75,
+      "endMs": 150,
+      "startChar": 3,
+      "endChar": 7
+    },
+    {
+      "startMs": 150,
+      "endMs": 225,
+      "startChar": 7,
+      "endChar": 9
+    },
+    {
+      "startMs": 225,
+      "endMs": 300,
+      "startChar": 9,
+      "endChar": 18
+    },
+    {
+      "startMs": 300,
+      "endMs": 1480,
+      "startChar": 18,
+      "endChar": 24
+    },
+    {
+      "startMs": 1480,
+      "endMs": 1800,
+      "startChar": 24,
+      "endChar": 30
+    },
+    {
+      "startMs": 1800,
+      "endMs": 2120,
+      "startChar": 30,
+      "endChar": 36
+    },
+    {
+      "startMs": 2120,
+      "endMs": 2680,
+      "startChar": 36,
+      "endChar": 41
+    },
+    {
+      "startMs": 2680,
+      "endMs": 3240,
+      "startChar": 41,
+      "endChar": 49
+    },
+    {
+      "startMs": 3240,
+      "endMs": 3720,
+      "startChar": 49,
+      "endChar": 52
+    },
+    {
+      "startMs": 3720,
+      "endMs": 3960,
+      "startChar": 52,
+      "endChar": 57
+    },
+    {
+      "startMs": 3960,
+      "endMs": 4080,
+      "startChar": 57,
+      "endChar": 59
+    },
+    {
+      "startMs": 4080,
+      "endMs": 4200,
+      "startChar": 59,
+      "endChar": 70
+    },
+    {
+      "startMs": 4200,
+      "endMs": 4800,
+      "startChar": 70,
+      "endChar": 78
+    },
+    {
+      "startMs": 4800,
+      "endMs": 5360,
+      "startChar": 78,
+      "endChar": 81
+    },
+    {
+      "startMs": 5360,
+      "endMs": 5720,
+      "startChar": 81,
+      "endChar": 86
+    },
+    {
+      "startMs": 5720,
+      "endMs": 6280,
+      "startChar": 86,
+      "endChar": 94
+    },
+    {
+      "startMs": 6280,
+      "endMs": 6680,
+      "startChar": 94,
+      "endChar": 99
+    },
+    {
+      "startMs": 6680,
+      "endMs": 7040,
+      "startChar": 99,
+      "endChar": 106
+    },
+    {
+      "startMs": 7040,
+      "endMs": 7480,
+      "startChar": 106,
+      "endChar": 109
+    },
+    {
+      "startMs": 7480,
+      "endMs": 7720,
+      "startChar": 109,
+      "endChar": 115
+    },
+    {
+      "startMs": 7720,
+      "endMs": 8200,
+      "startChar": 115,
+      "endChar": 120
+    },
+    {
+      "startMs": 8200,
+      "endMs": 8840,
+      "startChar": 120,
+      "endChar": 124
+    },
+    {
+      "startMs": 8840,
+      "endMs": 9080,
+      "startChar": 124,
+      "endChar": 132
+    },
+    {
+      "startMs": 9080,
+      "endMs": 9400,
+      "startChar": 132,
+      "endChar": 139
+    },
+    {
+      "startMs": 9400,
+      "endMs": 9880,
+      "startChar": 139,
+      "endChar": 144
+    },
+    {
+      "startMs": 9880,
+      "endMs": 10520,
+      "startChar": 144,
+      "endChar": 147
+    },
+    {
+      "startMs": 10520,
+      "endMs": 10800,
+      "startChar": 147,
+      "endChar": 151
+    },
+    {
+      "startMs": 10800,
+      "endMs": 11160,
+      "startChar": 151,
+      "endChar": 159
+    },
+    {
+      "startMs": 11160,
+      "endMs": 11380,
+      "startChar": 159,
+      "endChar": 164
+    },
+    {
+      "startMs": 11380,
+      "endMs": 11600,
+      "startChar": 164,
+      "endChar": 172
+    },
+    {
+      "startMs": 11600,
+      "endMs": 11675,
+      "startChar": 172,
+      "endChar": 177
+    },
+    {
+      "startMs": 11675,
+      "endMs": 12960,
+      "startChar": 177,
+      "endChar": 182
+    },
+    {
+      "startMs": 12960,
+      "endMs": 14000,
+      "startChar": 182,
+      "endChar": 193
+    },
+    {
+      "startMs": 14000,
+      "endMs": 14840,
+      "startChar": 193,
+      "endChar": 203
+    },
+    {
+      "startMs": 14840,
+      "endMs": 15560,
+      "startChar": 203,
+      "endChar": 210
+    },
+    {
+      "startMs": 15560,
+      "endMs": 16040,
+      "startChar": 210,
+      "endChar": 213
+    },
+    {
+      "startMs": 16040,
+      "endMs": 16240,
+      "startChar": 213,
+      "endChar": 217
+    },
+    {
+      "startMs": 16240,
+      "endMs": 16600,
+      "startChar": 217,
+      "endChar": 222
+    },
+    {
+      "startMs": 16600,
+      "endMs": 16880,
+      "startChar": 222,
+      "endChar": 228
+    },
+    {
+      "startMs": 16880,
+      "endMs": 17280,
+      "startChar": 228,
+      "endChar": 233
+    },
+    {
+      "startMs": 17280,
+      "endMs": 17800,
+      "startChar": 233,
+      "endChar": 238
+    },
+    {
+      "startMs": 17800,
+      "endMs": 18120,
+      "startChar": 238,
+      "endChar": 245
+    },
+    {
+      "startMs": 18120,
+      "endMs": 18680,
+      "startChar": 245,
+      "endChar": 254
+    },
+    {
+      "startMs": 18680,
+      "endMs": 19200,
+      "startChar": 254,
+      "endChar": 267
+    },
+    {
+      "startMs": 19200,
+      "endMs": 20040,
+      "startChar": 267,
+      "endChar": 275
+    },
+    {
+      "startMs": 20040,
+      "endMs": 20560,
+      "startChar": 275,
+      "endChar": 284
+    },
+    {
+      "startMs": 20560,
+      "endMs": 20720,
+      "startChar": 284,
+      "endChar": 288
+    },
+    {
+      "startMs": 20720,
+      "endMs": 20880,
+      "startChar": 288,
+      "endChar": 294
+    }
+  ]
+}

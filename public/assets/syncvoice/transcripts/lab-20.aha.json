@@ -1,0 +1,224 @@
+{
+  "version": 1,
+  "externalId": "lab-20.aha",
+  "text": "Never guess what to optimize: check where your dot sits on the Roofline first. Now let us put a naive Matrix Multiply under the X-ray and see why it starts stuck at the very bottom-left corner.",
+  "durationMs": 14200,
+  "cues": [
+    {
+      "startMs": 0,
+      "endMs": 75,
+      "startChar": 0,
+      "endChar": 6
+    },
+    {
+      "startMs": 75,
+      "endMs": 150,
+      "startChar": 6,
+      "endChar": 12
+    },
+    {
+      "startMs": 150,
+      "endMs": 1000,
+      "startChar": 12,
+      "endChar": 17
+    },
+    {
+      "startMs": 1000,
+      "endMs": 1100,
+      "startChar": 17,
+      "endChar": 20
+    },
+    {
+      "startMs": 1100,
+      "endMs": 1200,
+      "startChar": 20,
+      "endChar": 30
+    },
+    {
+      "startMs": 1200,
+      "endMs": 1960,
+      "startChar": 30,
+      "endChar": 36
+    },
+    {
+      "startMs": 1960,
+      "endMs": 2560,
+      "startChar": 36,
+      "endChar": 42
+    },
+    {
+      "startMs": 2560,
+      "endMs": 2720,
+      "startChar": 42,
+      "endChar": 47
+    },
+    {
+      "startMs": 2720,
+      "endMs": 2920,
+      "startChar": 47,
+      "endChar": 51
+    },
+    {
+      "startMs": 2920,
+      "endMs": 3240,
+      "startChar": 51,
+      "endChar": 56
+    },
+    {
+      "startMs": 3240,
+      "endMs": 3600,
+      "startChar": 56,
+      "endChar": 59
+    },
+    {
+      "startMs": 3600,
+      "endMs": 3680,
+      "startChar": 59,
+      "endChar": 63
+    },
+    {
+      "startMs": 3680,
+      "endMs": 3760,
+      "startChar": 63,
+      "endChar": 72
+    },
+    {
+      "startMs": 3760,
+      "endMs": 4600,
+      "startChar": 72,
+      "endChar": 79
+    },
+    {
+      "startMs": 4600,
+      "endMs": 5160,
+      "startChar": 79,
+      "endChar": 83
+    },
+    {
+      "startMs": 5160,
+      "endMs": 5235,
+      "startChar": 83,
+      "endChar": 87
+    },
+    {
+      "startMs": 5235,
+      "endMs": 6160,
+      "startChar": 87,
+      "endChar": 90
+    },
+    {
+      "startMs": 6160,
+      "endMs": 6320,
+      "startChar": 90,
+      "endChar": 94
+    },
+    {
+      "startMs": 6320,
+      "endMs": 6480,
+      "startChar": 94,
+      "endChar": 96
+    },
+    {
+      "startMs": 6480,
+      "endMs": 6640,
+      "startChar": 96,
+      "endChar": 102
+    },
+    {
+      "startMs": 6640,
+      "endMs": 7440,
+      "startChar": 102,
+      "endChar": 109
+    },
+    {
+      "startMs": 7440,
+      "endMs": 8080,
+      "startChar": 109,
+      "endChar": 118
+    },
+    {
+      "startMs": 8080,
+      "endMs": 8840,
+      "startChar": 118,
+      "endChar": 124
+    },
+    {
+      "startMs": 8840,
+      "endMs": 9120,
+      "startChar": 124,
+      "endChar": 128
+    },
+    {
+      "startMs": 9120,
+      "endMs": 9320,
+      "startChar": 128,
+      "endChar": 134
+    },
+    {
+      "startMs": 9320,
+      "endMs": 9880,
+      "startChar": 134,
+      "endChar": 138
+    },
+    {
+      "startMs": 9880,
+      "endMs": 10400,
+      "startChar": 138,
+      "endChar": 142
+    },
+    {
+      "startMs": 10400,
+      "endMs": 10600,
+      "startChar": 142,
+      "endChar": 146
+    },
+    {
+      "startMs": 10600,
+      "endMs": 10700,
+      "startChar": 146,
+      "endChar": 149
+    },
+    {
+      "startMs": 10700,
+      "endMs": 10800,
+      "startChar": 149,
+      "endChar": 156
+    },
+    {
+      "startMs": 10800,
+      "endMs": 11440,
+      "startChar": 156,
+      "endChar": 162
+    },
+    {
+      "startMs": 11440,
+      "endMs": 11880,
+      "startChar": 162,
+      "endChar": 165
+    },
+    {
+      "startMs": 11880,
+      "endMs": 11960,
+      "startChar": 165,
+      "endChar": 169
+    },
+    {
+      "startMs": 11960,
+      "endMs": 12040,
+      "startChar": 169,
+      "endChar": 174
+    },
+    {
+      "startMs": 12040,
+      "endMs": 12640,
+      "startChar": 174,
+      "endChar": 186
+    },
+    {
+      "startMs": 12640,
+      "endMs": 13480,
+      "startChar": 186,
+      "endChar": 193
+    }
+  ]
+}

@@ -1,0 +1,230 @@
+{
+  "version": 1,
+  "externalId": "lab-03.s1.guide",
+  "text": "Tap all four memory zones right on the chip diagram — Registers, Shared SRAM, L2 Cache, and Global HBM — and watch the little signal pulse speed up when data sits right next to the math cores.",
+  "durationMs": 14720,
+  "cues": [
+    {
+      "startMs": 0,
+      "endMs": 75,
+      "startChar": 0,
+      "endChar": 4
+    },
+    {
+      "startMs": 75,
+      "endMs": 150,
+      "startChar": 4,
+      "endChar": 8
+    },
+    {
+      "startMs": 150,
+      "endMs": 225,
+      "startChar": 8,
+      "endChar": 13
+    },
+    {
+      "startMs": 225,
+      "endMs": 1240,
+      "startChar": 13,
+      "endChar": 20
+    },
+    {
+      "startMs": 1240,
+      "endMs": 1680,
+      "startChar": 20,
+      "endChar": 26
+    },
+    {
+      "startMs": 1680,
+      "endMs": 2200,
+      "startChar": 26,
+      "endChar": 32
+    },
+    {
+      "startMs": 2200,
+      "endMs": 2400,
+      "startChar": 32,
+      "endChar": 35
+    },
+    {
+      "startMs": 2400,
+      "endMs": 2600,
+      "startChar": 35,
+      "endChar": 39
+    },
+    {
+      "startMs": 2600,
+      "endMs": 2800,
+      "startChar": 39,
+      "endChar": 44
+    },
+    {
+      "startMs": 2800,
+      "endMs": 3040,
+      "startChar": 44,
+      "endChar": 52
+    },
+    {
+      "startMs": 3040,
+      "endMs": 3680,
+      "startChar": 52,
+      "endChar": 54
+    },
+    {
+      "startMs": 3680,
+      "endMs": 3760,
+      "startChar": 54,
+      "endChar": 65
+    },
+    {
+      "startMs": 3760,
+      "endMs": 4880,
+      "startChar": 65,
+      "endChar": 72
+    },
+    {
+      "startMs": 4880,
+      "endMs": 5560,
+      "startChar": 72,
+      "endChar": 78
+    },
+    {
+      "startMs": 5560,
+      "endMs": 6280,
+      "startChar": 78,
+      "endChar": 81
+    },
+    {
+      "startMs": 6280,
+      "endMs": 7000,
+      "startChar": 81,
+      "endChar": 88
+    },
+    {
+      "startMs": 7000,
+      "endMs": 7480,
+      "startChar": 88,
+      "endChar": 92
+    },
+    {
+      "startMs": 7480,
+      "endMs": 7840,
+      "startChar": 92,
+      "endChar": 99
+    },
+    {
+      "startMs": 7840,
+      "endMs": 8320,
+      "startChar": 99,
+      "endChar": 103
+    },
+    {
+      "startMs": 8320,
+      "endMs": 9040,
+      "startChar": 103,
+      "endChar": 105
+    },
+    {
+      "startMs": 9040,
+      "endMs": 9120,
+      "startChar": 105,
+      "endChar": 109
+    },
+    {
+      "startMs": 9120,
+      "endMs": 9640,
+      "startChar": 109,
+      "endChar": 115
+    },
+    {
+      "startMs": 9640,
+      "endMs": 9820,
+      "startChar": 115,
+      "endChar": 119
+    },
+    {
+      "startMs": 9820,
+      "endMs": 10000,
+      "startChar": 119,
+      "endChar": 126
+    },
+    {
+      "startMs": 10000,
+      "endMs": 10440,
+      "startChar": 126,
+      "endChar": 133
+    },
+    {
+      "startMs": 10440,
+      "endMs": 10880,
+      "startChar": 133,
+      "endChar": 139
+    },
+    {
+      "startMs": 10880,
+      "endMs": 11240,
+      "startChar": 139,
+      "endChar": 145
+    },
+    {
+      "startMs": 11240,
+      "endMs": 11840,
+      "startChar": 145,
+      "endChar": 148
+    },
+    {
+      "startMs": 11840,
+      "endMs": 12200,
+      "startChar": 148,
+      "endChar": 153
+    },
+    {
+      "startMs": 12200,
+      "endMs": 12400,
+      "startChar": 153,
+      "endChar": 158
+    },
+    {
+      "startMs": 12400,
+      "endMs": 12720,
+      "startChar": 158,
+      "endChar": 163
+    },
+    {
+      "startMs": 12720,
+      "endMs": 13160,
+      "startChar": 163,
+      "endChar": 169
+    },
+    {
+      "startMs": 13160,
+      "endMs": 13400,
+      "startChar": 169,
+      "endChar": 174
+    },
+    {
+      "startMs": 13400,
+      "endMs": 13540,
+      "startChar": 174,
+      "endChar": 177
+    },
+    {
+      "startMs": 13540,
+      "endMs": 13680,
+      "startChar": 177,
+      "endChar": 181
+    },
+    {
+      "startMs": 13680,
+      "endMs": 13840,
+      "startChar": 181,
+      "endChar": 186
+    },
+    {
+      "startMs": 13840,
+      "endMs": 14080,
+      "startChar": 186,
+      "endChar": 192
+    }
+  ]
+}

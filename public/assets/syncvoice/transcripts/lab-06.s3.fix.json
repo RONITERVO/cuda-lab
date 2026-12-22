@@ -1,0 +1,206 @@
+{
+  "version": 1,
+  "externalId": "lab-06.s3.fix",
+  "text": "Pick a 2D block shape whose total threads are a clean multiple of thirty-two — like eight-by-four or sixteen-by-two — while keeping wasted overhang threads off the eighteen-by-twelve border as small as possible.",
+  "durationMs": 14920,
+  "cues": [
+    {
+      "startMs": 0,
+      "endMs": 75,
+      "startChar": 0,
+      "endChar": 5
+    },
+    {
+      "startMs": 75,
+      "endMs": 150,
+      "startChar": 5,
+      "endChar": 7
+    },
+    {
+      "startMs": 150,
+      "endMs": 225,
+      "startChar": 7,
+      "endChar": 10
+    },
+    {
+      "startMs": 225,
+      "endMs": 1320,
+      "startChar": 10,
+      "endChar": 16
+    },
+    {
+      "startMs": 1320,
+      "endMs": 1680,
+      "startChar": 16,
+      "endChar": 22
+    },
+    {
+      "startMs": 1680,
+      "endMs": 2120,
+      "startChar": 22,
+      "endChar": 28
+    },
+    {
+      "startMs": 2120,
+      "endMs": 2480,
+      "startChar": 28,
+      "endChar": 34
+    },
+    {
+      "startMs": 2480,
+      "endMs": 2960,
+      "startChar": 34,
+      "endChar": 42
+    },
+    {
+      "startMs": 2960,
+      "endMs": 3440,
+      "startChar": 42,
+      "endChar": 46
+    },
+    {
+      "startMs": 3440,
+      "endMs": 3580,
+      "startChar": 46,
+      "endChar": 48
+    },
+    {
+      "startMs": 3580,
+      "endMs": 3720,
+      "startChar": 48,
+      "endChar": 54
+    },
+    {
+      "startMs": 3720,
+      "endMs": 4280,
+      "startChar": 54,
+      "endChar": 63
+    },
+    {
+      "startMs": 4280,
+      "endMs": 4540,
+      "startChar": 63,
+      "endChar": 66
+    },
+    {
+      "startMs": 4540,
+      "endMs": 4800,
+      "startChar": 66,
+      "endChar": 77
+    },
+    {
+      "startMs": 4800,
+      "endMs": 5560,
+      "startChar": 77,
+      "endChar": 79
+    },
+    {
+      "startMs": 5560,
+      "endMs": 5840,
+      "startChar": 79,
+      "endChar": 84
+    },
+    {
+      "startMs": 5840,
+      "endMs": 6280,
+      "startChar": 84,
+      "endChar": 98
+    },
+    {
+      "startMs": 6280,
+      "endMs": 7280,
+      "startChar": 98,
+      "endChar": 101
+    },
+    {
+      "startMs": 7280,
+      "endMs": 7640,
+      "startChar": 101,
+      "endChar": 116
+    },
+    {
+      "startMs": 7640,
+      "endMs": 8200,
+      "startChar": 116,
+      "endChar": 118
+    },
+    {
+      "startMs": 8200,
+      "endMs": 8760,
+      "startChar": 118,
+      "endChar": 124
+    },
+    {
+      "startMs": 8760,
+      "endMs": 8835,
+      "startChar": 124,
+      "endChar": 132
+    },
+    {
+      "startMs": 8835,
+      "endMs": 9880,
+      "startChar": 132,
+      "endChar": 139
+    },
+    {
+      "startMs": 9880,
+      "endMs": 10480,
+      "startChar": 139,
+      "endChar": 148
+    },
+    {
+      "startMs": 10480,
+      "endMs": 11000,
+      "startChar": 148,
+      "endChar": 156
+    },
+    {
+      "startMs": 11000,
+      "endMs": 11480,
+      "startChar": 156,
+      "endChar": 160
+    },
+    {
+      "startMs": 11480,
+      "endMs": 11640,
+      "startChar": 160,
+      "endChar": 164
+    },
+    {
+      "startMs": 11640,
+      "endMs": 11800,
+      "startChar": 164,
+      "endChar": 183
+    },
+    {
+      "startMs": 11800,
+      "endMs": 13080,
+      "startChar": 183,
+      "endChar": 190
+    },
+    {
+      "startMs": 13080,
+      "endMs": 13520,
+      "startChar": 190,
+      "endChar": 193
+    },
+    {
+      "startMs": 13520,
+      "endMs": 13840,
+      "startChar": 193,
+      "endChar": 199
+    },
+    {
+      "startMs": 13840,
+      "endMs": 13980,
+      "startChar": 199,
+      "endChar": 202
+    },
+    {
+      "startMs": 13980,
+      "endMs": 14120,
+      "startChar": 202,
+      "endChar": 211
+    }
+  ]
+}

@@ -1,0 +1,242 @@
+{
+  "version": 1,
+  "externalId": "lab-35.s3.fix",
+  "text": "Keep Warp-Specialized mode selected and expand Circular SRAM Ring Stages to 3 Stages or 4 Stages. Now producers stay two tiles ahead on the circular mbarrier ring while consumers drive H100 Tensor Cores past ninety percent speed of light.",
+  "durationMs": 17440,
+  "cues": [
+    {
+      "startMs": 0,
+      "endMs": 75,
+      "startChar": 0,
+      "endChar": 5
+    },
+    {
+      "startMs": 75,
+      "endMs": 150,
+      "startChar": 5,
+      "endChar": 22
+    },
+    {
+      "startMs": 150,
+      "endMs": 1560,
+      "startChar": 22,
+      "endChar": 27
+    },
+    {
+      "startMs": 1560,
+      "endMs": 1840,
+      "startChar": 27,
+      "endChar": 36
+    },
+    {
+      "startMs": 1840,
+      "endMs": 2560,
+      "startChar": 36,
+      "endChar": 40
+    },
+    {
+      "startMs": 2560,
+      "endMs": 3000,
+      "startChar": 40,
+      "endChar": 47
+    },
+    {
+      "startMs": 3000,
+      "endMs": 3640,
+      "startChar": 47,
+      "endChar": 56
+    },
+    {
+      "startMs": 3640,
+      "endMs": 4200,
+      "startChar": 56,
+      "endChar": 61
+    },
+    {
+      "startMs": 4200,
+      "endMs": 4760,
+      "startChar": 61,
+      "endChar": 66
+    },
+    {
+      "startMs": 4760,
+      "endMs": 4960,
+      "startChar": 66,
+      "endChar": 73
+    },
+    {
+      "startMs": 4960,
+      "endMs": 5480,
+      "startChar": 73,
+      "endChar": 76
+    },
+    {
+      "startMs": 5480,
+      "endMs": 5760,
+      "startChar": 76,
+      "endChar": 78
+    },
+    {
+      "startMs": 5760,
+      "endMs": 6040,
+      "startChar": 78,
+      "endChar": 85
+    },
+    {
+      "startMs": 6040,
+      "endMs": 6600,
+      "startChar": 85,
+      "endChar": 88
+    },
+    {
+      "startMs": 6600,
+      "endMs": 6840,
+      "startChar": 88,
+      "endChar": 90
+    },
+    {
+      "startMs": 6840,
+      "endMs": 7080,
+      "startChar": 90,
+      "endChar": 98
+    },
+    {
+      "startMs": 7080,
+      "endMs": 7640,
+      "startChar": 98,
+      "endChar": 102
+    },
+    {
+      "startMs": 7640,
+      "endMs": 7715,
+      "startChar": 102,
+      "endChar": 112
+    },
+    {
+      "startMs": 7715,
+      "endMs": 7800,
+      "startChar": 112,
+      "endChar": 117
+    },
+    {
+      "startMs": 7800,
+      "endMs": 9240,
+      "startChar": 117,
+      "endChar": 121
+    },
+    {
+      "startMs": 9240,
+      "endMs": 9560,
+      "startChar": 121,
+      "endChar": 127
+    },
+    {
+      "startMs": 9560,
+      "endMs": 10000,
+      "startChar": 127,
+      "endChar": 133
+    },
+    {
+      "startMs": 10000,
+      "endMs": 10400,
+      "startChar": 133,
+      "endChar": 136
+    },
+    {
+      "startMs": 10400,
+      "endMs": 10500,
+      "startChar": 136,
+      "endChar": 140
+    },
+    {
+      "startMs": 10500,
+      "endMs": 10600,
+      "startChar": 140,
+      "endChar": 149
+    },
+    {
+      "startMs": 10600,
+      "endMs": 11280,
+      "startChar": 149,
+      "endChar": 158
+    },
+    {
+      "startMs": 11280,
+      "endMs": 11880,
+      "startChar": 158,
+      "endChar": 163
+    },
+    {
+      "startMs": 11880,
+      "endMs": 12240,
+      "startChar": 163,
+      "endChar": 169
+    },
+    {
+      "startMs": 12240,
+      "endMs": 12720,
+      "startChar": 169,
+      "endChar": 179
+    },
+    {
+      "startMs": 12720,
+      "endMs": 13400,
+      "startChar": 179,
+      "endChar": 185
+    },
+    {
+      "startMs": 13400,
+      "endMs": 13840,
+      "startChar": 185,
+      "endChar": 190
+    },
+    {
+      "startMs": 13840,
+      "endMs": 14720,
+      "startChar": 190,
+      "endChar": 197
+    },
+    {
+      "startMs": 14720,
+      "endMs": 15040,
+      "startChar": 197,
+      "endChar": 203
+    },
+    {
+      "startMs": 15040,
+      "endMs": 15400,
+      "startChar": 203,
+      "endChar": 208
+    },
+    {
+      "startMs": 15400,
+      "endMs": 15840,
+      "startChar": 208,
+      "endChar": 215
+    },
+    {
+      "startMs": 15840,
+      "endMs": 16160,
+      "startChar": 215,
+      "endChar": 223
+    },
+    {
+      "startMs": 16160,
+      "endMs": 16560,
+      "startChar": 223,
+      "endChar": 229
+    },
+    {
+      "startMs": 16560,
+      "endMs": 16660,
+      "startChar": 229,
+      "endChar": 232
+    },
+    {
+      "startMs": 16660,
+      "endMs": 16760,
+      "startChar": 232,
+      "endChar": 238
+    }
+  ]
+}

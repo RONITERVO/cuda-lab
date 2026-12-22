@@ -1,0 +1,200 @@
+{
+  "version": 1,
+  "externalId": "lab-34.bridge",
+  "text": "Single-batch LLM token generation is strictly HBM-bandwidth-bound. Fused W4A16 kernels load packed thirty-two-bit integers, shift-and-mask four-bit nibbles in one-cycle registers, apply scale, and feed FP16 math pipes with zero extra HBM writes.",
+  "durationMs": 19560,
+  "cues": [
+    {
+      "startMs": 0,
+      "endMs": 75,
+      "startChar": 0,
+      "endChar": 13
+    },
+    {
+      "startMs": 75,
+      "endMs": 150,
+      "startChar": 13,
+      "endChar": 17
+    },
+    {
+      "startMs": 150,
+      "endMs": 1400,
+      "startChar": 17,
+      "endChar": 23
+    },
+    {
+      "startMs": 1400,
+      "endMs": 1760,
+      "startChar": 23,
+      "endChar": 34
+    },
+    {
+      "startMs": 1760,
+      "endMs": 2480,
+      "startChar": 34,
+      "endChar": 37
+    },
+    {
+      "startMs": 2480,
+      "endMs": 2720,
+      "startChar": 37,
+      "endChar": 46
+    },
+    {
+      "startMs": 2720,
+      "endMs": 3400,
+      "startChar": 46,
+      "endChar": 67
+    },
+    {
+      "startMs": 3400,
+      "endMs": 5080,
+      "startChar": 67,
+      "endChar": 73
+    },
+    {
+      "startMs": 5080,
+      "endMs": 5200,
+      "startChar": 73,
+      "endChar": 79
+    },
+    {
+      "startMs": 5200,
+      "endMs": 7640,
+      "startChar": 79,
+      "endChar": 87
+    },
+    {
+      "startMs": 7640,
+      "endMs": 8160,
+      "startChar": 87,
+      "endChar": 92
+    },
+    {
+      "startMs": 8160,
+      "endMs": 8480,
+      "startChar": 92,
+      "endChar": 99
+    },
+    {
+      "startMs": 8480,
+      "endMs": 8920,
+      "startChar": 99,
+      "endChar": 114
+    },
+    {
+      "startMs": 8920,
+      "endMs": 9680,
+      "startChar": 114,
+      "endChar": 124
+    },
+    {
+      "startMs": 9680,
+      "endMs": 10000,
+      "startChar": 124,
+      "endChar": 139
+    },
+    {
+      "startMs": 10000,
+      "endMs": 10320,
+      "startChar": 139,
+      "endChar": 148
+    },
+    {
+      "startMs": 10320,
+      "endMs": 11960,
+      "startChar": 148,
+      "endChar": 156
+    },
+    {
+      "startMs": 11960,
+      "endMs": 12200,
+      "startChar": 156,
+      "endChar": 159
+    },
+    {
+      "startMs": 12200,
+      "endMs": 12440,
+      "startChar": 159,
+      "endChar": 169
+    },
+    {
+      "startMs": 12440,
+      "endMs": 13160,
+      "startChar": 169,
+      "endChar": 180
+    },
+    {
+      "startMs": 13160,
+      "endMs": 13480,
+      "startChar": 180,
+      "endChar": 186
+    },
+    {
+      "startMs": 13480,
+      "endMs": 13800,
+      "startChar": 186,
+      "endChar": 193
+    },
+    {
+      "startMs": 13800,
+      "endMs": 14960,
+      "startChar": 193,
+      "endChar": 197
+    },
+    {
+      "startMs": 14960,
+      "endMs": 15280,
+      "startChar": 197,
+      "endChar": 202
+    },
+    {
+      "startMs": 15280,
+      "endMs": 15640,
+      "startChar": 202,
+      "endChar": 207
+    },
+    {
+      "startMs": 15640,
+      "endMs": 16600,
+      "startChar": 207,
+      "endChar": 212
+    },
+    {
+      "startMs": 16600,
+      "endMs": 16840,
+      "startChar": 212,
+      "endChar": 218
+    },
+    {
+      "startMs": 16840,
+      "endMs": 17200,
+      "startChar": 218,
+      "endChar": 223
+    },
+    {
+      "startMs": 17200,
+      "endMs": 17440,
+      "startChar": 223,
+      "endChar": 228
+    },
+    {
+      "startMs": 17440,
+      "endMs": 17880,
+      "startChar": 228,
+      "endChar": 234
+    },
+    {
+      "startMs": 17880,
+      "endMs": 18360,
+      "startChar": 234,
+      "endChar": 238
+    },
+    {
+      "startMs": 18360,
+      "endMs": 18920,
+      "startChar": 238,
+      "endChar": 245
+    }
+  ]
+}

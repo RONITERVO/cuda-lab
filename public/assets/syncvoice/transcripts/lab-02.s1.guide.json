@@ -1,0 +1,230 @@
+{
+  "version": 1,
+  "externalId": "lab-02.s1.guide",
+  "text": "Look at the time split bar: crossing the bridge dominates when we only do one tiny math step per number. Raise Compute Work, FLOPs per Element, until actual GPU math takes more time than the bridge trip.",
+  "durationMs": 15640,
+  "cues": [
+    {
+      "startMs": 0,
+      "endMs": 75,
+      "startChar": 0,
+      "endChar": 5
+    },
+    {
+      "startMs": 75,
+      "endMs": 150,
+      "startChar": 5,
+      "endChar": 8
+    },
+    {
+      "startMs": 150,
+      "endMs": 225,
+      "startChar": 8,
+      "endChar": 12
+    },
+    {
+      "startMs": 225,
+      "endMs": 300,
+      "startChar": 12,
+      "endChar": 17
+    },
+    {
+      "startMs": 300,
+      "endMs": 1080,
+      "startChar": 17,
+      "endChar": 23
+    },
+    {
+      "startMs": 1080,
+      "endMs": 1480,
+      "startChar": 23,
+      "endChar": 28
+    },
+    {
+      "startMs": 1480,
+      "endMs": 1880,
+      "startChar": 28,
+      "endChar": 37
+    },
+    {
+      "startMs": 1880,
+      "endMs": 1955,
+      "startChar": 37,
+      "endChar": 41
+    },
+    {
+      "startMs": 1955,
+      "endMs": 2600,
+      "startChar": 41,
+      "endChar": 48
+    },
+    {
+      "startMs": 2600,
+      "endMs": 3160,
+      "startChar": 48,
+      "endChar": 58
+    },
+    {
+      "startMs": 3160,
+      "endMs": 4000,
+      "startChar": 58,
+      "endChar": 63
+    },
+    {
+      "startMs": 4000,
+      "endMs": 4200,
+      "startChar": 63,
+      "endChar": 66
+    },
+    {
+      "startMs": 4200,
+      "endMs": 4520,
+      "startChar": 66,
+      "endChar": 71
+    },
+    {
+      "startMs": 4520,
+      "endMs": 4880,
+      "startChar": 71,
+      "endChar": 74
+    },
+    {
+      "startMs": 4880,
+      "endMs": 5200,
+      "startChar": 74,
+      "endChar": 78
+    },
+    {
+      "startMs": 5200,
+      "endMs": 5640,
+      "startChar": 78,
+      "endChar": 83
+    },
+    {
+      "startMs": 5640,
+      "endMs": 6280,
+      "startChar": 83,
+      "endChar": 88
+    },
+    {
+      "startMs": 6280,
+      "endMs": 6640,
+      "startChar": 88,
+      "endChar": 93
+    },
+    {
+      "startMs": 6640,
+      "endMs": 6960,
+      "startChar": 93,
+      "endChar": 97
+    },
+    {
+      "startMs": 6960,
+      "endMs": 7120,
+      "startChar": 97,
+      "endChar": 105
+    },
+    {
+      "startMs": 7120,
+      "endMs": 7560,
+      "startChar": 105,
+      "endChar": 111
+    },
+    {
+      "startMs": 7560,
+      "endMs": 7635,
+      "startChar": 111,
+      "endChar": 119
+    },
+    {
+      "startMs": 7635,
+      "endMs": 7800,
+      "startChar": 119,
+      "endChar": 125
+    },
+    {
+      "startMs": 7800,
+      "endMs": 9640,
+      "startChar": 125,
+      "endChar": 131
+    },
+    {
+      "startMs": 9640,
+      "endMs": 10200,
+      "startChar": 131,
+      "endChar": 135
+    },
+    {
+      "startMs": 10200,
+      "endMs": 10400,
+      "startChar": 135,
+      "endChar": 144
+    },
+    {
+      "startMs": 10400,
+      "endMs": 11000,
+      "startChar": 144,
+      "endChar": 150
+    },
+    {
+      "startMs": 11000,
+      "endMs": 11760,
+      "startChar": 150,
+      "endChar": 157
+    },
+    {
+      "startMs": 11760,
+      "endMs": 12360,
+      "startChar": 157,
+      "endChar": 161
+    },
+    {
+      "startMs": 12360,
+      "endMs": 13040,
+      "startChar": 161,
+      "endChar": 166
+    },
+    {
+      "startMs": 13040,
+      "endMs": 13440,
+      "startChar": 166,
+      "endChar": 172
+    },
+    {
+      "startMs": 13440,
+      "endMs": 13800,
+      "startChar": 172,
+      "endChar": 177
+    },
+    {
+      "startMs": 13800,
+      "endMs": 14040,
+      "startChar": 177,
+      "endChar": 182
+    },
+    {
+      "startMs": 14040,
+      "endMs": 14400,
+      "startChar": 182,
+      "endChar": 187
+    },
+    {
+      "startMs": 14400,
+      "endMs": 14540,
+      "startChar": 187,
+      "endChar": 191
+    },
+    {
+      "startMs": 14540,
+      "endMs": 14680,
+      "startChar": 191,
+      "endChar": 198
+    },
+    {
+      "startMs": 14680,
+      "endMs": 15040,
+      "startChar": 198,
+      "endChar": 203
+    }
+  ]
+}

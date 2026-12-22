@@ -1,0 +1,194 @@
+{
+  "version": 1,
+  "externalId": "lab-24.s1.guide",
+  "text": "Switch the per-thread micro-tile from 1 by 1 up to 4 by 4. Watch Shared Reads per math operation drop four-fold because eight numbers held in registers now feed sixteen multiplications.",
+  "durationMs": 15360,
+  "cues": [
+    {
+      "startMs": 0,
+      "endMs": 75,
+      "startChar": 0,
+      "endChar": 7
+    },
+    {
+      "startMs": 75,
+      "endMs": 150,
+      "startChar": 7,
+      "endChar": 11
+    },
+    {
+      "startMs": 150,
+      "endMs": 225,
+      "startChar": 11,
+      "endChar": 22
+    },
+    {
+      "startMs": 225,
+      "endMs": 1680,
+      "startChar": 22,
+      "endChar": 33
+    },
+    {
+      "startMs": 1680,
+      "endMs": 2600,
+      "startChar": 33,
+      "endChar": 38
+    },
+    {
+      "startMs": 2600,
+      "endMs": 2960,
+      "startChar": 38,
+      "endChar": 40
+    },
+    {
+      "startMs": 2960,
+      "endMs": 3280,
+      "startChar": 40,
+      "endChar": 43
+    },
+    {
+      "startMs": 3280,
+      "endMs": 3480,
+      "startChar": 43,
+      "endChar": 45
+    },
+    {
+      "startMs": 3480,
+      "endMs": 3920,
+      "startChar": 45,
+      "endChar": 48
+    },
+    {
+      "startMs": 3920,
+      "endMs": 4200,
+      "startChar": 48,
+      "endChar": 51
+    },
+    {
+      "startMs": 4200,
+      "endMs": 4520,
+      "startChar": 51,
+      "endChar": 53
+    },
+    {
+      "startMs": 4520,
+      "endMs": 4620,
+      "startChar": 53,
+      "endChar": 56
+    },
+    {
+      "startMs": 4620,
+      "endMs": 4720,
+      "startChar": 56,
+      "endChar": 59
+    },
+    {
+      "startMs": 4720,
+      "endMs": 5020,
+      "startChar": 59,
+      "endChar": 65
+    },
+    {
+      "startMs": 5020,
+      "endMs": 5320,
+      "startChar": 65,
+      "endChar": 72
+    },
+    {
+      "startMs": 5320,
+      "endMs": 5400,
+      "startChar": 72,
+      "endChar": 78
+    },
+    {
+      "startMs": 5400,
+      "endMs": 7320,
+      "startChar": 78,
+      "endChar": 82
+    },
+    {
+      "startMs": 7320,
+      "endMs": 7600,
+      "startChar": 82,
+      "endChar": 87
+    },
+    {
+      "startMs": 7600,
+      "endMs": 7960,
+      "startChar": 87,
+      "endChar": 97
+    },
+    {
+      "startMs": 7960,
+      "endMs": 8640,
+      "startChar": 97,
+      "endChar": 102
+    },
+    {
+      "startMs": 8640,
+      "endMs": 9280,
+      "startChar": 102,
+      "endChar": 112
+    },
+    {
+      "startMs": 9280,
+      "endMs": 10120,
+      "startChar": 112,
+      "endChar": 120
+    },
+    {
+      "startMs": 10120,
+      "endMs": 10760,
+      "startChar": 120,
+      "endChar": 126
+    },
+    {
+      "startMs": 10760,
+      "endMs": 11040,
+      "startChar": 126,
+      "endChar": 134
+    },
+    {
+      "startMs": 11040,
+      "endMs": 11560,
+      "startChar": 134,
+      "endChar": 139
+    },
+    {
+      "startMs": 11560,
+      "endMs": 11720,
+      "startChar": 139,
+      "endChar": 142
+    },
+    {
+      "startMs": 11720,
+      "endMs": 11880,
+      "startChar": 142,
+      "endChar": 152
+    },
+    {
+      "startMs": 11880,
+      "endMs": 12640,
+      "startChar": 152,
+      "endChar": 156
+    },
+    {
+      "startMs": 12640,
+      "endMs": 13200,
+      "startChar": 156,
+      "endChar": 161
+    },
+    {
+      "startMs": 13200,
+      "endMs": 13600,
+      "startChar": 161,
+      "endChar": 169
+    },
+    {
+      "startMs": 13600,
+      "endMs": 14200,
+      "startChar": 169,
+      "endChar": 185
+    }
+  ]
+}

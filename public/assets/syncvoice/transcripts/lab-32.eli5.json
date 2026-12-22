@@ -1,0 +1,308 @@
+{
+  "version": 1,
+  "externalId": "lab-32.eli5",
+  "text": "Think of the GPU profiler like a doctor’s X-ray bar showing what your workers spent their day waiting on. Never flip random switches in the dark — simply find the widest colored waiting bar, flip the exact optimization that shrinks THAT wait, and repeat until only pure gold math remains.",
+  "durationMs": 20320,
+  "cues": [
+    {
+      "startMs": 0,
+      "endMs": 75,
+      "startChar": 0,
+      "endChar": 6
+    },
+    {
+      "startMs": 75,
+      "endMs": 150,
+      "startChar": 6,
+      "endChar": 9
+    },
+    {
+      "startMs": 150,
+      "endMs": 225,
+      "startChar": 9,
+      "endChar": 13
+    },
+    {
+      "startMs": 225,
+      "endMs": 300,
+      "startChar": 13,
+      "endChar": 17
+    },
+    {
+      "startMs": 300,
+      "endMs": 1160,
+      "startChar": 17,
+      "endChar": 26
+    },
+    {
+      "startMs": 1160,
+      "endMs": 1880,
+      "startChar": 26,
+      "endChar": 31
+    },
+    {
+      "startMs": 1880,
+      "endMs": 2080,
+      "startChar": 31,
+      "endChar": 33
+    },
+    {
+      "startMs": 2080,
+      "endMs": 2280,
+      "startChar": 33,
+      "endChar": 42
+    },
+    {
+      "startMs": 2280,
+      "endMs": 3000,
+      "startChar": 42,
+      "endChar": 48
+    },
+    {
+      "startMs": 3000,
+      "endMs": 3440,
+      "startChar": 48,
+      "endChar": 52
+    },
+    {
+      "startMs": 3440,
+      "endMs": 3760,
+      "startChar": 52,
+      "endChar": 60
+    },
+    {
+      "startMs": 3760,
+      "endMs": 4320,
+      "startChar": 60,
+      "endChar": 65
+    },
+    {
+      "startMs": 4320,
+      "endMs": 4520,
+      "startChar": 65,
+      "endChar": 70
+    },
+    {
+      "startMs": 4520,
+      "endMs": 4760,
+      "startChar": 70,
+      "endChar": 78
+    },
+    {
+      "startMs": 4760,
+      "endMs": 5240,
+      "startChar": 78,
+      "endChar": 84
+    },
+    {
+      "startMs": 5240,
+      "endMs": 5380,
+      "startChar": 84,
+      "endChar": 90
+    },
+    {
+      "startMs": 5380,
+      "endMs": 5520,
+      "startChar": 90,
+      "endChar": 94
+    },
+    {
+      "startMs": 5520,
+      "endMs": 5880,
+      "startChar": 94,
+      "endChar": 102
+    },
+    {
+      "startMs": 5880,
+      "endMs": 6280,
+      "startChar": 102,
+      "endChar": 106
+    },
+    {
+      "startMs": 6280,
+      "endMs": 6560,
+      "startChar": 106,
+      "endChar": 112
+    },
+    {
+      "startMs": 6560,
+      "endMs": 6635,
+      "startChar": 112,
+      "endChar": 117
+    },
+    {
+      "startMs": 6635,
+      "endMs": 6710,
+      "startChar": 117,
+      "endChar": 124
+    },
+    {
+      "startMs": 6710,
+      "endMs": 6785,
+      "startChar": 124,
+      "endChar": 133
+    },
+    {
+      "startMs": 6785,
+      "endMs": 7813,
+      "startChar": 133,
+      "endChar": 136
+    },
+    {
+      "startMs": 7813,
+      "endMs": 8840,
+      "startChar": 136,
+      "endChar": 140
+    },
+    {
+      "startMs": 8840,
+      "endMs": 9000,
+      "startChar": 140,
+      "endChar": 145
+    },
+    {
+      "startMs": 9000,
+      "endMs": 9240,
+      "startChar": 145,
+      "endChar": 147
+    },
+    {
+      "startMs": 9240,
+      "endMs": 9480,
+      "startChar": 147,
+      "endChar": 154
+    },
+    {
+      "startMs": 9480,
+      "endMs": 10280,
+      "startChar": 154,
+      "endChar": 159
+    },
+    {
+      "startMs": 10280,
+      "endMs": 10460,
+      "startChar": 159,
+      "endChar": 163
+    },
+    {
+      "startMs": 10460,
+      "endMs": 10640,
+      "startChar": 163,
+      "endChar": 170
+    },
+    {
+      "startMs": 10640,
+      "endMs": 11360,
+      "startChar": 170,
+      "endChar": 178
+    },
+    {
+      "startMs": 11360,
+      "endMs": 11720,
+      "startChar": 178,
+      "endChar": 186
+    },
+    {
+      "startMs": 11720,
+      "endMs": 12000,
+      "startChar": 186,
+      "endChar": 191
+    },
+    {
+      "startMs": 12000,
+      "endMs": 12360,
+      "startChar": 191,
+      "endChar": 196
+    },
+    {
+      "startMs": 12360,
+      "endMs": 12435,
+      "startChar": 196,
+      "endChar": 200
+    },
+    {
+      "startMs": 12435,
+      "endMs": 12510,
+      "startChar": 200,
+      "endChar": 206
+    },
+    {
+      "startMs": 12510,
+      "endMs": 13920,
+      "startChar": 206,
+      "endChar": 219
+    },
+    {
+      "startMs": 13920,
+      "endMs": 14760,
+      "startChar": 219,
+      "endChar": 224
+    },
+    {
+      "startMs": 14760,
+      "endMs": 15040,
+      "startChar": 224,
+      "endChar": 232
+    },
+    {
+      "startMs": 15040,
+      "endMs": 15400,
+      "startChar": 232,
+      "endChar": 237
+    },
+    {
+      "startMs": 15400,
+      "endMs": 15640,
+      "startChar": 237,
+      "endChar": 243
+    },
+    {
+      "startMs": 15640,
+      "endMs": 16040,
+      "startChar": 243,
+      "endChar": 247
+    },
+    {
+      "startMs": 16040,
+      "endMs": 16600,
+      "startChar": 247,
+      "endChar": 254
+    },
+    {
+      "startMs": 16600,
+      "endMs": 17080,
+      "startChar": 254,
+      "endChar": 260
+    },
+    {
+      "startMs": 17080,
+      "endMs": 17560,
+      "startChar": 260,
+      "endChar": 265
+    },
+    {
+      "startMs": 17560,
+      "endMs": 18040,
+      "startChar": 265,
+      "endChar": 270
+    },
+    {
+      "startMs": 18040,
+      "endMs": 18680,
+      "startChar": 270,
+      "endChar": 275
+    },
+    {
+      "startMs": 18680,
+      "endMs": 19080,
+      "startChar": 275,
+      "endChar": 280
+    },
+    {
+      "startMs": 19080,
+      "endMs": 19440,
+      "startChar": 280,
+      "endChar": 288
+    }
+  ]
+}

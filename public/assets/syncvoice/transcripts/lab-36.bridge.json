@@ -1,0 +1,206 @@
+{
+  "version": 1,
+  "externalId": "lab-36.bridge",
+  "text": "NVIDIA NCCL uses this exact Reduce-Scatter plus All-Gather ring over NVLink and NVSwitch so communication per GPU stays under two times payload size — whether you train across four GPUs or four thousand.",
+  "durationMs": 16680,
+  "cues": [
+    {
+      "startMs": 0,
+      "endMs": 75,
+      "startChar": 0,
+      "endChar": 7
+    },
+    {
+      "startMs": 75,
+      "endMs": 150,
+      "startChar": 7,
+      "endChar": 12
+    },
+    {
+      "startMs": 150,
+      "endMs": 1800,
+      "startChar": 12,
+      "endChar": 17
+    },
+    {
+      "startMs": 1800,
+      "endMs": 2240,
+      "startChar": 17,
+      "endChar": 22
+    },
+    {
+      "startMs": 2240,
+      "endMs": 2560,
+      "startChar": 22,
+      "endChar": 28
+    },
+    {
+      "startMs": 2560,
+      "endMs": 3320,
+      "startChar": 28,
+      "endChar": 43
+    },
+    {
+      "startMs": 3320,
+      "endMs": 4320,
+      "startChar": 43,
+      "endChar": 48
+    },
+    {
+      "startMs": 4320,
+      "endMs": 4760,
+      "startChar": 48,
+      "endChar": 59
+    },
+    {
+      "startMs": 4760,
+      "endMs": 5360,
+      "startChar": 59,
+      "endChar": 64
+    },
+    {
+      "startMs": 5360,
+      "endMs": 5760,
+      "startChar": 64,
+      "endChar": 69
+    },
+    {
+      "startMs": 5760,
+      "endMs": 6040,
+      "startChar": 69,
+      "endChar": 76
+    },
+    {
+      "startMs": 6040,
+      "endMs": 6440,
+      "startChar": 76,
+      "endChar": 80
+    },
+    {
+      "startMs": 6440,
+      "endMs": 6840,
+      "startChar": 80,
+      "endChar": 89
+    },
+    {
+      "startMs": 6840,
+      "endMs": 8200,
+      "startChar": 89,
+      "endChar": 92
+    },
+    {
+      "startMs": 8200,
+      "endMs": 8680,
+      "startChar": 92,
+      "endChar": 106
+    },
+    {
+      "startMs": 8680,
+      "endMs": 9480,
+      "startChar": 106,
+      "endChar": 110
+    },
+    {
+      "startMs": 9480,
+      "endMs": 9720,
+      "startChar": 110,
+      "endChar": 114
+    },
+    {
+      "startMs": 9720,
+      "endMs": 10440,
+      "startChar": 114,
+      "endChar": 120
+    },
+    {
+      "startMs": 10440,
+      "endMs": 10920,
+      "startChar": 120,
+      "endChar": 126
+    },
+    {
+      "startMs": 10920,
+      "endMs": 11280,
+      "startChar": 126,
+      "endChar": 130
+    },
+    {
+      "startMs": 11280,
+      "endMs": 11560,
+      "startChar": 130,
+      "endChar": 136
+    },
+    {
+      "startMs": 11560,
+      "endMs": 11960,
+      "startChar": 136,
+      "endChar": 144
+    },
+    {
+      "startMs": 11960,
+      "endMs": 12160,
+      "startChar": 144,
+      "endChar": 149
+    },
+    {
+      "startMs": 12160,
+      "endMs": 12360,
+      "startChar": 149,
+      "endChar": 151
+    },
+    {
+      "startMs": 12360,
+      "endMs": 12800,
+      "startChar": 151,
+      "endChar": 159
+    },
+    {
+      "startMs": 12800,
+      "endMs": 12880,
+      "startChar": 159,
+      "endChar": 163
+    },
+    {
+      "startMs": 12880,
+      "endMs": 13520,
+      "startChar": 163,
+      "endChar": 169
+    },
+    {
+      "startMs": 13520,
+      "endMs": 13880,
+      "startChar": 169,
+      "endChar": 176
+    },
+    {
+      "startMs": 13880,
+      "endMs": 14280,
+      "startChar": 176,
+      "endChar": 181
+    },
+    {
+      "startMs": 14280,
+      "endMs": 14560,
+      "startChar": 181,
+      "endChar": 186
+    },
+    {
+      "startMs": 14560,
+      "endMs": 15280,
+      "startChar": 186,
+      "endChar": 189
+    },
+    {
+      "startMs": 15280,
+      "endMs": 15640,
+      "startChar": 189,
+      "endChar": 194
+    },
+    {
+      "startMs": 15640,
+      "endMs": 15920,
+      "startChar": 194,
+      "endChar": 203
+    }
+  ]
+}

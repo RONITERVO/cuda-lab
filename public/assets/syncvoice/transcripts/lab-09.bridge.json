@@ -1,0 +1,212 @@
+{
+  "version": 1,
+  "externalId": "lab-09.bridge",
+  "text": "That thirty-two-kid pole is SIMT — Single Instruction, Multiple Threads. Every warp shares one program counter and a thirty-two-bit active mask, so if-else divergence only hurts when threads INSIDE the same thirty-two-lane warp disagree.",
+  "durationMs": 17600,
+  "cues": [
+    {
+      "startMs": 0,
+      "endMs": 75,
+      "startChar": 0,
+      "endChar": 5
+    },
+    {
+      "startMs": 75,
+      "endMs": 150,
+      "startChar": 5,
+      "endChar": 20
+    },
+    {
+      "startMs": 150,
+      "endMs": 1560,
+      "startChar": 20,
+      "endChar": 25
+    },
+    {
+      "startMs": 1560,
+      "endMs": 2000,
+      "startChar": 25,
+      "endChar": 28
+    },
+    {
+      "startMs": 2000,
+      "endMs": 2400,
+      "startChar": 28,
+      "endChar": 33
+    },
+    {
+      "startMs": 2400,
+      "endMs": 3000,
+      "startChar": 33,
+      "endChar": 35
+    },
+    {
+      "startMs": 3000,
+      "endMs": 3280,
+      "startChar": 35,
+      "endChar": 42
+    },
+    {
+      "startMs": 3280,
+      "endMs": 3680,
+      "startChar": 42,
+      "endChar": 55
+    },
+    {
+      "startMs": 3680,
+      "endMs": 4440,
+      "startChar": 55,
+      "endChar": 64
+    },
+    {
+      "startMs": 4440,
+      "endMs": 4960,
+      "startChar": 64,
+      "endChar": 73
+    },
+    {
+      "startMs": 4960,
+      "endMs": 5480,
+      "startChar": 73,
+      "endChar": 79
+    },
+    {
+      "startMs": 5480,
+      "endMs": 5560,
+      "startChar": 79,
+      "endChar": 84
+    },
+    {
+      "startMs": 5560,
+      "endMs": 6800,
+      "startChar": 84,
+      "endChar": 91
+    },
+    {
+      "startMs": 6800,
+      "endMs": 7280,
+      "startChar": 91,
+      "endChar": 95
+    },
+    {
+      "startMs": 7280,
+      "endMs": 7560,
+      "startChar": 95,
+      "endChar": 103
+    },
+    {
+      "startMs": 7560,
+      "endMs": 8000,
+      "startChar": 103,
+      "endChar": 111
+    },
+    {
+      "startMs": 8000,
+      "endMs": 8520,
+      "startChar": 111,
+      "endChar": 115
+    },
+    {
+      "startMs": 8520,
+      "endMs": 8760,
+      "startChar": 115,
+      "endChar": 117
+    },
+    {
+      "startMs": 8760,
+      "endMs": 9000,
+      "startChar": 117,
+      "endChar": 132
+    },
+    {
+      "startMs": 9000,
+      "endMs": 10120,
+      "startChar": 132,
+      "endChar": 139
+    },
+    {
+      "startMs": 10120,
+      "endMs": 10480,
+      "startChar": 139,
+      "endChar": 145
+    },
+    {
+      "startMs": 10480,
+      "endMs": 10960,
+      "startChar": 145,
+      "endChar": 148
+    },
+    {
+      "startMs": 10960,
+      "endMs": 11520,
+      "startChar": 148,
+      "endChar": 156
+    },
+    {
+      "startMs": 11520,
+      "endMs": 12320,
+      "startChar": 156,
+      "endChar": 167
+    },
+    {
+      "startMs": 12320,
+      "endMs": 13080,
+      "startChar": 167,
+      "endChar": 172
+    },
+    {
+      "startMs": 13080,
+      "endMs": 13560,
+      "startChar": 172,
+      "endChar": 178
+    },
+    {
+      "startMs": 13560,
+      "endMs": 14000,
+      "startChar": 178,
+      "endChar": 183
+    },
+    {
+      "startMs": 14000,
+      "endMs": 14240,
+      "startChar": 183,
+      "endChar": 191
+    },
+    {
+      "startMs": 14240,
+      "endMs": 14720,
+      "startChar": 191,
+      "endChar": 198
+    },
+    {
+      "startMs": 14720,
+      "endMs": 15080,
+      "startChar": 198,
+      "endChar": 202
+    },
+    {
+      "startMs": 15080,
+      "endMs": 15440,
+      "startChar": 202,
+      "endChar": 207
+    },
+    {
+      "startMs": 15440,
+      "endMs": 15840,
+      "startChar": 207,
+      "endChar": 223
+    },
+    {
+      "startMs": 15840,
+      "endMs": 16600,
+      "startChar": 223,
+      "endChar": 228
+    },
+    {
+      "startMs": 16600,
+      "endMs": 16840,
+      "startChar": 228,
+      "endChar": 237
+    }
+  ]
+}

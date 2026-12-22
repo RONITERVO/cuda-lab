@@ -1,0 +1,284 @@
+{
+  "version": 1,
+  "externalId": "ramp-bytes.eli5",
+  "text": "Imagine memory is a long street of tiny mailboxes, one byte wide. A normal decimal number, called a float, is four mailboxes wide, and the GPU delivery truck always picks up a whole block of thirty-two floats — one hundred twenty-eight bytes — in one scoop.",
+  "durationMs": 20400,
+  "cues": [
+    {
+      "startMs": 0,
+      "endMs": 75,
+      "startChar": 0,
+      "endChar": 8
+    },
+    {
+      "startMs": 75,
+      "endMs": 150,
+      "startChar": 8,
+      "endChar": 15
+    },
+    {
+      "startMs": 150,
+      "endMs": 1560,
+      "startChar": 15,
+      "endChar": 18
+    },
+    {
+      "startMs": 1560,
+      "endMs": 1740,
+      "startChar": 18,
+      "endChar": 20
+    },
+    {
+      "startMs": 1740,
+      "endMs": 1920,
+      "startChar": 20,
+      "endChar": 25
+    },
+    {
+      "startMs": 1920,
+      "endMs": 2480,
+      "startChar": 25,
+      "endChar": 32
+    },
+    {
+      "startMs": 2480,
+      "endMs": 3000,
+      "startChar": 32,
+      "endChar": 35
+    },
+    {
+      "startMs": 3000,
+      "endMs": 3200,
+      "startChar": 35,
+      "endChar": 40
+    },
+    {
+      "startMs": 3200,
+      "endMs": 3640,
+      "startChar": 40,
+      "endChar": 51
+    },
+    {
+      "startMs": 3640,
+      "endMs": 4520,
+      "startChar": 51,
+      "endChar": 55
+    },
+    {
+      "startMs": 4520,
+      "endMs": 5160,
+      "startChar": 55,
+      "endChar": 60
+    },
+    {
+      "startMs": 5160,
+      "endMs": 5560,
+      "startChar": 60,
+      "endChar": 66
+    },
+    {
+      "startMs": 5560,
+      "endMs": 5820,
+      "startChar": 66,
+      "endChar": 68
+    },
+    {
+      "startMs": 5820,
+      "endMs": 6080,
+      "startChar": 68,
+      "endChar": 75
+    },
+    {
+      "startMs": 6080,
+      "endMs": 6155,
+      "startChar": 75,
+      "endChar": 83
+    },
+    {
+      "startMs": 6155,
+      "endMs": 6230,
+      "startChar": 83,
+      "endChar": 91
+    },
+    {
+      "startMs": 6230,
+      "endMs": 7800,
+      "startChar": 91,
+      "endChar": 98
+    },
+    {
+      "startMs": 7800,
+      "endMs": 8020,
+      "startChar": 98,
+      "endChar": 100
+    },
+    {
+      "startMs": 8020,
+      "endMs": 8240,
+      "startChar": 100,
+      "endChar": 107
+    },
+    {
+      "startMs": 8240,
+      "endMs": 8960,
+      "startChar": 107,
+      "endChar": 110
+    },
+    {
+      "startMs": 8960,
+      "endMs": 9480,
+      "startChar": 110,
+      "endChar": 115
+    },
+    {
+      "startMs": 9480,
+      "endMs": 9920,
+      "startChar": 115,
+      "endChar": 125
+    },
+    {
+      "startMs": 9920,
+      "endMs": 10640,
+      "startChar": 125,
+      "endChar": 131
+    },
+    {
+      "startMs": 10640,
+      "endMs": 11080,
+      "startChar": 131,
+      "endChar": 135
+    },
+    {
+      "startMs": 11080,
+      "endMs": 11300,
+      "startChar": 135,
+      "endChar": 139
+    },
+    {
+      "startMs": 11300,
+      "endMs": 11520,
+      "startChar": 139,
+      "endChar": 143
+    },
+    {
+      "startMs": 11520,
+      "endMs": 12320,
+      "startChar": 143,
+      "endChar": 152
+    },
+    {
+      "startMs": 12320,
+      "endMs": 12840,
+      "startChar": 152,
+      "endChar": 158
+    },
+    {
+      "startMs": 12840,
+      "endMs": 13320,
+      "startChar": 158,
+      "endChar": 165
+    },
+    {
+      "startMs": 13320,
+      "endMs": 13880,
+      "startChar": 165,
+      "endChar": 171
+    },
+    {
+      "startMs": 13880,
+      "endMs": 14160,
+      "startChar": 171,
+      "endChar": 174
+    },
+    {
+      "startMs": 14160,
+      "endMs": 14300,
+      "startChar": 174,
+      "endChar": 176
+    },
+    {
+      "startMs": 14300,
+      "endMs": 14440,
+      "startChar": 176,
+      "endChar": 182
+    },
+    {
+      "startMs": 14440,
+      "endMs": 14880,
+      "startChar": 182,
+      "endChar": 188
+    },
+    {
+      "startMs": 14880,
+      "endMs": 15360,
+      "startChar": 188,
+      "endChar": 191
+    },
+    {
+      "startMs": 15360,
+      "endMs": 15560,
+      "startChar": 191,
+      "endChar": 202
+    },
+    {
+      "startMs": 15560,
+      "endMs": 16120,
+      "startChar": 202,
+      "endChar": 209
+    },
+    {
+      "startMs": 16120,
+      "endMs": 16680,
+      "startChar": 209,
+      "endChar": 211
+    },
+    {
+      "startMs": 16680,
+      "endMs": 16920,
+      "startChar": 211,
+      "endChar": 215
+    },
+    {
+      "startMs": 16920,
+      "endMs": 17320,
+      "startChar": 215,
+      "endChar": 223
+    },
+    {
+      "startMs": 17320,
+      "endMs": 17800,
+      "startChar": 223,
+      "endChar": 236
+    },
+    {
+      "startMs": 17800,
+      "endMs": 18560,
+      "startChar": 236,
+      "endChar": 242
+    },
+    {
+      "startMs": 18560,
+      "endMs": 18840,
+      "startChar": 242,
+      "endChar": 244
+    },
+    {
+      "startMs": 18840,
+      "endMs": 19120,
+      "startChar": 244,
+      "endChar": 247
+    },
+    {
+      "startMs": 19120,
+      "endMs": 19440,
+      "startChar": 247,
+      "endChar": 251
+    },
+    {
+      "startMs": 19440,
+      "endMs": 19680,
+      "startChar": 251,
+      "endChar": 257
+    }
+  ]
+}

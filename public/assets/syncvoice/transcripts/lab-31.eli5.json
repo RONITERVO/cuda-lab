@@ -1,0 +1,326 @@
+{
+  "version": 1,
+  "externalId": "lab-31.eli5",
+  "text": "When a Tensor Core finishes chewing a tile in ten ticks and refilling the tray takes ten ticks, a single tray leaves your fastest engine sitting hungry half the day. Bring TWO trays — Ping and Pong — so while the engine eats off Tray A, a background helper quietly fills Tray B.",
+  "durationMs": 20800,
+  "cues": [
+    {
+      "startMs": 0,
+      "endMs": 75,
+      "startChar": 0,
+      "endChar": 5
+    },
+    {
+      "startMs": 75,
+      "endMs": 150,
+      "startChar": 5,
+      "endChar": 7
+    },
+    {
+      "startMs": 150,
+      "endMs": 225,
+      "startChar": 7,
+      "endChar": 14
+    },
+    {
+      "startMs": 225,
+      "endMs": 300,
+      "startChar": 14,
+      "endChar": 19
+    },
+    {
+      "startMs": 300,
+      "endMs": 1120,
+      "startChar": 19,
+      "endChar": 28
+    },
+    {
+      "startMs": 1120,
+      "endMs": 1840,
+      "startChar": 28,
+      "endChar": 36
+    },
+    {
+      "startMs": 1840,
+      "endMs": 2040,
+      "startChar": 36,
+      "endChar": 38
+    },
+    {
+      "startMs": 2040,
+      "endMs": 2240,
+      "startChar": 38,
+      "endChar": 43
+    },
+    {
+      "startMs": 2240,
+      "endMs": 2840,
+      "startChar": 43,
+      "endChar": 46
+    },
+    {
+      "startMs": 2840,
+      "endMs": 3080,
+      "startChar": 46,
+      "endChar": 50
+    },
+    {
+      "startMs": 3080,
+      "endMs": 3360,
+      "startChar": 50,
+      "endChar": 56
+    },
+    {
+      "startMs": 3360,
+      "endMs": 3840,
+      "startChar": 56,
+      "endChar": 60
+    },
+    {
+      "startMs": 3840,
+      "endMs": 4440,
+      "startChar": 60,
+      "endChar": 70
+    },
+    {
+      "startMs": 4440,
+      "endMs": 4700,
+      "startChar": 70,
+      "endChar": 74
+    },
+    {
+      "startMs": 4700,
+      "endMs": 4960,
+      "startChar": 74,
+      "endChar": 79
+    },
+    {
+      "startMs": 4960,
+      "endMs": 5400,
+      "startChar": 79,
+      "endChar": 85
+    },
+    {
+      "startMs": 5400,
+      "endMs": 5800,
+      "startChar": 85,
+      "endChar": 89
+    },
+    {
+      "startMs": 5800,
+      "endMs": 6080,
+      "startChar": 89,
+      "endChar": 96
+    },
+    {
+      "startMs": 6080,
+      "endMs": 6300,
+      "startChar": 96,
+      "endChar": 98
+    },
+    {
+      "startMs": 6300,
+      "endMs": 6520,
+      "startChar": 98,
+      "endChar": 105
+    },
+    {
+      "startMs": 6520,
+      "endMs": 7480,
+      "startChar": 105,
+      "endChar": 110
+    },
+    {
+      "startMs": 7480,
+      "endMs": 7880,
+      "startChar": 110,
+      "endChar": 117
+    },
+    {
+      "startMs": 7880,
+      "endMs": 8060,
+      "startChar": 117,
+      "endChar": 122
+    },
+    {
+      "startMs": 8060,
+      "endMs": 8240,
+      "startChar": 122,
+      "endChar": 130
+    },
+    {
+      "startMs": 8240,
+      "endMs": 9080,
+      "startChar": 130,
+      "endChar": 137
+    },
+    {
+      "startMs": 9080,
+      "endMs": 9560,
+      "startChar": 137,
+      "endChar": 145
+    },
+    {
+      "startMs": 9560,
+      "endMs": 10000,
+      "startChar": 145,
+      "endChar": 152
+    },
+    {
+      "startMs": 10000,
+      "endMs": 10480,
+      "startChar": 152,
+      "endChar": 157
+    },
+    {
+      "startMs": 10480,
+      "endMs": 10600,
+      "startChar": 157,
+      "endChar": 161
+    },
+    {
+      "startMs": 10600,
+      "endMs": 10720,
+      "startChar": 161,
+      "endChar": 166
+    },
+    {
+      "startMs": 10720,
+      "endMs": 10893,
+      "startChar": 166,
+      "endChar": 172
+    },
+    {
+      "startMs": 10893,
+      "endMs": 11067,
+      "startChar": 172,
+      "endChar": 176
+    },
+    {
+      "startMs": 11067,
+      "endMs": 11240,
+      "startChar": 176,
+      "endChar": 182
+    },
+    {
+      "startMs": 11240,
+      "endMs": 12560,
+      "startChar": 182,
+      "endChar": 184
+    },
+    {
+      "startMs": 12560,
+      "endMs": 13120,
+      "startChar": 184,
+      "endChar": 189
+    },
+    {
+      "startMs": 13120,
+      "endMs": 13760,
+      "startChar": 189,
+      "endChar": 193
+    },
+    {
+      "startMs": 13760,
+      "endMs": 14240,
+      "startChar": 193,
+      "endChar": 198
+    },
+    {
+      "startMs": 14240,
+      "endMs": 14680,
+      "startChar": 198,
+      "endChar": 200
+    },
+    {
+      "startMs": 14680,
+      "endMs": 14760,
+      "startChar": 200,
+      "endChar": 203
+    },
+    {
+      "startMs": 14760,
+      "endMs": 15280,
+      "startChar": 203,
+      "endChar": 209
+    },
+    {
+      "startMs": 15280,
+      "endMs": 15420,
+      "startChar": 209,
+      "endChar": 213
+    },
+    {
+      "startMs": 15420,
+      "endMs": 15560,
+      "startChar": 213,
+      "endChar": 220
+    },
+    {
+      "startMs": 15560,
+      "endMs": 16200,
+      "startChar": 220,
+      "endChar": 225
+    },
+    {
+      "startMs": 16200,
+      "endMs": 16600,
+      "startChar": 225,
+      "endChar": 229
+    },
+    {
+      "startMs": 16600,
+      "endMs": 16840,
+      "startChar": 229,
+      "endChar": 234
+    },
+    {
+      "startMs": 16840,
+      "endMs": 17160,
+      "startChar": 234,
+      "endChar": 237
+    },
+    {
+      "startMs": 17160,
+      "endMs": 17340,
+      "startChar": 237,
+      "endChar": 239
+    },
+    {
+      "startMs": 17340,
+      "endMs": 17520,
+      "startChar": 239,
+      "endChar": 250
+    },
+    {
+      "startMs": 17520,
+      "endMs": 18400,
+      "startChar": 250,
+      "endChar": 257
+    },
+    {
+      "startMs": 18400,
+      "endMs": 18880,
+      "startChar": 257,
+      "endChar": 265
+    },
+    {
+      "startMs": 18880,
+      "endMs": 19480,
+      "startChar": 265,
+      "endChar": 271
+    },
+    {
+      "startMs": 19480,
+      "endMs": 19960,
+      "startChar": 271,
+      "endChar": 276
+    },
+    {
+      "startMs": 19960,
+      "endMs": 20240,
+      "startChar": 276,
+      "endChar": 278
+    }
+  ]
+}

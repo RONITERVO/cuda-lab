@@ -1,0 +1,254 @@
+{
+  "version": 1,
+  "externalId": "lab-22.s3.fix",
+  "text": "Keep col equals bx times B plus tx Coalesced active so you hit over four-X speedup, and glance at the Roofline dot on the right: our dot shot straight up to touch the slanted memory roof at zero-point-two-five FLOPs per byte.",
+  "durationMs": 17720,
+  "cues": [
+    {
+      "startMs": 0,
+      "endMs": 75,
+      "startChar": 0,
+      "endChar": 5
+    },
+    {
+      "startMs": 75,
+      "endMs": 150,
+      "startChar": 5,
+      "endChar": 9
+    },
+    {
+      "startMs": 150,
+      "endMs": 960,
+      "startChar": 9,
+      "endChar": 16
+    },
+    {
+      "startMs": 960,
+      "endMs": 1440,
+      "startChar": 16,
+      "endChar": 19
+    },
+    {
+      "startMs": 1440,
+      "endMs": 2080,
+      "startChar": 19,
+      "endChar": 25
+    },
+    {
+      "startMs": 2080,
+      "endMs": 2520,
+      "startChar": 25,
+      "endChar": 27
+    },
+    {
+      "startMs": 2520,
+      "endMs": 2920,
+      "startChar": 27,
+      "endChar": 32
+    },
+    {
+      "startMs": 2920,
+      "endMs": 3360,
+      "startChar": 32,
+      "endChar": 35
+    },
+    {
+      "startMs": 3360,
+      "endMs": 4160,
+      "startChar": 35,
+      "endChar": 45
+    },
+    {
+      "startMs": 4160,
+      "endMs": 4920,
+      "startChar": 45,
+      "endChar": 52
+    },
+    {
+      "startMs": 4920,
+      "endMs": 5560,
+      "startChar": 52,
+      "endChar": 55
+    },
+    {
+      "startMs": 5560,
+      "endMs": 6080,
+      "startChar": 55,
+      "endChar": 59
+    },
+    {
+      "startMs": 6080,
+      "endMs": 6280,
+      "startChar": 59,
+      "endChar": 63
+    },
+    {
+      "startMs": 6280,
+      "endMs": 6640,
+      "startChar": 63,
+      "endChar": 68
+    },
+    {
+      "startMs": 6640,
+      "endMs": 7000,
+      "startChar": 68,
+      "endChar": 75
+    },
+    {
+      "startMs": 7000,
+      "endMs": 7720,
+      "startChar": 75,
+      "endChar": 84
+    },
+    {
+      "startMs": 7720,
+      "endMs": 8280,
+      "startChar": 84,
+      "endChar": 88
+    },
+    {
+      "startMs": 8280,
+      "endMs": 8880,
+      "startChar": 88,
+      "endChar": 95
+    },
+    {
+      "startMs": 8880,
+      "endMs": 9080,
+      "startChar": 95,
+      "endChar": 98
+    },
+    {
+      "startMs": 9080,
+      "endMs": 9280,
+      "startChar": 98,
+      "endChar": 102
+    },
+    {
+      "startMs": 9280,
+      "endMs": 9560,
+      "startChar": 102,
+      "endChar": 111
+    },
+    {
+      "startMs": 9560,
+      "endMs": 10080,
+      "startChar": 111,
+      "endChar": 115
+    },
+    {
+      "startMs": 10080,
+      "endMs": 10220,
+      "startChar": 115,
+      "endChar": 118
+    },
+    {
+      "startMs": 10220,
+      "endMs": 10360,
+      "startChar": 118,
+      "endChar": 122
+    },
+    {
+      "startMs": 10360,
+      "endMs": 10560,
+      "startChar": 122,
+      "endChar": 129
+    },
+    {
+      "startMs": 10560,
+      "endMs": 11000,
+      "startChar": 129,
+      "endChar": 133
+    },
+    {
+      "startMs": 11000,
+      "endMs": 11080,
+      "startChar": 133,
+      "endChar": 137
+    },
+    {
+      "startMs": 11080,
+      "endMs": 11800,
+      "startChar": 137,
+      "endChar": 142
+    },
+    {
+      "startMs": 11800,
+      "endMs": 12160,
+      "startChar": 142,
+      "endChar": 151
+    },
+    {
+      "startMs": 12160,
+      "endMs": 12640,
+      "startChar": 151,
+      "endChar": 154
+    },
+    {
+      "startMs": 12640,
+      "endMs": 12920,
+      "startChar": 154,
+      "endChar": 157
+    },
+    {
+      "startMs": 12920,
+      "endMs": 13080,
+      "startChar": 157,
+      "endChar": 163
+    },
+    {
+      "startMs": 13080,
+      "endMs": 13280,
+      "startChar": 163,
+      "endChar": 167
+    },
+    {
+      "startMs": 13280,
+      "endMs": 13480,
+      "startChar": 167,
+      "endChar": 175
+    },
+    {
+      "startMs": 13480,
+      "endMs": 14160,
+      "startChar": 175,
+      "endChar": 182
+    },
+    {
+      "startMs": 14160,
+      "endMs": 14520,
+      "startChar": 182,
+      "endChar": 187
+    },
+    {
+      "startMs": 14520,
+      "endMs": 14920,
+      "startChar": 187,
+      "endChar": 190
+    },
+    {
+      "startMs": 14920,
+      "endMs": 15200,
+      "startChar": 190,
+      "endChar": 210
+    },
+    {
+      "startMs": 15200,
+      "endMs": 16520,
+      "startChar": 210,
+      "endChar": 216
+    },
+    {
+      "startMs": 16520,
+      "endMs": 17000,
+      "startChar": 216,
+      "endChar": 220
+    },
+    {
+      "startMs": 17000,
+      "endMs": 17200,
+      "startChar": 220,
+      "endChar": 225
+    }
+  ]
+}

@@ -1,0 +1,230 @@
+{
+  "version": 1,
+  "externalId": "lab-26.s3.fix",
+  "text": "Here is a pro secret: cramming the cabin one hundred percent full leaves everyone tiny toolkits. Tap Register-Blocked Reuse at sixty-four registers per thread — occupancy drops to fifty percent, yet total throughput BEATS the one-hundred-percent baseline.",
+  "durationMs": 19440,
+  "cues": [
+    {
+      "startMs": 0,
+      "endMs": 75,
+      "startChar": 0,
+      "endChar": 5
+    },
+    {
+      "startMs": 75,
+      "endMs": 150,
+      "startChar": 5,
+      "endChar": 8
+    },
+    {
+      "startMs": 150,
+      "endMs": 225,
+      "startChar": 8,
+      "endChar": 10
+    },
+    {
+      "startMs": 225,
+      "endMs": 300,
+      "startChar": 10,
+      "endChar": 14
+    },
+    {
+      "startMs": 300,
+      "endMs": 375,
+      "startChar": 14,
+      "endChar": 22
+    },
+    {
+      "startMs": 375,
+      "endMs": 1480,
+      "startChar": 22,
+      "endChar": 31
+    },
+    {
+      "startMs": 1480,
+      "endMs": 1920,
+      "startChar": 31,
+      "endChar": 35
+    },
+    {
+      "startMs": 1920,
+      "endMs": 2360,
+      "startChar": 35,
+      "endChar": 41
+    },
+    {
+      "startMs": 2360,
+      "endMs": 3000,
+      "startChar": 41,
+      "endChar": 45
+    },
+    {
+      "startMs": 3000,
+      "endMs": 3440,
+      "startChar": 45,
+      "endChar": 53
+    },
+    {
+      "startMs": 3440,
+      "endMs": 3880,
+      "startChar": 53,
+      "endChar": 61
+    },
+    {
+      "startMs": 3880,
+      "endMs": 4320,
+      "startChar": 61,
+      "endChar": 66
+    },
+    {
+      "startMs": 4320,
+      "endMs": 4720,
+      "startChar": 66,
+      "endChar": 73
+    },
+    {
+      "startMs": 4720,
+      "endMs": 5400,
+      "startChar": 73,
+      "endChar": 82
+    },
+    {
+      "startMs": 5400,
+      "endMs": 6200,
+      "startChar": 82,
+      "endChar": 87
+    },
+    {
+      "startMs": 6200,
+      "endMs": 6600,
+      "startChar": 87,
+      "endChar": 97
+    },
+    {
+      "startMs": 6600,
+      "endMs": 7240,
+      "startChar": 97,
+      "endChar": 101
+    },
+    {
+      "startMs": 7240,
+      "endMs": 7400,
+      "startChar": 101,
+      "endChar": 118
+    },
+    {
+      "startMs": 7400,
+      "endMs": 9360,
+      "startChar": 118,
+      "endChar": 124
+    },
+    {
+      "startMs": 9360,
+      "endMs": 9960,
+      "startChar": 124,
+      "endChar": 127
+    },
+    {
+      "startMs": 9960,
+      "endMs": 10200,
+      "startChar": 127,
+      "endChar": 138
+    },
+    {
+      "startMs": 10200,
+      "endMs": 11040,
+      "startChar": 138,
+      "endChar": 148
+    },
+    {
+      "startMs": 11040,
+      "endMs": 11600,
+      "startChar": 148,
+      "endChar": 152
+    },
+    {
+      "startMs": 11600,
+      "endMs": 11800,
+      "startChar": 152,
+      "endChar": 159
+    },
+    {
+      "startMs": 11800,
+      "endMs": 12040,
+      "startChar": 159,
+      "endChar": 161
+    },
+    {
+      "startMs": 12040,
+      "endMs": 12280,
+      "startChar": 161,
+      "endChar": 171
+    },
+    {
+      "startMs": 12280,
+      "endMs": 13360,
+      "startChar": 171,
+      "endChar": 177
+    },
+    {
+      "startMs": 13360,
+      "endMs": 13920,
+      "startChar": 177,
+      "endChar": 180
+    },
+    {
+      "startMs": 13920,
+      "endMs": 14160,
+      "startChar": 180,
+      "endChar": 186
+    },
+    {
+      "startMs": 14160,
+      "endMs": 14480,
+      "startChar": 186,
+      "endChar": 195
+    },
+    {
+      "startMs": 14480,
+      "endMs": 15040,
+      "startChar": 195,
+      "endChar": 199
+    },
+    {
+      "startMs": 15040,
+      "endMs": 15640,
+      "startChar": 199,
+      "endChar": 205
+    },
+    {
+      "startMs": 15640,
+      "endMs": 16120,
+      "startChar": 205,
+      "endChar": 216
+    },
+    {
+      "startMs": 16120,
+      "endMs": 16800,
+      "startChar": 216,
+      "endChar": 222
+    },
+    {
+      "startMs": 16800,
+      "endMs": 17080,
+      "startChar": 222,
+      "endChar": 226
+    },
+    {
+      "startMs": 17080,
+      "endMs": 17360,
+      "startChar": 226,
+      "endChar": 246
+    },
+    {
+      "startMs": 17360,
+      "endMs": 18680,
+      "startChar": 246,
+      "endChar": 255
+    }
+  ]
+}

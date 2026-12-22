@@ -1,0 +1,320 @@
+{
+  "version": 1,
+  "externalId": "lab-33.eli5",
+  "text": "When an AI reads a sixteen-thousand-word book, standard attention writes a colossal sixteen-thousand-by-sixteen-thousand comparison poster out to slow memory just to cross-check scores — crashing laptop memory instantly. FlashAttention never prints the poster; it slides a tiny index card across fast chip memory and updates its running top score on the fly.",
+  "durationMs": 25800,
+  "cues": [
+    {
+      "startMs": 0,
+      "endMs": 496,
+      "startChar": 0,
+      "endChar": 5
+    },
+    {
+      "startMs": 496,
+      "endMs": 992,
+      "startChar": 5,
+      "endChar": 8
+    },
+    {
+      "startMs": 992,
+      "endMs": 1488,
+      "startChar": 8,
+      "endChar": 11
+    },
+    {
+      "startMs": 1488,
+      "endMs": 1985,
+      "startChar": 11,
+      "endChar": 17
+    },
+    {
+      "startMs": 1985,
+      "endMs": 2481,
+      "startChar": 17,
+      "endChar": 19
+    },
+    {
+      "startMs": 2481,
+      "endMs": 2977,
+      "startChar": 19,
+      "endChar": 41
+    },
+    {
+      "startMs": 2977,
+      "endMs": 3473,
+      "startChar": 41,
+      "endChar": 47
+    },
+    {
+      "startMs": 3473,
+      "endMs": 3969,
+      "startChar": 47,
+      "endChar": 56
+    },
+    {
+      "startMs": 3969,
+      "endMs": 4465,
+      "startChar": 56,
+      "endChar": 66
+    },
+    {
+      "startMs": 4465,
+      "endMs": 4962,
+      "startChar": 66,
+      "endChar": 73
+    },
+    {
+      "startMs": 4962,
+      "endMs": 5458,
+      "startChar": 73,
+      "endChar": 75
+    },
+    {
+      "startMs": 5458,
+      "endMs": 5954,
+      "startChar": 75,
+      "endChar": 84
+    },
+    {
+      "startMs": 5954,
+      "endMs": 6450,
+      "startChar": 84,
+      "endChar": 121
+    },
+    {
+      "startMs": 6450,
+      "endMs": 6946,
+      "startChar": 121,
+      "endChar": 132
+    },
+    {
+      "startMs": 6946,
+      "endMs": 7442,
+      "startChar": 132,
+      "endChar": 139
+    },
+    {
+      "startMs": 7442,
+      "endMs": 7938,
+      "startChar": 139,
+      "endChar": 143
+    },
+    {
+      "startMs": 7938,
+      "endMs": 8435,
+      "startChar": 143,
+      "endChar": 146
+    },
+    {
+      "startMs": 8435,
+      "endMs": 8931,
+      "startChar": 146,
+      "endChar": 151
+    },
+    {
+      "startMs": 8931,
+      "endMs": 9427,
+      "startChar": 151,
+      "endChar": 158
+    },
+    {
+      "startMs": 9427,
+      "endMs": 9923,
+      "startChar": 158,
+      "endChar": 163
+    },
+    {
+      "startMs": 9923,
+      "endMs": 10419,
+      "startChar": 163,
+      "endChar": 166
+    },
+    {
+      "startMs": 10419,
+      "endMs": 10915,
+      "startChar": 166,
+      "endChar": 178
+    },
+    {
+      "startMs": 10915,
+      "endMs": 11412,
+      "startChar": 178,
+      "endChar": 185
+    },
+    {
+      "startMs": 11412,
+      "endMs": 11908,
+      "startChar": 185,
+      "endChar": 187
+    },
+    {
+      "startMs": 11908,
+      "endMs": 12404,
+      "startChar": 187,
+      "endChar": 196
+    },
+    {
+      "startMs": 12404,
+      "endMs": 12900,
+      "startChar": 196,
+      "endChar": 203
+    },
+    {
+      "startMs": 12900,
+      "endMs": 13396,
+      "startChar": 203,
+      "endChar": 210
+    },
+    {
+      "startMs": 13396,
+      "endMs": 13892,
+      "startChar": 210,
+      "endChar": 221
+    },
+    {
+      "startMs": 13892,
+      "endMs": 14388,
+      "startChar": 221,
+      "endChar": 236
+    },
+    {
+      "startMs": 14388,
+      "endMs": 14885,
+      "startChar": 236,
+      "endChar": 242
+    },
+    {
+      "startMs": 14885,
+      "endMs": 15381,
+      "startChar": 242,
+      "endChar": 249
+    },
+    {
+      "startMs": 15381,
+      "endMs": 15877,
+      "startChar": 249,
+      "endChar": 253
+    },
+    {
+      "startMs": 15877,
+      "endMs": 16373,
+      "startChar": 253,
+      "endChar": 261
+    },
+    {
+      "startMs": 16373,
+      "endMs": 16869,
+      "startChar": 261,
+      "endChar": 264
+    },
+    {
+      "startMs": 16869,
+      "endMs": 17365,
+      "startChar": 264,
+      "endChar": 271
+    },
+    {
+      "startMs": 17365,
+      "endMs": 17862,
+      "startChar": 271,
+      "endChar": 273
+    },
+    {
+      "startMs": 17862,
+      "endMs": 18358,
+      "startChar": 273,
+      "endChar": 278
+    },
+    {
+      "startMs": 18358,
+      "endMs": 18854,
+      "startChar": 278,
+      "endChar": 284
+    },
+    {
+      "startMs": 18854,
+      "endMs": 19350,
+      "startChar": 284,
+      "endChar": 289
+    },
+    {
+      "startMs": 19350,
+      "endMs": 19846,
+      "startChar": 289,
+      "endChar": 296
+    },
+    {
+      "startMs": 19846,
+      "endMs": 20342,
+      "startChar": 296,
+      "endChar": 301
+    },
+    {
+      "startMs": 20342,
+      "endMs": 20838,
+      "startChar": 301,
+      "endChar": 306
+    },
+    {
+      "startMs": 20838,
+      "endMs": 21335,
+      "startChar": 306,
+      "endChar": 313
+    },
+    {
+      "startMs": 21335,
+      "endMs": 21831,
+      "startChar": 313,
+      "endChar": 317
+    },
+    {
+      "startMs": 21831,
+      "endMs": 22327,
+      "startChar": 317,
+      "endChar": 325
+    },
+    {
+      "startMs": 22327,
+      "endMs": 22823,
+      "startChar": 325,
+      "endChar": 329
+    },
+    {
+      "startMs": 22823,
+      "endMs": 23319,
+      "startChar": 329,
+      "endChar": 337
+    },
+    {
+      "startMs": 23319,
+      "endMs": 23815,
+      "startChar": 337,
+      "endChar": 341
+    },
+    {
+      "startMs": 23815,
+      "endMs": 24312,
+      "startChar": 341,
+      "endChar": 347
+    },
+    {
+      "startMs": 24312,
+      "endMs": 24808,
+      "startChar": 347,
+      "endChar": 350
+    },
+    {
+      "startMs": 24808,
+      "endMs": 25304,
+      "startChar": 350,
+      "endChar": 354
+    },
+    {
+      "startMs": 25304,
+      "endMs": 25800,
+      "startChar": 354,
+      "endChar": 358
+    }
+  ]
+}

@@ -1,0 +1,278 @@
+{
+  "version": 1,
+  "externalId": "lab-18.s3.fix",
+  "text": "Switch to 2D Column Read on the thirty-two-by-thirty-two tile to see the thirty-two-way jam, then toggle Plus-One Column Padding ON to make the tile thirty-two-by-thirty-three. That one extra dummy slot nudges every row over by one lane so all thirty-two lanes work in one cycle.",
+  "durationMs": 19640,
+  "cues": [
+    {
+      "startMs": 0,
+      "endMs": 75,
+      "startChar": 0,
+      "endChar": 7
+    },
+    {
+      "startMs": 75,
+      "endMs": 150,
+      "startChar": 7,
+      "endChar": 10
+    },
+    {
+      "startMs": 150,
+      "endMs": 225,
+      "startChar": 10,
+      "endChar": 13
+    },
+    {
+      "startMs": 225,
+      "endMs": 1200,
+      "startChar": 13,
+      "endChar": 20
+    },
+    {
+      "startMs": 1200,
+      "endMs": 1600,
+      "startChar": 20,
+      "endChar": 25
+    },
+    {
+      "startMs": 1600,
+      "endMs": 1960,
+      "startChar": 25,
+      "endChar": 28
+    },
+    {
+      "startMs": 1960,
+      "endMs": 2120,
+      "startChar": 28,
+      "endChar": 32
+    },
+    {
+      "startMs": 2120,
+      "endMs": 2280,
+      "startChar": 32,
+      "endChar": 57
+    },
+    {
+      "startMs": 2280,
+      "endMs": 3640,
+      "startChar": 57,
+      "endChar": 62
+    },
+    {
+      "startMs": 3640,
+      "endMs": 4080,
+      "startChar": 62,
+      "endChar": 65
+    },
+    {
+      "startMs": 4080,
+      "endMs": 4320,
+      "startChar": 65,
+      "endChar": 69
+    },
+    {
+      "startMs": 4320,
+      "endMs": 4440,
+      "startChar": 69,
+      "endChar": 73
+    },
+    {
+      "startMs": 4440,
+      "endMs": 4560,
+      "startChar": 73,
+      "endChar": 88
+    },
+    {
+      "startMs": 4560,
+      "endMs": 5520,
+      "startChar": 88,
+      "endChar": 93
+    },
+    {
+      "startMs": 5520,
+      "endMs": 6000,
+      "startChar": 93,
+      "endChar": 98
+    },
+    {
+      "startMs": 6000,
+      "endMs": 6080,
+      "startChar": 98,
+      "endChar": 105
+    },
+    {
+      "startMs": 6080,
+      "endMs": 7040,
+      "startChar": 105,
+      "endChar": 114
+    },
+    {
+      "startMs": 7040,
+      "endMs": 7720,
+      "startChar": 114,
+      "endChar": 121
+    },
+    {
+      "startMs": 7720,
+      "endMs": 8080,
+      "startChar": 121,
+      "endChar": 129
+    },
+    {
+      "startMs": 8080,
+      "endMs": 8600,
+      "startChar": 129,
+      "endChar": 132
+    },
+    {
+      "startMs": 8600,
+      "endMs": 8840,
+      "startChar": 132,
+      "endChar": 135
+    },
+    {
+      "startMs": 8840,
+      "endMs": 9080,
+      "startChar": 135,
+      "endChar": 140
+    },
+    {
+      "startMs": 9080,
+      "endMs": 9240,
+      "startChar": 140,
+      "endChar": 144
+    },
+    {
+      "startMs": 9240,
+      "endMs": 9400,
+      "startChar": 144,
+      "endChar": 149
+    },
+    {
+      "startMs": 9400,
+      "endMs": 9880,
+      "startChar": 149,
+      "endChar": 177
+    },
+    {
+      "startMs": 9880,
+      "endMs": 11440,
+      "startChar": 177,
+      "endChar": 182
+    },
+    {
+      "startMs": 11440,
+      "endMs": 11515,
+      "startChar": 182,
+      "endChar": 186
+    },
+    {
+      "startMs": 11515,
+      "endMs": 11590,
+      "startChar": 186,
+      "endChar": 192
+    },
+    {
+      "startMs": 11590,
+      "endMs": 12960,
+      "startChar": 192,
+      "endChar": 198
+    },
+    {
+      "startMs": 12960,
+      "endMs": 13280,
+      "startChar": 198,
+      "endChar": 203
+    },
+    {
+      "startMs": 13280,
+      "endMs": 13720,
+      "startChar": 203,
+      "endChar": 210
+    },
+    {
+      "startMs": 13720,
+      "endMs": 14280,
+      "startChar": 210,
+      "endChar": 216
+    },
+    {
+      "startMs": 14280,
+      "endMs": 14680,
+      "startChar": 216,
+      "endChar": 220
+    },
+    {
+      "startMs": 14680,
+      "endMs": 15080,
+      "startChar": 220,
+      "endChar": 225
+    },
+    {
+      "startMs": 15080,
+      "endMs": 15400,
+      "startChar": 225,
+      "endChar": 228
+    },
+    {
+      "startMs": 15400,
+      "endMs": 15640,
+      "startChar": 228,
+      "endChar": 232
+    },
+    {
+      "startMs": 15640,
+      "endMs": 15920,
+      "startChar": 232,
+      "endChar": 237
+    },
+    {
+      "startMs": 15920,
+      "endMs": 16320,
+      "startChar": 237,
+      "endChar": 240
+    },
+    {
+      "startMs": 16320,
+      "endMs": 16800,
+      "startChar": 240,
+      "endChar": 244
+    },
+    {
+      "startMs": 16800,
+      "endMs": 17080,
+      "startChar": 244,
+      "endChar": 255
+    },
+    {
+      "startMs": 17080,
+      "endMs": 17720,
+      "startChar": 255,
+      "endChar": 261
+    },
+    {
+      "startMs": 17720,
+      "endMs": 18160,
+      "startChar": 261,
+      "endChar": 266
+    },
+    {
+      "startMs": 18160,
+      "endMs": 18520,
+      "startChar": 266,
+      "endChar": 269
+    },
+    {
+      "startMs": 18520,
+      "endMs": 18800,
+      "startChar": 269,
+      "endChar": 273
+    },
+    {
+      "startMs": 18800,
+      "endMs": 19040,
+      "startChar": 273,
+      "endChar": 279
+    }
+  ]
+}

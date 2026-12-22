@@ -1,0 +1,206 @@
+{
+  "version": 1,
+  "externalId": "lab-14.aha",
+  "text": "When global access patterns clash, stage a tile in on-chip Shared SRAM and turn the corner locally. Before we leave Module 4, let us check one more huge real-world memory layout trap: structs.",
+  "durationMs": 15240,
+  "cues": [
+    {
+      "startMs": 0,
+      "endMs": 75,
+      "startChar": 0,
+      "endChar": 5
+    },
+    {
+      "startMs": 75,
+      "endMs": 150,
+      "startChar": 5,
+      "endChar": 12
+    },
+    {
+      "startMs": 150,
+      "endMs": 960,
+      "startChar": 12,
+      "endChar": 19
+    },
+    {
+      "startMs": 960,
+      "endMs": 1440,
+      "startChar": 19,
+      "endChar": 28
+    },
+    {
+      "startMs": 1440,
+      "endMs": 1920,
+      "startChar": 28,
+      "endChar": 35
+    },
+    {
+      "startMs": 1920,
+      "endMs": 2560,
+      "startChar": 35,
+      "endChar": 41
+    },
+    {
+      "startMs": 2560,
+      "endMs": 2900,
+      "startChar": 41,
+      "endChar": 43
+    },
+    {
+      "startMs": 2900,
+      "endMs": 3240,
+      "startChar": 43,
+      "endChar": 48
+    },
+    {
+      "startMs": 3240,
+      "endMs": 3840,
+      "startChar": 48,
+      "endChar": 51
+    },
+    {
+      "startMs": 3840,
+      "endMs": 4120,
+      "startChar": 51,
+      "endChar": 59
+    },
+    {
+      "startMs": 4120,
+      "endMs": 4640,
+      "startChar": 59,
+      "endChar": 66
+    },
+    {
+      "startMs": 4640,
+      "endMs": 5000,
+      "startChar": 66,
+      "endChar": 71
+    },
+    {
+      "startMs": 5000,
+      "endMs": 5600,
+      "startChar": 71,
+      "endChar": 75
+    },
+    {
+      "startMs": 5600,
+      "endMs": 5960,
+      "startChar": 75,
+      "endChar": 80
+    },
+    {
+      "startMs": 5960,
+      "endMs": 6120,
+      "startChar": 80,
+      "endChar": 84
+    },
+    {
+      "startMs": 6120,
+      "endMs": 6280,
+      "startChar": 84,
+      "endChar": 91
+    },
+    {
+      "startMs": 6280,
+      "endMs": 6840,
+      "startChar": 91,
+      "endChar": 100
+    },
+    {
+      "startMs": 6840,
+      "endMs": 7520,
+      "startChar": 100,
+      "endChar": 107
+    },
+    {
+      "startMs": 7520,
+      "endMs": 7600,
+      "startChar": 107,
+      "endChar": 110
+    },
+    {
+      "startMs": 7600,
+      "endMs": 7675,
+      "startChar": 110,
+      "endChar": 116
+    },
+    {
+      "startMs": 7675,
+      "endMs": 8800,
+      "startChar": 116,
+      "endChar": 123
+    },
+    {
+      "startMs": 8800,
+      "endMs": 9200,
+      "startChar": 123,
+      "endChar": 126
+    },
+    {
+      "startMs": 9200,
+      "endMs": 9600,
+      "startChar": 126,
+      "endChar": 130
+    },
+    {
+      "startMs": 9600,
+      "endMs": 9675,
+      "startChar": 130,
+      "endChar": 133
+    },
+    {
+      "startMs": 9675,
+      "endMs": 10240,
+      "startChar": 133,
+      "endChar": 139
+    },
+    {
+      "startMs": 10240,
+      "endMs": 10640,
+      "startChar": 139,
+      "endChar": 143
+    },
+    {
+      "startMs": 10640,
+      "endMs": 10960,
+      "startChar": 143,
+      "endChar": 148
+    },
+    {
+      "startMs": 10960,
+      "endMs": 11320,
+      "startChar": 148,
+      "endChar": 153
+    },
+    {
+      "startMs": 11320,
+      "endMs": 12080,
+      "startChar": 153,
+      "endChar": 164
+    },
+    {
+      "startMs": 12080,
+      "endMs": 12840,
+      "startChar": 164,
+      "endChar": 171
+    },
+    {
+      "startMs": 12840,
+      "endMs": 13240,
+      "startChar": 171,
+      "endChar": 178
+    },
+    {
+      "startMs": 13240,
+      "endMs": 13680,
+      "startChar": 178,
+      "endChar": 184
+    },
+    {
+      "startMs": 13680,
+      "endMs": 14200,
+      "startChar": 184,
+      "endChar": 192
+    }
+  ]
+}

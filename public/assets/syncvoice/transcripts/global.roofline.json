@@ -1,0 +1,266 @@
+{
+  "version": 1,
+  "externalId": "global.roofline",
+  "text": "Think of the Roofline chart like two speed limits at a lemonade stand. The slanted ramp on the left means your garden hose cannot pour data fast enough, and the flat ceiling on the right means your blenders are spinning at top speed.",
+  "durationMs": 16720,
+  "cues": [
+    {
+      "startMs": 0,
+      "endMs": 75,
+      "startChar": 0,
+      "endChar": 6
+    },
+    {
+      "startMs": 75,
+      "endMs": 150,
+      "startChar": 6,
+      "endChar": 9
+    },
+    {
+      "startMs": 150,
+      "endMs": 225,
+      "startChar": 9,
+      "endChar": 13
+    },
+    {
+      "startMs": 225,
+      "endMs": 1040,
+      "startChar": 13,
+      "endChar": 22
+    },
+    {
+      "startMs": 1040,
+      "endMs": 1560,
+      "startChar": 22,
+      "endChar": 28
+    },
+    {
+      "startMs": 1560,
+      "endMs": 1960,
+      "startChar": 28,
+      "endChar": 33
+    },
+    {
+      "startMs": 1960,
+      "endMs": 2320,
+      "startChar": 33,
+      "endChar": 37
+    },
+    {
+      "startMs": 2320,
+      "endMs": 2640,
+      "startChar": 37,
+      "endChar": 43
+    },
+    {
+      "startMs": 2640,
+      "endMs": 3040,
+      "startChar": 43,
+      "endChar": 50
+    },
+    {
+      "startMs": 3040,
+      "endMs": 3480,
+      "startChar": 50,
+      "endChar": 53
+    },
+    {
+      "startMs": 3480,
+      "endMs": 3580,
+      "startChar": 53,
+      "endChar": 55
+    },
+    {
+      "startMs": 3580,
+      "endMs": 3680,
+      "startChar": 55,
+      "endChar": 64
+    },
+    {
+      "startMs": 3680,
+      "endMs": 4280,
+      "startChar": 64,
+      "endChar": 71
+    },
+    {
+      "startMs": 4280,
+      "endMs": 4453,
+      "startChar": 71,
+      "endChar": 75
+    },
+    {
+      "startMs": 4453,
+      "endMs": 4627,
+      "startChar": 75,
+      "endChar": 83
+    },
+    {
+      "startMs": 4627,
+      "endMs": 4800,
+      "startChar": 83,
+      "endChar": 88
+    },
+    {
+      "startMs": 4800,
+      "endMs": 4920,
+      "startChar": 88,
+      "endChar": 91
+    },
+    {
+      "startMs": 4920,
+      "endMs": 5760,
+      "startChar": 91,
+      "endChar": 95
+    },
+    {
+      "startMs": 5760,
+      "endMs": 6600,
+      "startChar": 95,
+      "endChar": 100
+    },
+    {
+      "startMs": 6600,
+      "endMs": 7360,
+      "startChar": 100,
+      "endChar": 106
+    },
+    {
+      "startMs": 7360,
+      "endMs": 7840,
+      "startChar": 106,
+      "endChar": 111
+    },
+    {
+      "startMs": 7840,
+      "endMs": 8040,
+      "startChar": 111,
+      "endChar": 118
+    },
+    {
+      "startMs": 8040,
+      "endMs": 8560,
+      "startChar": 118,
+      "endChar": 123
+    },
+    {
+      "startMs": 8560,
+      "endMs": 8960,
+      "startChar": 123,
+      "endChar": 130
+    },
+    {
+      "startMs": 8960,
+      "endMs": 9520,
+      "startChar": 130,
+      "endChar": 135
+    },
+    {
+      "startMs": 9520,
+      "endMs": 9840,
+      "startChar": 135,
+      "endChar": 140
+    },
+    {
+      "startMs": 9840,
+      "endMs": 10320,
+      "startChar": 140,
+      "endChar": 145
+    },
+    {
+      "startMs": 10320,
+      "endMs": 10720,
+      "startChar": 145,
+      "endChar": 153
+    },
+    {
+      "startMs": 10720,
+      "endMs": 11120,
+      "startChar": 153,
+      "endChar": 157
+    },
+    {
+      "startMs": 11120,
+      "endMs": 11195,
+      "startChar": 157,
+      "endChar": 161
+    },
+    {
+      "startMs": 11195,
+      "endMs": 11270,
+      "startChar": 161,
+      "endChar": 166
+    },
+    {
+      "startMs": 11270,
+      "endMs": 12080,
+      "startChar": 166,
+      "endChar": 174
+    },
+    {
+      "startMs": 12080,
+      "endMs": 12680,
+      "startChar": 174,
+      "endChar": 177
+    },
+    {
+      "startMs": 12680,
+      "endMs": 12760,
+      "startChar": 177,
+      "endChar": 181
+    },
+    {
+      "startMs": 12760,
+      "endMs": 12840,
+      "startChar": 181,
+      "endChar": 187
+    },
+    {
+      "startMs": 12840,
+      "endMs": 13440,
+      "startChar": 187,
+      "endChar": 193
+    },
+    {
+      "startMs": 13440,
+      "endMs": 13960,
+      "startChar": 193,
+      "endChar": 198
+    },
+    {
+      "startMs": 13960,
+      "endMs": 14160,
+      "startChar": 198,
+      "endChar": 207
+    },
+    {
+      "startMs": 14160,
+      "endMs": 14520,
+      "startChar": 207,
+      "endChar": 211
+    },
+    {
+      "startMs": 14520,
+      "endMs": 14880,
+      "startChar": 211,
+      "endChar": 220
+    },
+    {
+      "startMs": 14880,
+      "endMs": 15240,
+      "startChar": 220,
+      "endChar": 223
+    },
+    {
+      "startMs": 15240,
+      "endMs": 15600,
+      "startChar": 223,
+      "endChar": 227
+    },
+    {
+      "startMs": 15600,
+      "endMs": 16040,
+      "startChar": 227,
+      "endChar": 233
+    }
+  ]
+}

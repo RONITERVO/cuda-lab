@@ -1,0 +1,272 @@
+{
+  "version": 1,
+  "externalId": "lab-13.bridge",
+  "text": "Hardware memory controllers merge all thirty-two lane addresses of a warp at the moment an LDG load fires. When thread I D dot X varies the rightmost array index on an aligned pointer, bus efficiency hits one hundred percent — an instant eight-X speedup.",
+  "durationMs": 19840,
+  "cues": [
+    {
+      "startMs": 0,
+      "endMs": 451,
+      "startChar": 0,
+      "endChar": 9
+    },
+    {
+      "startMs": 451,
+      "endMs": 902,
+      "startChar": 9,
+      "endChar": 16
+    },
+    {
+      "startMs": 902,
+      "endMs": 1353,
+      "startChar": 16,
+      "endChar": 28
+    },
+    {
+      "startMs": 1353,
+      "endMs": 1804,
+      "startChar": 28,
+      "endChar": 34
+    },
+    {
+      "startMs": 1804,
+      "endMs": 2255,
+      "startChar": 34,
+      "endChar": 38
+    },
+    {
+      "startMs": 2255,
+      "endMs": 2705,
+      "startChar": 38,
+      "endChar": 49
+    },
+    {
+      "startMs": 2705,
+      "endMs": 3156,
+      "startChar": 49,
+      "endChar": 54
+    },
+    {
+      "startMs": 3156,
+      "endMs": 3607,
+      "startChar": 54,
+      "endChar": 64
+    },
+    {
+      "startMs": 3607,
+      "endMs": 4058,
+      "startChar": 64,
+      "endChar": 67
+    },
+    {
+      "startMs": 4058,
+      "endMs": 4509,
+      "startChar": 67,
+      "endChar": 69
+    },
+    {
+      "startMs": 4509,
+      "endMs": 4960,
+      "startChar": 69,
+      "endChar": 74
+    },
+    {
+      "startMs": 4960,
+      "endMs": 5411,
+      "startChar": 74,
+      "endChar": 77
+    },
+    {
+      "startMs": 5411,
+      "endMs": 5862,
+      "startChar": 77,
+      "endChar": 81
+    },
+    {
+      "startMs": 5862,
+      "endMs": 6313,
+      "startChar": 81,
+      "endChar": 88
+    },
+    {
+      "startMs": 6313,
+      "endMs": 6764,
+      "startChar": 88,
+      "endChar": 91
+    },
+    {
+      "startMs": 6764,
+      "endMs": 7215,
+      "startChar": 91,
+      "endChar": 95
+    },
+    {
+      "startMs": 7215,
+      "endMs": 7665,
+      "startChar": 95,
+      "endChar": 100
+    },
+    {
+      "startMs": 7665,
+      "endMs": 8116,
+      "startChar": 100,
+      "endChar": 107
+    },
+    {
+      "startMs": 8116,
+      "endMs": 8567,
+      "startChar": 107,
+      "endChar": 112
+    },
+    {
+      "startMs": 8567,
+      "endMs": 9018,
+      "startChar": 112,
+      "endChar": 119
+    },
+    {
+      "startMs": 9018,
+      "endMs": 9469,
+      "startChar": 119,
+      "endChar": 121
+    },
+    {
+      "startMs": 9469,
+      "endMs": 9920,
+      "startChar": 121,
+      "endChar": 123
+    },
+    {
+      "startMs": 9920,
+      "endMs": 10371,
+      "startChar": 123,
+      "endChar": 127
+    },
+    {
+      "startMs": 10371,
+      "endMs": 10822,
+      "startChar": 127,
+      "endChar": 129
+    },
+    {
+      "startMs": 10822,
+      "endMs": 11273,
+      "startChar": 129,
+      "endChar": 136
+    },
+    {
+      "startMs": 11273,
+      "endMs": 11724,
+      "startChar": 136,
+      "endChar": 140
+    },
+    {
+      "startMs": 11724,
+      "endMs": 12175,
+      "startChar": 140,
+      "endChar": 150
+    },
+    {
+      "startMs": 12175,
+      "endMs": 12625,
+      "startChar": 150,
+      "endChar": 156
+    },
+    {
+      "startMs": 12625,
+      "endMs": 13076,
+      "startChar": 156,
+      "endChar": 162
+    },
+    {
+      "startMs": 13076,
+      "endMs": 13527,
+      "startChar": 162,
+      "endChar": 165
+    },
+    {
+      "startMs": 13527,
+      "endMs": 13978,
+      "startChar": 165,
+      "endChar": 168
+    },
+    {
+      "startMs": 13978,
+      "endMs": 14429,
+      "startChar": 168,
+      "endChar": 176
+    },
+    {
+      "startMs": 14429,
+      "endMs": 14880,
+      "startChar": 176,
+      "endChar": 185
+    },
+    {
+      "startMs": 14880,
+      "endMs": 15331,
+      "startChar": 185,
+      "endChar": 189
+    },
+    {
+      "startMs": 15331,
+      "endMs": 15782,
+      "startChar": 189,
+      "endChar": 200
+    },
+    {
+      "startMs": 15782,
+      "endMs": 16233,
+      "startChar": 200,
+      "endChar": 205
+    },
+    {
+      "startMs": 16233,
+      "endMs": 16684,
+      "startChar": 205,
+      "endChar": 209
+    },
+    {
+      "startMs": 16684,
+      "endMs": 17135,
+      "startChar": 209,
+      "endChar": 217
+    },
+    {
+      "startMs": 17135,
+      "endMs": 17585,
+      "startChar": 217,
+      "endChar": 225
+    },
+    {
+      "startMs": 17585,
+      "endMs": 18036,
+      "startChar": 225,
+      "endChar": 227
+    },
+    {
+      "startMs": 18036,
+      "endMs": 18487,
+      "startChar": 227,
+      "endChar": 230
+    },
+    {
+      "startMs": 18487,
+      "endMs": 18938,
+      "startChar": 230,
+      "endChar": 238
+    },
+    {
+      "startMs": 18938,
+      "endMs": 19389,
+      "startChar": 238,
+      "endChar": 246
+    },
+    {
+      "startMs": 19389,
+      "endMs": 19840,
+      "startChar": 246,
+      "endChar": 254
+    }
+  ]
+}

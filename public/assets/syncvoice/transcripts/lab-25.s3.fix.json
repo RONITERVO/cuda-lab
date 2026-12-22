@@ -1,0 +1,170 @@
+{
+  "version": 1,
+  "externalId": "lab-25.s3.fix",
+  "text": "Restore sixteen-byte alignment at plus-zero or plus-sixteen bytes, AND switch Transposed Shared-A Store ON so both global fetches and shared-memory register loads use wide four-float scoops cleanly.",
+  "durationMs": 14720,
+  "cues": [
+    {
+      "startMs": 0,
+      "endMs": 75,
+      "startChar": 0,
+      "endChar": 8
+    },
+    {
+      "startMs": 75,
+      "endMs": 150,
+      "startChar": 8,
+      "endChar": 21
+    },
+    {
+      "startMs": 150,
+      "endMs": 1560,
+      "startChar": 21,
+      "endChar": 31
+    },
+    {
+      "startMs": 1560,
+      "endMs": 2200,
+      "startChar": 31,
+      "endChar": 34
+    },
+    {
+      "startMs": 2200,
+      "endMs": 2480,
+      "startChar": 34,
+      "endChar": 44
+    },
+    {
+      "startMs": 2480,
+      "endMs": 3320,
+      "startChar": 44,
+      "endChar": 47
+    },
+    {
+      "startMs": 3320,
+      "endMs": 3640,
+      "startChar": 47,
+      "endChar": 60
+    },
+    {
+      "startMs": 3640,
+      "endMs": 4360,
+      "startChar": 60,
+      "endChar": 67
+    },
+    {
+      "startMs": 4360,
+      "endMs": 4800,
+      "startChar": 67,
+      "endChar": 71
+    },
+    {
+      "startMs": 4800,
+      "endMs": 5520,
+      "startChar": 71,
+      "endChar": 78
+    },
+    {
+      "startMs": 5520,
+      "endMs": 5920,
+      "startChar": 78,
+      "endChar": 89
+    },
+    {
+      "startMs": 5920,
+      "endMs": 6800,
+      "startChar": 89,
+      "endChar": 98
+    },
+    {
+      "startMs": 6800,
+      "endMs": 7400,
+      "startChar": 98,
+      "endChar": 104
+    },
+    {
+      "startMs": 7400,
+      "endMs": 7880,
+      "startChar": 104,
+      "endChar": 107
+    },
+    {
+      "startMs": 7880,
+      "endMs": 8360,
+      "startChar": 107,
+      "endChar": 110
+    },
+    {
+      "startMs": 8360,
+      "endMs": 8800,
+      "startChar": 110,
+      "endChar": 115
+    },
+    {
+      "startMs": 8800,
+      "endMs": 9160,
+      "startChar": 115,
+      "endChar": 122
+    },
+    {
+      "startMs": 9160,
+      "endMs": 9600,
+      "startChar": 122,
+      "endChar": 130
+    },
+    {
+      "startMs": 9600,
+      "endMs": 10160,
+      "startChar": 130,
+      "endChar": 134
+    },
+    {
+      "startMs": 10160,
+      "endMs": 10480,
+      "startChar": 134,
+      "endChar": 148
+    },
+    {
+      "startMs": 10480,
+      "endMs": 11200,
+      "startChar": 148,
+      "endChar": 157
+    },
+    {
+      "startMs": 11200,
+      "endMs": 11680,
+      "startChar": 157,
+      "endChar": 163
+    },
+    {
+      "startMs": 11680,
+      "endMs": 12200,
+      "startChar": 163,
+      "endChar": 167
+    },
+    {
+      "startMs": 12200,
+      "endMs": 12600,
+      "startChar": 167,
+      "endChar": 172
+    },
+    {
+      "startMs": 12600,
+      "endMs": 13000,
+      "startChar": 172,
+      "endChar": 183
+    },
+    {
+      "startMs": 13000,
+      "endMs": 13520,
+      "startChar": 183,
+      "endChar": 190
+    },
+    {
+      "startMs": 13520,
+      "endMs": 14000,
+      "startChar": 190,
+      "endChar": 198
+    }
+  ]
+}

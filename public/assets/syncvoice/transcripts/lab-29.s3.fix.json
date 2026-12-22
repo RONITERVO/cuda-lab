@@ -1,0 +1,212 @@
+{
+  "version": 1,
+  "externalId": "lab-29.s3.fix",
+  "text": "Keep Pinned Host Memory ON and select 4 Streams. Watch Host-to-Device DMA, SM Kernel Compute, and Device-to-Host DMA overlap smoothly across chunks, cutting wall-clock runtime straight in half from thirty-six down to eighteen milliseconds.",
+  "durationMs": 17280,
+  "cues": [
+    {
+      "startMs": 0,
+      "endMs": 75,
+      "startChar": 0,
+      "endChar": 5
+    },
+    {
+      "startMs": 75,
+      "endMs": 150,
+      "startChar": 5,
+      "endChar": 12
+    },
+    {
+      "startMs": 150,
+      "endMs": 225,
+      "startChar": 12,
+      "endChar": 17
+    },
+    {
+      "startMs": 225,
+      "endMs": 1040,
+      "startChar": 17,
+      "endChar": 24
+    },
+    {
+      "startMs": 1040,
+      "endMs": 1520,
+      "startChar": 24,
+      "endChar": 27
+    },
+    {
+      "startMs": 1520,
+      "endMs": 2000,
+      "startChar": 27,
+      "endChar": 31
+    },
+    {
+      "startMs": 2000,
+      "endMs": 2240,
+      "startChar": 31,
+      "endChar": 38
+    },
+    {
+      "startMs": 2240,
+      "endMs": 2720,
+      "startChar": 38,
+      "endChar": 40
+    },
+    {
+      "startMs": 2720,
+      "endMs": 2960,
+      "startChar": 40,
+      "endChar": 49
+    },
+    {
+      "startMs": 2960,
+      "endMs": 3260,
+      "startChar": 49,
+      "endChar": 55
+    },
+    {
+      "startMs": 3260,
+      "endMs": 3560,
+      "startChar": 55,
+      "endChar": 70
+    },
+    {
+      "startMs": 3560,
+      "endMs": 5120,
+      "startChar": 70,
+      "endChar": 75
+    },
+    {
+      "startMs": 5120,
+      "endMs": 5760,
+      "startChar": 75,
+      "endChar": 78
+    },
+    {
+      "startMs": 5760,
+      "endMs": 6520,
+      "startChar": 78,
+      "endChar": 85
+    },
+    {
+      "startMs": 6520,
+      "endMs": 6840,
+      "startChar": 85,
+      "endChar": 94
+    },
+    {
+      "startMs": 6840,
+      "endMs": 7440,
+      "startChar": 94,
+      "endChar": 98
+    },
+    {
+      "startMs": 7440,
+      "endMs": 7720,
+      "startChar": 98,
+      "endChar": 113
+    },
+    {
+      "startMs": 7720,
+      "endMs": 8640,
+      "startChar": 113,
+      "endChar": 117
+    },
+    {
+      "startMs": 8640,
+      "endMs": 9200,
+      "startChar": 117,
+      "endChar": 125
+    },
+    {
+      "startMs": 9200,
+      "endMs": 9720,
+      "startChar": 125,
+      "endChar": 134
+    },
+    {
+      "startMs": 9720,
+      "endMs": 10240,
+      "startChar": 134,
+      "endChar": 141
+    },
+    {
+      "startMs": 10240,
+      "endMs": 10640,
+      "startChar": 141,
+      "endChar": 149
+    },
+    {
+      "startMs": 10640,
+      "endMs": 11120,
+      "startChar": 149,
+      "endChar": 157
+    },
+    {
+      "startMs": 11120,
+      "endMs": 11200,
+      "startChar": 157,
+      "endChar": 168
+    },
+    {
+      "startMs": 11200,
+      "endMs": 12440,
+      "startChar": 168,
+      "endChar": 176
+    },
+    {
+      "startMs": 12440,
+      "endMs": 12960,
+      "startChar": 176,
+      "endChar": 185
+    },
+    {
+      "startMs": 12960,
+      "endMs": 13520,
+      "startChar": 185,
+      "endChar": 188
+    },
+    {
+      "startMs": 13520,
+      "endMs": 13760,
+      "startChar": 188,
+      "endChar": 193
+    },
+    {
+      "startMs": 13760,
+      "endMs": 14160,
+      "startChar": 193,
+      "endChar": 198
+    },
+    {
+      "startMs": 14160,
+      "endMs": 14400,
+      "startChar": 198,
+      "endChar": 209
+    },
+    {
+      "startMs": 14400,
+      "endMs": 15240,
+      "startChar": 209,
+      "endChar": 214
+    },
+    {
+      "startMs": 15240,
+      "endMs": 15560,
+      "startChar": 214,
+      "endChar": 217
+    },
+    {
+      "startMs": 15560,
+      "endMs": 15800,
+      "startChar": 217,
+      "endChar": 226
+    },
+    {
+      "startMs": 15800,
+      "endMs": 16240,
+      "startChar": 226,
+      "endChar": 239
+    }
+  ]
+}

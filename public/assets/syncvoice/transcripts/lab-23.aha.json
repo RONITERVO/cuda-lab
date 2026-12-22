@@ -1,0 +1,164 @@
+{
+  "version": 1,
+  "externalId": "lab-23.aha",
+  "text": "Rung 2 climbed: thirty-two-by-thirty-two padded shared tiles cut HBM trips thirty-two-fold. Next, Rung 3 cuts Shared SRAM trips too by holding micro-tiles right inside one-cycle Registers.",
+  "durationMs": 15000,
+  "cues": [
+    {
+      "startMs": 0,
+      "endMs": 75,
+      "startChar": 0,
+      "endChar": 5
+    },
+    {
+      "startMs": 75,
+      "endMs": 150,
+      "startChar": 5,
+      "endChar": 7
+    },
+    {
+      "startMs": 150,
+      "endMs": 225,
+      "startChar": 7,
+      "endChar": 16
+    },
+    {
+      "startMs": 225,
+      "endMs": 1440,
+      "startChar": 16,
+      "endChar": 41
+    },
+    {
+      "startMs": 1440,
+      "endMs": 3360,
+      "startChar": 41,
+      "endChar": 48
+    },
+    {
+      "startMs": 3360,
+      "endMs": 3840,
+      "startChar": 48,
+      "endChar": 55
+    },
+    {
+      "startMs": 3840,
+      "endMs": 4200,
+      "startChar": 55,
+      "endChar": 61
+    },
+    {
+      "startMs": 4200,
+      "endMs": 4680,
+      "startChar": 61,
+      "endChar": 65
+    },
+    {
+      "startMs": 4680,
+      "endMs": 5040,
+      "startChar": 65,
+      "endChar": 69
+    },
+    {
+      "startMs": 5040,
+      "endMs": 5680,
+      "startChar": 69,
+      "endChar": 75
+    },
+    {
+      "startMs": 5680,
+      "endMs": 6120,
+      "startChar": 75,
+      "endChar": 92
+    },
+    {
+      "startMs": 6120,
+      "endMs": 7440,
+      "startChar": 92,
+      "endChar": 98
+    },
+    {
+      "startMs": 7440,
+      "endMs": 7520,
+      "startChar": 98,
+      "endChar": 103
+    },
+    {
+      "startMs": 7520,
+      "endMs": 8720,
+      "startChar": 103,
+      "endChar": 105
+    },
+    {
+      "startMs": 8720,
+      "endMs": 9040,
+      "startChar": 105,
+      "endChar": 110
+    },
+    {
+      "startMs": 9040,
+      "endMs": 9320,
+      "startChar": 110,
+      "endChar": 117
+    },
+    {
+      "startMs": 9320,
+      "endMs": 9680,
+      "startChar": 117,
+      "endChar": 122
+    },
+    {
+      "startMs": 9680,
+      "endMs": 10080,
+      "startChar": 122,
+      "endChar": 128
+    },
+    {
+      "startMs": 10080,
+      "endMs": 10400,
+      "startChar": 128,
+      "endChar": 132
+    },
+    {
+      "startMs": 10400,
+      "endMs": 10600,
+      "startChar": 132,
+      "endChar": 135
+    },
+    {
+      "startMs": 10600,
+      "endMs": 10800,
+      "startChar": 135,
+      "endChar": 143
+    },
+    {
+      "startMs": 10800,
+      "endMs": 11560,
+      "startChar": 143,
+      "endChar": 155
+    },
+    {
+      "startMs": 11560,
+      "endMs": 12480,
+      "startChar": 155,
+      "endChar": 161
+    },
+    {
+      "startMs": 12480,
+      "endMs": 12800,
+      "startChar": 161,
+      "endChar": 168
+    },
+    {
+      "startMs": 12800,
+      "endMs": 13400,
+      "startChar": 168,
+      "endChar": 178
+    },
+    {
+      "startMs": 13400,
+      "endMs": 14040,
+      "startChar": 178,
+      "endChar": 188
+    }
+  ]
+}

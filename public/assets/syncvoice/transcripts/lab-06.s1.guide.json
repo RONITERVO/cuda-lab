@@ -1,0 +1,176 @@
+{
+  "version": 1,
+  "externalId": "lab-06.s1.guide",
+  "text": "Tap a few different pixels across the eighteen-by-twelve image canvas and watch how block coordinates jump from stamp to stamp while thread coordinates count neatly inside each stamp.",
+  "durationMs": 12440,
+  "cues": [
+    {
+      "startMs": 0,
+      "endMs": 75,
+      "startChar": 0,
+      "endChar": 4
+    },
+    {
+      "startMs": 75,
+      "endMs": 150,
+      "startChar": 4,
+      "endChar": 6
+    },
+    {
+      "startMs": 150,
+      "endMs": 225,
+      "startChar": 6,
+      "endChar": 10
+    },
+    {
+      "startMs": 225,
+      "endMs": 300,
+      "startChar": 10,
+      "endChar": 20
+    },
+    {
+      "startMs": 300,
+      "endMs": 1200,
+      "startChar": 20,
+      "endChar": 27
+    },
+    {
+      "startMs": 1200,
+      "endMs": 1640,
+      "startChar": 27,
+      "endChar": 34
+    },
+    {
+      "startMs": 1640,
+      "endMs": 2120,
+      "startChar": 34,
+      "endChar": 38
+    },
+    {
+      "startMs": 2120,
+      "endMs": 2400,
+      "startChar": 38,
+      "endChar": 57
+    },
+    {
+      "startMs": 2400,
+      "endMs": 3480,
+      "startChar": 57,
+      "endChar": 63
+    },
+    {
+      "startMs": 3480,
+      "endMs": 3800,
+      "startChar": 63,
+      "endChar": 70
+    },
+    {
+      "startMs": 3800,
+      "endMs": 4320,
+      "startChar": 70,
+      "endChar": 74
+    },
+    {
+      "startMs": 4320,
+      "endMs": 4920,
+      "startChar": 74,
+      "endChar": 80
+    },
+    {
+      "startMs": 4920,
+      "endMs": 5240,
+      "startChar": 80,
+      "endChar": 84
+    },
+    {
+      "startMs": 5240,
+      "endMs": 5480,
+      "startChar": 84,
+      "endChar": 90
+    },
+    {
+      "startMs": 5480,
+      "endMs": 5880,
+      "startChar": 90,
+      "endChar": 102
+    },
+    {
+      "startMs": 5880,
+      "endMs": 6600,
+      "startChar": 102,
+      "endChar": 107
+    },
+    {
+      "startMs": 6600,
+      "endMs": 7000,
+      "startChar": 107,
+      "endChar": 112
+    },
+    {
+      "startMs": 7000,
+      "endMs": 7280,
+      "startChar": 112,
+      "endChar": 118
+    },
+    {
+      "startMs": 7280,
+      "endMs": 7460,
+      "startChar": 118,
+      "endChar": 121
+    },
+    {
+      "startMs": 7460,
+      "endMs": 7640,
+      "startChar": 121,
+      "endChar": 127
+    },
+    {
+      "startMs": 7640,
+      "endMs": 8280,
+      "startChar": 127,
+      "endChar": 133
+    },
+    {
+      "startMs": 8280,
+      "endMs": 8760,
+      "startChar": 133,
+      "endChar": 140
+    },
+    {
+      "startMs": 8760,
+      "endMs": 9120,
+      "startChar": 140,
+      "endChar": 152
+    },
+    {
+      "startMs": 9120,
+      "endMs": 9840,
+      "startChar": 152,
+      "endChar": 158
+    },
+    {
+      "startMs": 9840,
+      "endMs": 10280,
+      "startChar": 158,
+      "endChar": 165
+    },
+    {
+      "startMs": 10280,
+      "endMs": 10880,
+      "startChar": 165,
+      "endChar": 172
+    },
+    {
+      "startMs": 10880,
+      "endMs": 11520,
+      "startChar": 172,
+      "endChar": 177
+    },
+    {
+      "startMs": 11520,
+      "endMs": 11760,
+      "startChar": 177,
+      "endChar": 183
+    }
+  ]
+}

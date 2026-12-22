@@ -1,0 +1,206 @@
+{
+  "version": 1,
+  "externalId": "lab-34.s2.trap",
+  "text": "Now switch Fused In-Register Dequant OFF. Notice the disaster: unpacking INT4 weights into a separate fourteen-gigabyte FP16 buffer in HBM and reading them back out makes INT4 slower than never quantizing at all.",
+  "durationMs": 17320,
+  "cues": [
+    {
+      "startMs": 0,
+      "endMs": 75,
+      "startChar": 0,
+      "endChar": 4
+    },
+    {
+      "startMs": 75,
+      "endMs": 150,
+      "startChar": 4,
+      "endChar": 11
+    },
+    {
+      "startMs": 150,
+      "endMs": 960,
+      "startChar": 11,
+      "endChar": 17
+    },
+    {
+      "startMs": 960,
+      "endMs": 1520,
+      "startChar": 17,
+      "endChar": 29
+    },
+    {
+      "startMs": 1520,
+      "endMs": 2280,
+      "startChar": 29,
+      "endChar": 37
+    },
+    {
+      "startMs": 2280,
+      "endMs": 2960,
+      "startChar": 37,
+      "endChar": 42
+    },
+    {
+      "startMs": 2960,
+      "endMs": 3600,
+      "startChar": 42,
+      "endChar": 49
+    },
+    {
+      "startMs": 3600,
+      "endMs": 3960,
+      "startChar": 49,
+      "endChar": 53
+    },
+    {
+      "startMs": 3960,
+      "endMs": 4320,
+      "startChar": 53,
+      "endChar": 63
+    },
+    {
+      "startMs": 4320,
+      "endMs": 5080,
+      "startChar": 63,
+      "endChar": 73
+    },
+    {
+      "startMs": 5080,
+      "endMs": 5160,
+      "startChar": 73,
+      "endChar": 78
+    },
+    {
+      "startMs": 5160,
+      "endMs": 7120,
+      "startChar": 78,
+      "endChar": 86
+    },
+    {
+      "startMs": 7120,
+      "endMs": 7560,
+      "startChar": 86,
+      "endChar": 91
+    },
+    {
+      "startMs": 7560,
+      "endMs": 7740,
+      "startChar": 91,
+      "endChar": 93
+    },
+    {
+      "startMs": 7740,
+      "endMs": 7920,
+      "startChar": 93,
+      "endChar": 102
+    },
+    {
+      "startMs": 7920,
+      "endMs": 8640,
+      "startChar": 102,
+      "endChar": 120
+    },
+    {
+      "startMs": 8640,
+      "endMs": 9760,
+      "startChar": 120,
+      "endChar": 125
+    },
+    {
+      "startMs": 9760,
+      "endMs": 10760,
+      "startChar": 125,
+      "endChar": 132
+    },
+    {
+      "startMs": 10760,
+      "endMs": 11120,
+      "startChar": 132,
+      "endChar": 135
+    },
+    {
+      "startMs": 11120,
+      "endMs": 11320,
+      "startChar": 135,
+      "endChar": 139
+    },
+    {
+      "startMs": 11320,
+      "endMs": 12000,
+      "startChar": 139,
+      "endChar": 143
+    },
+    {
+      "startMs": 12000,
+      "endMs": 12560,
+      "startChar": 143,
+      "endChar": 151
+    },
+    {
+      "startMs": 12560,
+      "endMs": 12840,
+      "startChar": 151,
+      "endChar": 156
+    },
+    {
+      "startMs": 12840,
+      "endMs": 13040,
+      "startChar": 156,
+      "endChar": 161
+    },
+    {
+      "startMs": 13040,
+      "endMs": 13320,
+      "startChar": 161,
+      "endChar": 165
+    },
+    {
+      "startMs": 13320,
+      "endMs": 13640,
+      "startChar": 165,
+      "endChar": 171
+    },
+    {
+      "startMs": 13640,
+      "endMs": 14080,
+      "startChar": 171,
+      "endChar": 176
+    },
+    {
+      "startMs": 14080,
+      "endMs": 14920,
+      "startChar": 176,
+      "endChar": 183
+    },
+    {
+      "startMs": 14920,
+      "endMs": 15560,
+      "startChar": 183,
+      "endChar": 188
+    },
+    {
+      "startMs": 15560,
+      "endMs": 15800,
+      "startChar": 188,
+      "endChar": 194
+    },
+    {
+      "startMs": 15800,
+      "endMs": 16160,
+      "startChar": 194,
+      "endChar": 205
+    },
+    {
+      "startMs": 16160,
+      "endMs": 16520,
+      "startChar": 205,
+      "endChar": 208
+    },
+    {
+      "startMs": 16520,
+      "endMs": 16880,
+      "startChar": 208,
+      "endChar": 212
+    }
+  ]
+}

@@ -1,0 +1,188 @@
+{
+  "version": 1,
+  "externalId": "lab-25.s2.trap",
+  "text": "Keep float4 ON and tap plus-four-bytes on Base Address Offset. Hardware wide-scoop instructions demand addresses divisible by sixteen bytes — starting one float crooked triggers an immediate hardware alignment fault.",
+  "durationMs": 15960,
+  "cues": [
+    {
+      "startMs": 0,
+      "endMs": 75,
+      "startChar": 0,
+      "endChar": 5
+    },
+    {
+      "startMs": 75,
+      "endMs": 150,
+      "startChar": 5,
+      "endChar": 12
+    },
+    {
+      "startMs": 150,
+      "endMs": 1200,
+      "startChar": 12,
+      "endChar": 15
+    },
+    {
+      "startMs": 1200,
+      "endMs": 1720,
+      "startChar": 15,
+      "endChar": 19
+    },
+    {
+      "startMs": 1720,
+      "endMs": 2000,
+      "startChar": 19,
+      "endChar": 23
+    },
+    {
+      "startMs": 2000,
+      "endMs": 2320,
+      "startChar": 23,
+      "endChar": 39
+    },
+    {
+      "startMs": 2320,
+      "endMs": 3560,
+      "startChar": 39,
+      "endChar": 42
+    },
+    {
+      "startMs": 3560,
+      "endMs": 3720,
+      "startChar": 42,
+      "endChar": 47
+    },
+    {
+      "startMs": 3720,
+      "endMs": 4080,
+      "startChar": 47,
+      "endChar": 55
+    },
+    {
+      "startMs": 4080,
+      "endMs": 4480,
+      "startChar": 55,
+      "endChar": 63
+    },
+    {
+      "startMs": 4480,
+      "endMs": 5080,
+      "startChar": 63,
+      "endChar": 72
+    },
+    {
+      "startMs": 5080,
+      "endMs": 6240,
+      "startChar": 72,
+      "endChar": 83
+    },
+    {
+      "startMs": 6240,
+      "endMs": 6960,
+      "startChar": 83,
+      "endChar": 96
+    },
+    {
+      "startMs": 6960,
+      "endMs": 7680,
+      "startChar": 96,
+      "endChar": 103
+    },
+    {
+      "startMs": 7680,
+      "endMs": 8360,
+      "startChar": 103,
+      "endChar": 113
+    },
+    {
+      "startMs": 8360,
+      "endMs": 8920,
+      "startChar": 113,
+      "endChar": 123
+    },
+    {
+      "startMs": 8920,
+      "endMs": 9560,
+      "startChar": 123,
+      "endChar": 126
+    },
+    {
+      "startMs": 9560,
+      "endMs": 9760,
+      "startChar": 126,
+      "endChar": 134
+    },
+    {
+      "startMs": 9760,
+      "endMs": 10440,
+      "startChar": 134,
+      "endChar": 140
+    },
+    {
+      "startMs": 10440,
+      "endMs": 10880,
+      "startChar": 140,
+      "endChar": 142
+    },
+    {
+      "startMs": 10880,
+      "endMs": 11000,
+      "startChar": 142,
+      "endChar": 151
+    },
+    {
+      "startMs": 11000,
+      "endMs": 11840,
+      "startChar": 151,
+      "endChar": 155
+    },
+    {
+      "startMs": 11840,
+      "endMs": 12120,
+      "startChar": 155,
+      "endChar": 161
+    },
+    {
+      "startMs": 12120,
+      "endMs": 12480,
+      "startChar": 161,
+      "endChar": 169
+    },
+    {
+      "startMs": 12480,
+      "endMs": 13040,
+      "startChar": 169,
+      "endChar": 178
+    },
+    {
+      "startMs": 13040,
+      "endMs": 13520,
+      "startChar": 178,
+      "endChar": 181
+    },
+    {
+      "startMs": 13520,
+      "endMs": 13720,
+      "startChar": 181,
+      "endChar": 191
+    },
+    {
+      "startMs": 13720,
+      "endMs": 14440,
+      "startChar": 191,
+      "endChar": 200
+    },
+    {
+      "startMs": 14440,
+      "endMs": 14880,
+      "startChar": 200,
+      "endChar": 210
+    },
+    {
+      "startMs": 14880,
+      "endMs": 15400,
+      "startChar": 210,
+      "endChar": 216
+    }
+  ]
+}

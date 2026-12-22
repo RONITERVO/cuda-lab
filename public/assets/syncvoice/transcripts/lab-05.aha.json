@@ -1,0 +1,248 @@
+{
+  "version": 1,
+  "externalId": "lab-05.aha",
+  "text": "Round grid size up so nobody is left behind, and always guard the overhang with if index is less than N. Next, let us stretch that 1D line of cartons into a 2D sheet of stamps for images and matrices.",
+  "durationMs": 16720,
+  "cues": [
+    {
+      "startMs": 0,
+      "endMs": 75,
+      "startChar": 0,
+      "endChar": 6
+    },
+    {
+      "startMs": 75,
+      "endMs": 150,
+      "startChar": 6,
+      "endChar": 11
+    },
+    {
+      "startMs": 150,
+      "endMs": 225,
+      "startChar": 11,
+      "endChar": 16
+    },
+    {
+      "startMs": 225,
+      "endMs": 1120,
+      "startChar": 16,
+      "endChar": 19
+    },
+    {
+      "startMs": 1120,
+      "endMs": 1400,
+      "startChar": 19,
+      "endChar": 22
+    },
+    {
+      "startMs": 1400,
+      "endMs": 1720,
+      "startChar": 22,
+      "endChar": 29
+    },
+    {
+      "startMs": 1720,
+      "endMs": 2360,
+      "startChar": 29,
+      "endChar": 32
+    },
+    {
+      "startMs": 2360,
+      "endMs": 2560,
+      "startChar": 32,
+      "endChar": 37
+    },
+    {
+      "startMs": 2560,
+      "endMs": 2840,
+      "startChar": 37,
+      "endChar": 45
+    },
+    {
+      "startMs": 2840,
+      "endMs": 3400,
+      "startChar": 45,
+      "endChar": 49
+    },
+    {
+      "startMs": 3400,
+      "endMs": 4000,
+      "startChar": 49,
+      "endChar": 56
+    },
+    {
+      "startMs": 4000,
+      "endMs": 4600,
+      "startChar": 56,
+      "endChar": 62
+    },
+    {
+      "startMs": 4600,
+      "endMs": 4800,
+      "startChar": 62,
+      "endChar": 66
+    },
+    {
+      "startMs": 4800,
+      "endMs": 5000,
+      "startChar": 66,
+      "endChar": 75
+    },
+    {
+      "startMs": 5000,
+      "endMs": 5840,
+      "startChar": 75,
+      "endChar": 80
+    },
+    {
+      "startMs": 5840,
+      "endMs": 6200,
+      "startChar": 80,
+      "endChar": 83
+    },
+    {
+      "startMs": 6200,
+      "endMs": 6720,
+      "startChar": 83,
+      "endChar": 89
+    },
+    {
+      "startMs": 6720,
+      "endMs": 7320,
+      "startChar": 89,
+      "endChar": 92
+    },
+    {
+      "startMs": 7320,
+      "endMs": 7560,
+      "startChar": 92,
+      "endChar": 97
+    },
+    {
+      "startMs": 7560,
+      "endMs": 7920,
+      "startChar": 97,
+      "endChar": 102
+    },
+    {
+      "startMs": 7920,
+      "endMs": 8240,
+      "startChar": 102,
+      "endChar": 105
+    },
+    {
+      "startMs": 8240,
+      "endMs": 8560,
+      "startChar": 105,
+      "endChar": 111
+    },
+    {
+      "startMs": 8560,
+      "endMs": 8680,
+      "startChar": 111,
+      "endChar": 115
+    },
+    {
+      "startMs": 8680,
+      "endMs": 8800,
+      "startChar": 115,
+      "endChar": 118
+    },
+    {
+      "startMs": 8800,
+      "endMs": 10320,
+      "startChar": 118,
+      "endChar": 126
+    },
+    {
+      "startMs": 10320,
+      "endMs": 10760,
+      "startChar": 126,
+      "endChar": 131
+    },
+    {
+      "startMs": 10760,
+      "endMs": 11080,
+      "startChar": 131,
+      "endChar": 134
+    },
+    {
+      "startMs": 11080,
+      "endMs": 11680,
+      "startChar": 134,
+      "endChar": 139
+    },
+    {
+      "startMs": 11680,
+      "endMs": 11840,
+      "startChar": 139,
+      "endChar": 142
+    },
+    {
+      "startMs": 11840,
+      "endMs": 12000,
+      "startChar": 142,
+      "endChar": 150
+    },
+    {
+      "startMs": 12000,
+      "endMs": 12680,
+      "startChar": 150,
+      "endChar": 155
+    },
+    {
+      "startMs": 12680,
+      "endMs": 13080,
+      "startChar": 155,
+      "endChar": 157
+    },
+    {
+      "startMs": 13080,
+      "endMs": 13280,
+      "startChar": 157,
+      "endChar": 160
+    },
+    {
+      "startMs": 13280,
+      "endMs": 13880,
+      "startChar": 160,
+      "endChar": 166
+    },
+    {
+      "startMs": 13880,
+      "endMs": 14280,
+      "startChar": 166,
+      "endChar": 169
+    },
+    {
+      "startMs": 14280,
+      "endMs": 14440,
+      "startChar": 169,
+      "endChar": 176
+    },
+    {
+      "startMs": 14440,
+      "endMs": 14700,
+      "startChar": 176,
+      "endChar": 180
+    },
+    {
+      "startMs": 14700,
+      "endMs": 14960,
+      "startChar": 180,
+      "endChar": 187
+    },
+    {
+      "startMs": 14960,
+      "endMs": 15360,
+      "startChar": 187,
+      "endChar": 191
+    },
+    {
+      "startMs": 15360,
+      "endMs": 15760,
+      "startChar": 191,
+      "endChar": 200
+    }
+  ]
+}

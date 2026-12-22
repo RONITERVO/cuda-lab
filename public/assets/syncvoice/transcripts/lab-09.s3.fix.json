@@ -1,0 +1,230 @@
+{
+  "version": 1,
+  "externalId": "lab-09.s3.fix",
+  "text": "Pick the warp-boundary condition, tid less than thirty-two. Now all thirty-two kids on Pole Zero go left together, and all thirty-two kids on Pole One go right together — zero splitting, zero waiting, one hundred percent efficiency.",
+  "durationMs": 16960,
+  "cues": [
+    {
+      "startMs": 0,
+      "endMs": 75,
+      "startChar": 0,
+      "endChar": 5
+    },
+    {
+      "startMs": 75,
+      "endMs": 150,
+      "startChar": 5,
+      "endChar": 9
+    },
+    {
+      "startMs": 150,
+      "endMs": 225,
+      "startChar": 9,
+      "endChar": 23
+    },
+    {
+      "startMs": 225,
+      "endMs": 1480,
+      "startChar": 23,
+      "endChar": 34
+    },
+    {
+      "startMs": 1480,
+      "endMs": 2160,
+      "startChar": 34,
+      "endChar": 38
+    },
+    {
+      "startMs": 2160,
+      "endMs": 2840,
+      "startChar": 38,
+      "endChar": 43
+    },
+    {
+      "startMs": 2840,
+      "endMs": 3200,
+      "startChar": 43,
+      "endChar": 48
+    },
+    {
+      "startMs": 3200,
+      "endMs": 3440,
+      "startChar": 48,
+      "endChar": 60
+    },
+    {
+      "startMs": 3440,
+      "endMs": 4080,
+      "startChar": 60,
+      "endChar": 64
+    },
+    {
+      "startMs": 4080,
+      "endMs": 4155,
+      "startChar": 64,
+      "endChar": 68
+    },
+    {
+      "startMs": 4155,
+      "endMs": 5280,
+      "startChar": 68,
+      "endChar": 79
+    },
+    {
+      "startMs": 5280,
+      "endMs": 5920,
+      "startChar": 79,
+      "endChar": 84
+    },
+    {
+      "startMs": 5920,
+      "endMs": 6100,
+      "startChar": 84,
+      "endChar": 87
+    },
+    {
+      "startMs": 6100,
+      "endMs": 6280,
+      "startChar": 87,
+      "endChar": 92
+    },
+    {
+      "startMs": 6280,
+      "endMs": 6720,
+      "startChar": 92,
+      "endChar": 97
+    },
+    {
+      "startMs": 6720,
+      "endMs": 7240,
+      "startChar": 97,
+      "endChar": 100
+    },
+    {
+      "startMs": 7240,
+      "endMs": 7480,
+      "startChar": 100,
+      "endChar": 105
+    },
+    {
+      "startMs": 7480,
+      "endMs": 8000,
+      "startChar": 105,
+      "endChar": 115
+    },
+    {
+      "startMs": 8000,
+      "endMs": 8280,
+      "startChar": 115,
+      "endChar": 119
+    },
+    {
+      "startMs": 8280,
+      "endMs": 8560,
+      "startChar": 119,
+      "endChar": 123
+    },
+    {
+      "startMs": 8560,
+      "endMs": 8635,
+      "startChar": 123,
+      "endChar": 134
+    },
+    {
+      "startMs": 8635,
+      "endMs": 9760,
+      "startChar": 134,
+      "endChar": 139
+    },
+    {
+      "startMs": 9760,
+      "endMs": 9940,
+      "startChar": 139,
+      "endChar": 142
+    },
+    {
+      "startMs": 9940,
+      "endMs": 10120,
+      "startChar": 142,
+      "endChar": 147
+    },
+    {
+      "startMs": 10120,
+      "endMs": 10600,
+      "startChar": 147,
+      "endChar": 151
+    },
+    {
+      "startMs": 10600,
+      "endMs": 11000,
+      "startChar": 151,
+      "endChar": 154
+    },
+    {
+      "startMs": 11000,
+      "endMs": 11280,
+      "startChar": 154,
+      "endChar": 160
+    },
+    {
+      "startMs": 11280,
+      "endMs": 11560,
+      "startChar": 160,
+      "endChar": 169
+    },
+    {
+      "startMs": 11560,
+      "endMs": 11820,
+      "startChar": 169,
+      "endChar": 171
+    },
+    {
+      "startMs": 11820,
+      "endMs": 12080,
+      "startChar": 171,
+      "endChar": 176
+    },
+    {
+      "startMs": 12080,
+      "endMs": 12760,
+      "startChar": 176,
+      "endChar": 187
+    },
+    {
+      "startMs": 12760,
+      "endMs": 13400,
+      "startChar": 187,
+      "endChar": 192
+    },
+    {
+      "startMs": 13400,
+      "endMs": 13960,
+      "startChar": 192,
+      "endChar": 201
+    },
+    {
+      "startMs": 13960,
+      "endMs": 14480,
+      "startChar": 201,
+      "endChar": 205
+    },
+    {
+      "startMs": 14480,
+      "endMs": 15080,
+      "startChar": 205,
+      "endChar": 213
+    },
+    {
+      "startMs": 15080,
+      "endMs": 15560,
+      "startChar": 213,
+      "endChar": 221
+    },
+    {
+      "startMs": 15560,
+      "endMs": 16040,
+      "startChar": 221,
+      "endChar": 232
+    }
+  ]
+}

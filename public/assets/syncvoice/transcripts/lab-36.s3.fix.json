@@ -1,0 +1,248 @@
+{
+  "version": 1,
+  "externalId": "lab-36.s3.fix",
+  "text": "Select NVLink 4.0 Ring at nine hundred gigabytes per second and scrub to Wave 6. Replacing thirty-two-gigabyte PCIe straws with nine-hundred-gigabyte NVLink bridges syncs half a gigabyte of gradients across four GPUs in under one millisecond — over forty-X faster.",
+  "durationMs": 20760,
+  "cues": [
+    {
+      "startMs": 0,
+      "endMs": 519,
+      "startChar": 0,
+      "endChar": 7
+    },
+    {
+      "startMs": 519,
+      "endMs": 1038,
+      "startChar": 7,
+      "endChar": 14
+    },
+    {
+      "startMs": 1038,
+      "endMs": 1557,
+      "startChar": 14,
+      "endChar": 18
+    },
+    {
+      "startMs": 1557,
+      "endMs": 2076,
+      "startChar": 18,
+      "endChar": 23
+    },
+    {
+      "startMs": 2076,
+      "endMs": 2595,
+      "startChar": 23,
+      "endChar": 26
+    },
+    {
+      "startMs": 2595,
+      "endMs": 3114,
+      "startChar": 26,
+      "endChar": 31
+    },
+    {
+      "startMs": 3114,
+      "endMs": 3633,
+      "startChar": 31,
+      "endChar": 39
+    },
+    {
+      "startMs": 3633,
+      "endMs": 4152,
+      "startChar": 39,
+      "endChar": 49
+    },
+    {
+      "startMs": 4152,
+      "endMs": 4671,
+      "startChar": 49,
+      "endChar": 53
+    },
+    {
+      "startMs": 4671,
+      "endMs": 5190,
+      "startChar": 53,
+      "endChar": 60
+    },
+    {
+      "startMs": 5190,
+      "endMs": 5709,
+      "startChar": 60,
+      "endChar": 64
+    },
+    {
+      "startMs": 5709,
+      "endMs": 6228,
+      "startChar": 64,
+      "endChar": 70
+    },
+    {
+      "startMs": 6228,
+      "endMs": 6747,
+      "startChar": 70,
+      "endChar": 73
+    },
+    {
+      "startMs": 6747,
+      "endMs": 7266,
+      "startChar": 73,
+      "endChar": 78
+    },
+    {
+      "startMs": 7266,
+      "endMs": 7785,
+      "startChar": 78,
+      "endChar": 81
+    },
+    {
+      "startMs": 7785,
+      "endMs": 8304,
+      "startChar": 81,
+      "endChar": 91
+    },
+    {
+      "startMs": 8304,
+      "endMs": 8823,
+      "startChar": 91,
+      "endChar": 111
+    },
+    {
+      "startMs": 8823,
+      "endMs": 9342,
+      "startChar": 111,
+      "endChar": 116
+    },
+    {
+      "startMs": 9342,
+      "endMs": 9861,
+      "startChar": 116,
+      "endChar": 123
+    },
+    {
+      "startMs": 9861,
+      "endMs": 10380,
+      "startChar": 123,
+      "endChar": 128
+    },
+    {
+      "startMs": 10380,
+      "endMs": 10899,
+      "startChar": 128,
+      "endChar": 150
+    },
+    {
+      "startMs": 10899,
+      "endMs": 11418,
+      "startChar": 150,
+      "endChar": 157
+    },
+    {
+      "startMs": 11418,
+      "endMs": 11937,
+      "startChar": 157,
+      "endChar": 165
+    },
+    {
+      "startMs": 11937,
+      "endMs": 12456,
+      "startChar": 165,
+      "endChar": 171
+    },
+    {
+      "startMs": 12456,
+      "endMs": 12975,
+      "startChar": 171,
+      "endChar": 176
+    },
+    {
+      "startMs": 12975,
+      "endMs": 13494,
+      "startChar": 176,
+      "endChar": 178
+    },
+    {
+      "startMs": 13494,
+      "endMs": 14013,
+      "startChar": 178,
+      "endChar": 187
+    },
+    {
+      "startMs": 14013,
+      "endMs": 14532,
+      "startChar": 187,
+      "endChar": 190
+    },
+    {
+      "startMs": 14532,
+      "endMs": 15051,
+      "startChar": 190,
+      "endChar": 200
+    },
+    {
+      "startMs": 15051,
+      "endMs": 15570,
+      "startChar": 200,
+      "endChar": 207
+    },
+    {
+      "startMs": 15570,
+      "endMs": 16089,
+      "startChar": 207,
+      "endChar": 212
+    },
+    {
+      "startMs": 16089,
+      "endMs": 16608,
+      "startChar": 212,
+      "endChar": 217
+    },
+    {
+      "startMs": 16608,
+      "endMs": 17127,
+      "startChar": 217,
+      "endChar": 220
+    },
+    {
+      "startMs": 17127,
+      "endMs": 17646,
+      "startChar": 220,
+      "endChar": 226
+    },
+    {
+      "startMs": 17646,
+      "endMs": 18165,
+      "startChar": 226,
+      "endChar": 230
+    },
+    {
+      "startMs": 18165,
+      "endMs": 18684,
+      "startChar": 230,
+      "endChar": 242
+    },
+    {
+      "startMs": 18684,
+      "endMs": 19203,
+      "startChar": 242,
+      "endChar": 244
+    },
+    {
+      "startMs": 19203,
+      "endMs": 19722,
+      "startChar": 244,
+      "endChar": 249
+    },
+    {
+      "startMs": 19722,
+      "endMs": 20241,
+      "startChar": 249,
+      "endChar": 257
+    },
+    {
+      "startMs": 20241,
+      "endMs": 20760,
+      "startChar": 257,
+      "endChar": 264
+    }
+  ]
+}

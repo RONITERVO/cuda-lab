@@ -1,0 +1,158 @@
+{
+  "version": 1,
+  "externalId": "lab-19.s1.guide",
+  "text": "Turn on Shared SRAM Tile, keep syncthreads ON, and turn on Coalesced Write. Both global memory ends immediately turn green — solving Module 4’s dilemma.",
+  "durationMs": 11240,
+  "cues": [
+    {
+      "startMs": 0,
+      "endMs": 75,
+      "startChar": 0,
+      "endChar": 5
+    },
+    {
+      "startMs": 75,
+      "endMs": 150,
+      "startChar": 5,
+      "endChar": 8
+    },
+    {
+      "startMs": 150,
+      "endMs": 225,
+      "startChar": 8,
+      "endChar": 15
+    },
+    {
+      "startMs": 225,
+      "endMs": 1040,
+      "startChar": 15,
+      "endChar": 20
+    },
+    {
+      "startMs": 1040,
+      "endMs": 1520,
+      "startChar": 20,
+      "endChar": 26
+    },
+    {
+      "startMs": 1520,
+      "endMs": 2080,
+      "startChar": 26,
+      "endChar": 31
+    },
+    {
+      "startMs": 2080,
+      "endMs": 2480,
+      "startChar": 31,
+      "endChar": 43
+    },
+    {
+      "startMs": 2480,
+      "endMs": 3240,
+      "startChar": 43,
+      "endChar": 47
+    },
+    {
+      "startMs": 3240,
+      "endMs": 3720,
+      "startChar": 47,
+      "endChar": 51
+    },
+    {
+      "startMs": 3720,
+      "endMs": 4120,
+      "startChar": 51,
+      "endChar": 56
+    },
+    {
+      "startMs": 4120,
+      "endMs": 4360,
+      "startChar": 56,
+      "endChar": 59
+    },
+    {
+      "startMs": 4360,
+      "endMs": 4600,
+      "startChar": 59,
+      "endChar": 69
+    },
+    {
+      "startMs": 4600,
+      "endMs": 5280,
+      "startChar": 69,
+      "endChar": 76
+    },
+    {
+      "startMs": 5280,
+      "endMs": 5680,
+      "startChar": 76,
+      "endChar": 81
+    },
+    {
+      "startMs": 5680,
+      "endMs": 5840,
+      "startChar": 81,
+      "endChar": 88
+    },
+    {
+      "startMs": 5840,
+      "endMs": 6840,
+      "startChar": 88,
+      "endChar": 95
+    },
+    {
+      "startMs": 6840,
+      "endMs": 7240,
+      "startChar": 95,
+      "endChar": 100
+    },
+    {
+      "startMs": 7240,
+      "endMs": 7600,
+      "startChar": 100,
+      "endChar": 112
+    },
+    {
+      "startMs": 7600,
+      "endMs": 8480,
+      "startChar": 112,
+      "endChar": 117
+    },
+    {
+      "startMs": 8480,
+      "endMs": 8720,
+      "startChar": 117,
+      "endChar": 123
+    },
+    {
+      "startMs": 8720,
+      "endMs": 9160,
+      "startChar": 123,
+      "endChar": 125
+    },
+    {
+      "startMs": 9160,
+      "endMs": 9320,
+      "startChar": 125,
+      "endChar": 133
+    },
+    {
+      "startMs": 9320,
+      "endMs": 9800,
+      "startChar": 133,
+      "endChar": 140
+    },
+    {
+      "startMs": 9800,
+      "endMs": 10200,
+      "startChar": 140,
+      "endChar": 144
+    },
+    {
+      "startMs": 10200,
+      "endMs": 10480,
+      "startChar": 144,
+      "endChar": 152
+    }
+  ]
+}

@@ -1,0 +1,290 @@
+{
+  "version": 1,
+  "externalId": "lab-19.s2.trap",
+  "text": "Look closely at the middle SRAM box right now: even though both global buses are green, reading columns out of an unpadded thirty-two-by-thirty-two shared tile triggers a thirty-two-way bank conflict inside the chip. Try toggling syncthreads OFF briefly too if you want to see the data race.",
+  "durationMs": 19840,
+  "cues": [
+    {
+      "startMs": 0,
+      "endMs": 75,
+      "startChar": 0,
+      "endChar": 5
+    },
+    {
+      "startMs": 75,
+      "endMs": 150,
+      "startChar": 5,
+      "endChar": 13
+    },
+    {
+      "startMs": 150,
+      "endMs": 1080,
+      "startChar": 13,
+      "endChar": 16
+    },
+    {
+      "startMs": 1080,
+      "endMs": 1240,
+      "startChar": 16,
+      "endChar": 20
+    },
+    {
+      "startMs": 1240,
+      "endMs": 1400,
+      "startChar": 20,
+      "endChar": 27
+    },
+    {
+      "startMs": 1400,
+      "endMs": 1880,
+      "startChar": 27,
+      "endChar": 32
+    },
+    {
+      "startMs": 1880,
+      "endMs": 2400,
+      "startChar": 32,
+      "endChar": 36
+    },
+    {
+      "startMs": 2400,
+      "endMs": 2800,
+      "startChar": 36,
+      "endChar": 42
+    },
+    {
+      "startMs": 2800,
+      "endMs": 2960,
+      "startChar": 42,
+      "endChar": 47
+    },
+    {
+      "startMs": 2960,
+      "endMs": 3280,
+      "startChar": 47,
+      "endChar": 52
+    },
+    {
+      "startMs": 3280,
+      "endMs": 3355,
+      "startChar": 52,
+      "endChar": 59
+    },
+    {
+      "startMs": 3355,
+      "endMs": 3430,
+      "startChar": 59,
+      "endChar": 64
+    },
+    {
+      "startMs": 3430,
+      "endMs": 4640,
+      "startChar": 64,
+      "endChar": 71
+    },
+    {
+      "startMs": 4640,
+      "endMs": 5000,
+      "startChar": 71,
+      "endChar": 77
+    },
+    {
+      "startMs": 5000,
+      "endMs": 5240,
+      "startChar": 77,
+      "endChar": 81
+    },
+    {
+      "startMs": 5240,
+      "endMs": 5480,
+      "startChar": 81,
+      "endChar": 88
+    },
+    {
+      "startMs": 5480,
+      "endMs": 6080,
+      "startChar": 88,
+      "endChar": 96
+    },
+    {
+      "startMs": 6080,
+      "endMs": 6840,
+      "startChar": 96,
+      "endChar": 104
+    },
+    {
+      "startMs": 6840,
+      "endMs": 7400,
+      "startChar": 104,
+      "endChar": 108
+    },
+    {
+      "startMs": 7400,
+      "endMs": 7640,
+      "startChar": 108,
+      "endChar": 111
+    },
+    {
+      "startMs": 7640,
+      "endMs": 7715,
+      "startChar": 111,
+      "endChar": 114
+    },
+    {
+      "startMs": 7715,
+      "endMs": 7790,
+      "startChar": 114,
+      "endChar": 123
+    },
+    {
+      "startMs": 7790,
+      "endMs": 8760,
+      "startChar": 123,
+      "endChar": 148
+    },
+    {
+      "startMs": 8760,
+      "endMs": 10240,
+      "startChar": 148,
+      "endChar": 155
+    },
+    {
+      "startMs": 10240,
+      "endMs": 10640,
+      "startChar": 155,
+      "endChar": 160
+    },
+    {
+      "startMs": 10640,
+      "endMs": 11080,
+      "startChar": 160,
+      "endChar": 169
+    },
+    {
+      "startMs": 11080,
+      "endMs": 11460,
+      "startChar": 169,
+      "endChar": 171
+    },
+    {
+      "startMs": 11460,
+      "endMs": 11840,
+      "startChar": 171,
+      "endChar": 186
+    },
+    {
+      "startMs": 11840,
+      "endMs": 13000,
+      "startChar": 186,
+      "endChar": 191
+    },
+    {
+      "startMs": 13000,
+      "endMs": 13360,
+      "startChar": 191,
+      "endChar": 200
+    },
+    {
+      "startMs": 13360,
+      "endMs": 13920,
+      "startChar": 200,
+      "endChar": 207
+    },
+    {
+      "startMs": 13920,
+      "endMs": 14120,
+      "startChar": 207,
+      "endChar": 211
+    },
+    {
+      "startMs": 14120,
+      "endMs": 14320,
+      "startChar": 211,
+      "endChar": 217
+    },
+    {
+      "startMs": 14320,
+      "endMs": 14800,
+      "startChar": 217,
+      "endChar": 221
+    },
+    {
+      "startMs": 14800,
+      "endMs": 14880,
+      "startChar": 221,
+      "endChar": 230
+    },
+    {
+      "startMs": 14880,
+      "endMs": 16080,
+      "startChar": 230,
+      "endChar": 242
+    },
+    {
+      "startMs": 16080,
+      "endMs": 16960,
+      "startChar": 242,
+      "endChar": 246
+    },
+    {
+      "startMs": 16960,
+      "endMs": 17320,
+      "startChar": 246,
+      "endChar": 254
+    },
+    {
+      "startMs": 17320,
+      "endMs": 17760,
+      "startChar": 254,
+      "endChar": 258
+    },
+    {
+      "startMs": 17760,
+      "endMs": 18040,
+      "startChar": 258,
+      "endChar": 261
+    },
+    {
+      "startMs": 18040,
+      "endMs": 18160,
+      "startChar": 261,
+      "endChar": 265
+    },
+    {
+      "startMs": 18160,
+      "endMs": 18280,
+      "startChar": 265,
+      "endChar": 270
+    },
+    {
+      "startMs": 18280,
+      "endMs": 18440,
+      "startChar": 270,
+      "endChar": 273
+    },
+    {
+      "startMs": 18440,
+      "endMs": 18600,
+      "startChar": 273,
+      "endChar": 277
+    },
+    {
+      "startMs": 18600,
+      "endMs": 18700,
+      "startChar": 277,
+      "endChar": 281
+    },
+    {
+      "startMs": 18700,
+      "endMs": 18800,
+      "startChar": 281,
+      "endChar": 286
+    },
+    {
+      "startMs": 18800,
+      "endMs": 19160,
+      "startChar": 286,
+      "endChar": 291
+    }
+  ]
+}

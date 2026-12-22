@@ -1,0 +1,266 @@
+{
+  "version": 1,
+  "externalId": "lab-01.aha",
+  "text": "You just proved the first law of GPU computing: GPUs do not make one lonely task faster — they crush massive piles of independent work. Next up, let us see how data actually travels across the bridge from the CPU to the GPU.",
+  "durationMs": 17360,
+  "cues": [
+    {
+      "startMs": 0,
+      "endMs": 75,
+      "startChar": 0,
+      "endChar": 4
+    },
+    {
+      "startMs": 75,
+      "endMs": 150,
+      "startChar": 4,
+      "endChar": 9
+    },
+    {
+      "startMs": 150,
+      "endMs": 225,
+      "startChar": 9,
+      "endChar": 16
+    },
+    {
+      "startMs": 225,
+      "endMs": 753,
+      "startChar": 16,
+      "endChar": 20
+    },
+    {
+      "startMs": 753,
+      "endMs": 1280,
+      "startChar": 20,
+      "endChar": 26
+    },
+    {
+      "startMs": 1280,
+      "endMs": 1880,
+      "startChar": 26,
+      "endChar": 30
+    },
+    {
+      "startMs": 1880,
+      "endMs": 2200,
+      "startChar": 30,
+      "endChar": 33
+    },
+    {
+      "startMs": 2200,
+      "endMs": 2400,
+      "startChar": 33,
+      "endChar": 37
+    },
+    {
+      "startMs": 2400,
+      "endMs": 2920,
+      "startChar": 37,
+      "endChar": 48
+    },
+    {
+      "startMs": 2920,
+      "endMs": 3520,
+      "startChar": 48,
+      "endChar": 53
+    },
+    {
+      "startMs": 3520,
+      "endMs": 4720,
+      "startChar": 53,
+      "endChar": 56
+    },
+    {
+      "startMs": 4720,
+      "endMs": 4920,
+      "startChar": 56,
+      "endChar": 60
+    },
+    {
+      "startMs": 4920,
+      "endMs": 5400,
+      "startChar": 60,
+      "endChar": 65
+    },
+    {
+      "startMs": 5400,
+      "endMs": 5720,
+      "startChar": 65,
+      "endChar": 69
+    },
+    {
+      "startMs": 5720,
+      "endMs": 6040,
+      "startChar": 69,
+      "endChar": 76
+    },
+    {
+      "startMs": 6040,
+      "endMs": 6400,
+      "startChar": 76,
+      "endChar": 81
+    },
+    {
+      "startMs": 6400,
+      "endMs": 6580,
+      "startChar": 81,
+      "endChar": 88
+    },
+    {
+      "startMs": 6580,
+      "endMs": 6760,
+      "startChar": 88,
+      "endChar": 90
+    },
+    {
+      "startMs": 6760,
+      "endMs": 7320,
+      "startChar": 90,
+      "endChar": 95
+    },
+    {
+      "startMs": 7320,
+      "endMs": 7400,
+      "startChar": 95,
+      "endChar": 101
+    },
+    {
+      "startMs": 7400,
+      "endMs": 8360,
+      "startChar": 101,
+      "endChar": 109
+    },
+    {
+      "startMs": 8360,
+      "endMs": 9080,
+      "startChar": 109,
+      "endChar": 115
+    },
+    {
+      "startMs": 9080,
+      "endMs": 9380,
+      "startChar": 115,
+      "endChar": 118
+    },
+    {
+      "startMs": 9380,
+      "endMs": 9680,
+      "startChar": 118,
+      "endChar": 130
+    },
+    {
+      "startMs": 9680,
+      "endMs": 10400,
+      "startChar": 130,
+      "endChar": 136
+    },
+    {
+      "startMs": 10400,
+      "endMs": 10800,
+      "startChar": 136,
+      "endChar": 141
+    },
+    {
+      "startMs": 10800,
+      "endMs": 10880,
+      "startChar": 141,
+      "endChar": 145
+    },
+    {
+      "startMs": 10880,
+      "endMs": 11880,
+      "startChar": 145,
+      "endChar": 149
+    },
+    {
+      "startMs": 11880,
+      "endMs": 12040,
+      "startChar": 149,
+      "endChar": 152
+    },
+    {
+      "startMs": 12040,
+      "endMs": 12200,
+      "startChar": 152,
+      "endChar": 156
+    },
+    {
+      "startMs": 12200,
+      "endMs": 12560,
+      "startChar": 156,
+      "endChar": 160
+    },
+    {
+      "startMs": 12560,
+      "endMs": 12760,
+      "startChar": 160,
+      "endChar": 165
+    },
+    {
+      "startMs": 12760,
+      "endMs": 13240,
+      "startChar": 165,
+      "endChar": 174
+    },
+    {
+      "startMs": 13240,
+      "endMs": 13680,
+      "startChar": 174,
+      "endChar": 182
+    },
+    {
+      "startMs": 13680,
+      "endMs": 14200,
+      "startChar": 182,
+      "endChar": 189
+    },
+    {
+      "startMs": 14200,
+      "endMs": 14380,
+      "startChar": 189,
+      "endChar": 193
+    },
+    {
+      "startMs": 14380,
+      "endMs": 14560,
+      "startChar": 193,
+      "endChar": 200
+    },
+    {
+      "startMs": 14560,
+      "endMs": 15080,
+      "startChar": 200,
+      "endChar": 205
+    },
+    {
+      "startMs": 15080,
+      "endMs": 15220,
+      "startChar": 205,
+      "endChar": 209
+    },
+    {
+      "startMs": 15220,
+      "endMs": 15360,
+      "startChar": 209,
+      "endChar": 213
+    },
+    {
+      "startMs": 15360,
+      "endMs": 15760,
+      "startChar": 213,
+      "endChar": 216
+    },
+    {
+      "startMs": 15760,
+      "endMs": 16160,
+      "startChar": 216,
+      "endChar": 220
+    },
+    {
+      "startMs": 16160,
+      "endMs": 16520,
+      "startChar": 220,
+      "endChar": 224
+    }
+  ]
+}

@@ -1,0 +1,218 @@
+{
+  "version": 1,
+  "externalId": "lab-03.s2.trap",
+  "text": "Tap Global HBM during Stage 2. When a single warp fetches every single number five hundred twenty cycles away from off-chip memory, the math engine spends over ninety-nine percent of its life twiddling its thumbs.",
+  "durationMs": 14680,
+  "cues": [
+    {
+      "startMs": 0,
+      "endMs": 75,
+      "startChar": 0,
+      "endChar": 4
+    },
+    {
+      "startMs": 75,
+      "endMs": 150,
+      "startChar": 4,
+      "endChar": 11
+    },
+    {
+      "startMs": 150,
+      "endMs": 1120,
+      "startChar": 11,
+      "endChar": 15
+    },
+    {
+      "startMs": 1120,
+      "endMs": 1760,
+      "startChar": 15,
+      "endChar": 22
+    },
+    {
+      "startMs": 1760,
+      "endMs": 2040,
+      "startChar": 22,
+      "endChar": 28
+    },
+    {
+      "startMs": 2040,
+      "endMs": 2480,
+      "startChar": 28,
+      "endChar": 31
+    },
+    {
+      "startMs": 2480,
+      "endMs": 2840,
+      "startChar": 31,
+      "endChar": 36
+    },
+    {
+      "startMs": 2840,
+      "endMs": 2915,
+      "startChar": 36,
+      "endChar": 38
+    },
+    {
+      "startMs": 2915,
+      "endMs": 2990,
+      "startChar": 38,
+      "endChar": 45
+    },
+    {
+      "startMs": 2990,
+      "endMs": 3065,
+      "startChar": 45,
+      "endChar": 50
+    },
+    {
+      "startMs": 3065,
+      "endMs": 4400,
+      "startChar": 50,
+      "endChar": 58
+    },
+    {
+      "startMs": 4400,
+      "endMs": 4920,
+      "startChar": 58,
+      "endChar": 64
+    },
+    {
+      "startMs": 4920,
+      "endMs": 5360,
+      "startChar": 64,
+      "endChar": 71
+    },
+    {
+      "startMs": 5360,
+      "endMs": 5760,
+      "startChar": 71,
+      "endChar": 78
+    },
+    {
+      "startMs": 5760,
+      "endMs": 6160,
+      "startChar": 78,
+      "endChar": 83
+    },
+    {
+      "startMs": 6160,
+      "endMs": 6640,
+      "startChar": 83,
+      "endChar": 91
+    },
+    {
+      "startMs": 6640,
+      "endMs": 7000,
+      "startChar": 91,
+      "endChar": 98
+    },
+    {
+      "startMs": 7000,
+      "endMs": 7320,
+      "startChar": 98,
+      "endChar": 105
+    },
+    {
+      "startMs": 7320,
+      "endMs": 7800,
+      "startChar": 105,
+      "endChar": 110
+    },
+    {
+      "startMs": 7800,
+      "endMs": 8120,
+      "startChar": 110,
+      "endChar": 115
+    },
+    {
+      "startMs": 8120,
+      "endMs": 8360,
+      "startChar": 115,
+      "endChar": 124
+    },
+    {
+      "startMs": 8360,
+      "endMs": 8800,
+      "startChar": 124,
+      "endChar": 132
+    },
+    {
+      "startMs": 8800,
+      "endMs": 9060,
+      "startChar": 132,
+      "endChar": 136
+    },
+    {
+      "startMs": 9060,
+      "endMs": 9320,
+      "startChar": 136,
+      "endChar": 141
+    },
+    {
+      "startMs": 9320,
+      "endMs": 9400,
+      "startChar": 141,
+      "endChar": 148
+    },
+    {
+      "startMs": 9400,
+      "endMs": 10520,
+      "startChar": 148,
+      "endChar": 155
+    },
+    {
+      "startMs": 10520,
+      "endMs": 11040,
+      "startChar": 155,
+      "endChar": 160
+    },
+    {
+      "startMs": 11040,
+      "endMs": 11360,
+      "startChar": 160,
+      "endChar": 172
+    },
+    {
+      "startMs": 11360,
+      "endMs": 12120,
+      "startChar": 172,
+      "endChar": 180
+    },
+    {
+      "startMs": 12120,
+      "endMs": 12360,
+      "startChar": 180,
+      "endChar": 183
+    },
+    {
+      "startMs": 12360,
+      "endMs": 12600,
+      "startChar": 183,
+      "endChar": 187
+    },
+    {
+      "startMs": 12600,
+      "endMs": 12840,
+      "startChar": 187,
+      "endChar": 192
+    },
+    {
+      "startMs": 12840,
+      "endMs": 13280,
+      "startChar": 192,
+      "endChar": 202
+    },
+    {
+      "startMs": 13280,
+      "endMs": 13800,
+      "startChar": 202,
+      "endChar": 206
+    },
+    {
+      "startMs": 13800,
+      "endMs": 13960,
+      "startChar": 206,
+      "endChar": 213
+    }
+  ]
+}

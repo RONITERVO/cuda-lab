@@ -1,0 +1,218 @@
+{
+  "version": 1,
+  "externalId": "lab-23.s1.guide",
+  "text": "Switch Shared Tiling ON at T equals 16, then scrub or play Tile Phase through phases two, three, and four. Watch the green tiles slide across A and down B while HBM traffic drops sixteen-fold.",
+  "durationMs": 17240,
+  "cues": [
+    {
+      "startMs": 0,
+      "endMs": 75,
+      "startChar": 0,
+      "endChar": 7
+    },
+    {
+      "startMs": 75,
+      "endMs": 150,
+      "startChar": 7,
+      "endChar": 14
+    },
+    {
+      "startMs": 150,
+      "endMs": 1040,
+      "startChar": 14,
+      "endChar": 21
+    },
+    {
+      "startMs": 1040,
+      "endMs": 1560,
+      "startChar": 21,
+      "endChar": 24
+    },
+    {
+      "startMs": 1560,
+      "endMs": 2040,
+      "startChar": 24,
+      "endChar": 27
+    },
+    {
+      "startMs": 2040,
+      "endMs": 2360,
+      "startChar": 27,
+      "endChar": 29
+    },
+    {
+      "startMs": 2360,
+      "endMs": 2720,
+      "startChar": 29,
+      "endChar": 36
+    },
+    {
+      "startMs": 2720,
+      "endMs": 3120,
+      "startChar": 36,
+      "endChar": 40
+    },
+    {
+      "startMs": 3120,
+      "endMs": 3800,
+      "startChar": 40,
+      "endChar": 45
+    },
+    {
+      "startMs": 3800,
+      "endMs": 4400,
+      "startChar": 45,
+      "endChar": 51
+    },
+    {
+      "startMs": 4400,
+      "endMs": 5000,
+      "startChar": 51,
+      "endChar": 54
+    },
+    {
+      "startMs": 5000,
+      "endMs": 5240,
+      "startChar": 54,
+      "endChar": 59
+    },
+    {
+      "startMs": 5240,
+      "endMs": 5680,
+      "startChar": 59,
+      "endChar": 64
+    },
+    {
+      "startMs": 5680,
+      "endMs": 6120,
+      "startChar": 64,
+      "endChar": 70
+    },
+    {
+      "startMs": 6120,
+      "endMs": 6560,
+      "startChar": 70,
+      "endChar": 78
+    },
+    {
+      "startMs": 6560,
+      "endMs": 6880,
+      "startChar": 78,
+      "endChar": 85
+    },
+    {
+      "startMs": 6880,
+      "endMs": 7440,
+      "startChar": 85,
+      "endChar": 90
+    },
+    {
+      "startMs": 7440,
+      "endMs": 7880,
+      "startChar": 90,
+      "endChar": 97
+    },
+    {
+      "startMs": 7880,
+      "endMs": 8400,
+      "startChar": 97,
+      "endChar": 101
+    },
+    {
+      "startMs": 8400,
+      "endMs": 8680,
+      "startChar": 101,
+      "endChar": 107
+    },
+    {
+      "startMs": 8680,
+      "endMs": 9040,
+      "startChar": 107,
+      "endChar": 113
+    },
+    {
+      "startMs": 9040,
+      "endMs": 9140,
+      "startChar": 113,
+      "endChar": 117
+    },
+    {
+      "startMs": 9140,
+      "endMs": 9240,
+      "startChar": 117,
+      "endChar": 123
+    },
+    {
+      "startMs": 9240,
+      "endMs": 10640,
+      "startChar": 123,
+      "endChar": 129
+    },
+    {
+      "startMs": 10640,
+      "endMs": 11120,
+      "startChar": 129,
+      "endChar": 135
+    },
+    {
+      "startMs": 11120,
+      "endMs": 11680,
+      "startChar": 135,
+      "endChar": 142
+    },
+    {
+      "startMs": 11680,
+      "endMs": 12160,
+      "startChar": 142,
+      "endChar": 144
+    },
+    {
+      "startMs": 12160,
+      "endMs": 12560,
+      "startChar": 144,
+      "endChar": 148
+    },
+    {
+      "startMs": 12560,
+      "endMs": 12880,
+      "startChar": 148,
+      "endChar": 153
+    },
+    {
+      "startMs": 12880,
+      "endMs": 13200,
+      "startChar": 153,
+      "endChar": 155
+    },
+    {
+      "startMs": 13200,
+      "endMs": 13600,
+      "startChar": 155,
+      "endChar": 161
+    },
+    {
+      "startMs": 13600,
+      "endMs": 14200,
+      "startChar": 161,
+      "endChar": 165
+    },
+    {
+      "startMs": 14200,
+      "endMs": 14800,
+      "startChar": 165,
+      "endChar": 173
+    },
+    {
+      "startMs": 14800,
+      "endMs": 15360,
+      "startChar": 173,
+      "endChar": 179
+    },
+    {
+      "startMs": 15360,
+      "endMs": 15800,
+      "startChar": 179,
+      "endChar": 192
+    }
+  ]
+}

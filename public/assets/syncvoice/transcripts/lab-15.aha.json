@@ -1,0 +1,248 @@
+{
+  "version": 1,
+  "externalId": "lab-15.aha",
+  "text": "Pack parallel arrays by field — Struct of Arrays — whenever warps scan one attribute at a time. Now welcome to Module 5, where threads team up around a shared workbench and learn not to step on each other’s toes.",
+  "durationMs": 14080,
+  "cues": [
+    {
+      "startMs": 0,
+      "endMs": 75,
+      "startChar": 0,
+      "endChar": 5
+    },
+    {
+      "startMs": 75,
+      "endMs": 150,
+      "startChar": 5,
+      "endChar": 14
+    },
+    {
+      "startMs": 150,
+      "endMs": 225,
+      "startChar": 14,
+      "endChar": 21
+    },
+    {
+      "startMs": 225,
+      "endMs": 1400,
+      "startChar": 21,
+      "endChar": 24
+    },
+    {
+      "startMs": 1400,
+      "endMs": 1560,
+      "startChar": 24,
+      "endChar": 30
+    },
+    {
+      "startMs": 1560,
+      "endMs": 2120,
+      "startChar": 30,
+      "endChar": 32
+    },
+    {
+      "startMs": 2120,
+      "endMs": 2320,
+      "startChar": 32,
+      "endChar": 39
+    },
+    {
+      "startMs": 2320,
+      "endMs": 2880,
+      "startChar": 39,
+      "endChar": 42
+    },
+    {
+      "startMs": 2880,
+      "endMs": 3040,
+      "startChar": 42,
+      "endChar": 49
+    },
+    {
+      "startMs": 3040,
+      "endMs": 3600,
+      "startChar": 49,
+      "endChar": 51
+    },
+    {
+      "startMs": 3600,
+      "endMs": 3680,
+      "startChar": 51,
+      "endChar": 60
+    },
+    {
+      "startMs": 3680,
+      "endMs": 4280,
+      "startChar": 60,
+      "endChar": 66
+    },
+    {
+      "startMs": 4280,
+      "endMs": 4680,
+      "startChar": 66,
+      "endChar": 71
+    },
+    {
+      "startMs": 4680,
+      "endMs": 5080,
+      "startChar": 71,
+      "endChar": 75
+    },
+    {
+      "startMs": 5080,
+      "endMs": 5400,
+      "startChar": 75,
+      "endChar": 85
+    },
+    {
+      "startMs": 5400,
+      "endMs": 5560,
+      "startChar": 85,
+      "endChar": 88
+    },
+    {
+      "startMs": 5560,
+      "endMs": 5720,
+      "startChar": 88,
+      "endChar": 90
+    },
+    {
+      "startMs": 5720,
+      "endMs": 5880,
+      "startChar": 90,
+      "endChar": 96
+    },
+    {
+      "startMs": 5880,
+      "endMs": 6480,
+      "startChar": 96,
+      "endChar": 100
+    },
+    {
+      "startMs": 6480,
+      "endMs": 7160,
+      "startChar": 100,
+      "endChar": 108
+    },
+    {
+      "startMs": 7160,
+      "endMs": 7640,
+      "startChar": 108,
+      "endChar": 111
+    },
+    {
+      "startMs": 7640,
+      "endMs": 7800,
+      "startChar": 111,
+      "endChar": 118
+    },
+    {
+      "startMs": 7800,
+      "endMs": 8280,
+      "startChar": 118,
+      "endChar": 121
+    },
+    {
+      "startMs": 8280,
+      "endMs": 8540,
+      "startChar": 121,
+      "endChar": 127
+    },
+    {
+      "startMs": 8540,
+      "endMs": 8800,
+      "startChar": 127,
+      "endChar": 135
+    },
+    {
+      "startMs": 8800,
+      "endMs": 9760,
+      "startChar": 135,
+      "endChar": 140
+    },
+    {
+      "startMs": 9760,
+      "endMs": 10080,
+      "startChar": 140,
+      "endChar": 143
+    },
+    {
+      "startMs": 10080,
+      "endMs": 10280,
+      "startChar": 143,
+      "endChar": 150
+    },
+    {
+      "startMs": 10280,
+      "endMs": 10460,
+      "startChar": 150,
+      "endChar": 152
+    },
+    {
+      "startMs": 10460,
+      "endMs": 10640,
+      "startChar": 152,
+      "endChar": 159
+    },
+    {
+      "startMs": 10640,
+      "endMs": 11080,
+      "startChar": 159,
+      "endChar": 169
+    },
+    {
+      "startMs": 11080,
+      "endMs": 11720,
+      "startChar": 169,
+      "endChar": 173
+    },
+    {
+      "startMs": 11720,
+      "endMs": 12080,
+      "startChar": 173,
+      "endChar": 179
+    },
+    {
+      "startMs": 12080,
+      "endMs": 12320,
+      "startChar": 179,
+      "endChar": 183
+    },
+    {
+      "startMs": 12320,
+      "endMs": 12440,
+      "startChar": 183,
+      "endChar": 186
+    },
+    {
+      "startMs": 12440,
+      "endMs": 12560,
+      "startChar": 186,
+      "endChar": 191
+    },
+    {
+      "startMs": 12560,
+      "endMs": 12740,
+      "startChar": 191,
+      "endChar": 194
+    },
+    {
+      "startMs": 12740,
+      "endMs": 12920,
+      "startChar": 194,
+      "endChar": 199
+    },
+    {
+      "startMs": 12920,
+      "endMs": 13160,
+      "startChar": 199,
+      "endChar": 207
+    },
+    {
+      "startMs": 13160,
+      "endMs": 13400,
+      "startChar": 207,
+      "endChar": 212
+    }
+  ]
+}

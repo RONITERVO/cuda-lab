@@ -1,0 +1,236 @@
+{
+  "version": 1,
+  "externalId": "lab-01.s1.guide",
+  "text": "Right now the job is tiny, so waking up the GPU takes longer than the work itself. Drag the Workload Elements slider to the right past two hundred sixty thousand until the green GPU bar beats the CPU.",
+  "durationMs": 14360,
+  "cues": [
+    {
+      "startMs": 0,
+      "endMs": 378,
+      "startChar": 0,
+      "endChar": 6
+    },
+    {
+      "startMs": 378,
+      "endMs": 756,
+      "startChar": 6,
+      "endChar": 10
+    },
+    {
+      "startMs": 756,
+      "endMs": 1134,
+      "startChar": 10,
+      "endChar": 14
+    },
+    {
+      "startMs": 1134,
+      "endMs": 1512,
+      "startChar": 14,
+      "endChar": 18
+    },
+    {
+      "startMs": 1512,
+      "endMs": 1889,
+      "startChar": 18,
+      "endChar": 21
+    },
+    {
+      "startMs": 1889,
+      "endMs": 2267,
+      "startChar": 21,
+      "endChar": 27
+    },
+    {
+      "startMs": 2267,
+      "endMs": 2645,
+      "startChar": 27,
+      "endChar": 30
+    },
+    {
+      "startMs": 2645,
+      "endMs": 3023,
+      "startChar": 30,
+      "endChar": 37
+    },
+    {
+      "startMs": 3023,
+      "endMs": 3401,
+      "startChar": 37,
+      "endChar": 40
+    },
+    {
+      "startMs": 3401,
+      "endMs": 3779,
+      "startChar": 40,
+      "endChar": 44
+    },
+    {
+      "startMs": 3779,
+      "endMs": 4157,
+      "startChar": 44,
+      "endChar": 48
+    },
+    {
+      "startMs": 4157,
+      "endMs": 4535,
+      "startChar": 48,
+      "endChar": 54
+    },
+    {
+      "startMs": 4535,
+      "endMs": 4913,
+      "startChar": 54,
+      "endChar": 61
+    },
+    {
+      "startMs": 4913,
+      "endMs": 5291,
+      "startChar": 61,
+      "endChar": 66
+    },
+    {
+      "startMs": 5291,
+      "endMs": 5668,
+      "startChar": 66,
+      "endChar": 70
+    },
+    {
+      "startMs": 5668,
+      "endMs": 6046,
+      "startChar": 70,
+      "endChar": 75
+    },
+    {
+      "startMs": 6046,
+      "endMs": 6424,
+      "startChar": 75,
+      "endChar": 83
+    },
+    {
+      "startMs": 6424,
+      "endMs": 6802,
+      "startChar": 83,
+      "endChar": 88
+    },
+    {
+      "startMs": 6802,
+      "endMs": 7180,
+      "startChar": 88,
+      "endChar": 92
+    },
+    {
+      "startMs": 7180,
+      "endMs": 7558,
+      "startChar": 92,
+      "endChar": 101
+    },
+    {
+      "startMs": 7558,
+      "endMs": 7936,
+      "startChar": 101,
+      "endChar": 110
+    },
+    {
+      "startMs": 7936,
+      "endMs": 8314,
+      "startChar": 110,
+      "endChar": 117
+    },
+    {
+      "startMs": 8314,
+      "endMs": 8692,
+      "startChar": 117,
+      "endChar": 120
+    },
+    {
+      "startMs": 8692,
+      "endMs": 9069,
+      "startChar": 120,
+      "endChar": 124
+    },
+    {
+      "startMs": 9069,
+      "endMs": 9447,
+      "startChar": 124,
+      "endChar": 130
+    },
+    {
+      "startMs": 9447,
+      "endMs": 9825,
+      "startChar": 130,
+      "endChar": 135
+    },
+    {
+      "startMs": 9825,
+      "endMs": 10203,
+      "startChar": 135,
+      "endChar": 139
+    },
+    {
+      "startMs": 10203,
+      "endMs": 10581,
+      "startChar": 139,
+      "endChar": 147
+    },
+    {
+      "startMs": 10581,
+      "endMs": 10959,
+      "startChar": 147,
+      "endChar": 153
+    },
+    {
+      "startMs": 10959,
+      "endMs": 11337,
+      "startChar": 153,
+      "endChar": 162
+    },
+    {
+      "startMs": 11337,
+      "endMs": 11715,
+      "startChar": 162,
+      "endChar": 168
+    },
+    {
+      "startMs": 11715,
+      "endMs": 12093,
+      "startChar": 168,
+      "endChar": 172
+    },
+    {
+      "startMs": 12093,
+      "endMs": 12471,
+      "startChar": 172,
+      "endChar": 178
+    },
+    {
+      "startMs": 12471,
+      "endMs": 12848,
+      "startChar": 178,
+      "endChar": 182
+    },
+    {
+      "startMs": 12848,
+      "endMs": 13226,
+      "startChar": 182,
+      "endChar": 186
+    },
+    {
+      "startMs": 13226,
+      "endMs": 13604,
+      "startChar": 186,
+      "endChar": 192
+    },
+    {
+      "startMs": 13604,
+      "endMs": 13982,
+      "startChar": 192,
+      "endChar": 196
+    },
+    {
+      "startMs": 13982,
+      "endMs": 14360,
+      "startChar": 196,
+      "endChar": 200
+    }
+  ]
+}

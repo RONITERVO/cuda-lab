@@ -1,0 +1,206 @@
+{
+  "version": 1,
+  "externalId": "lab-33.aha",
+  "text": "Kernel fusion plus online rescaling erased gigabytes of HBM traffic without losing a single bit of mathematical accuracy. Next, let us see how INT4 quantization squeezes a fourteen-gigabyte LLM onto an eight-gigabyte laptop.",
+  "durationMs": 18600,
+  "cues": [
+    {
+      "startMs": 0,
+      "endMs": 75,
+      "startChar": 0,
+      "endChar": 7
+    },
+    {
+      "startMs": 75,
+      "endMs": 150,
+      "startChar": 7,
+      "endChar": 14
+    },
+    {
+      "startMs": 150,
+      "endMs": 1000,
+      "startChar": 14,
+      "endChar": 19
+    },
+    {
+      "startMs": 1000,
+      "endMs": 1480,
+      "startChar": 19,
+      "endChar": 26
+    },
+    {
+      "startMs": 1480,
+      "endMs": 1960,
+      "startChar": 26,
+      "endChar": 36
+    },
+    {
+      "startMs": 1960,
+      "endMs": 2720,
+      "startChar": 36,
+      "endChar": 43
+    },
+    {
+      "startMs": 2720,
+      "endMs": 3560,
+      "startChar": 43,
+      "endChar": 53
+    },
+    {
+      "startMs": 3560,
+      "endMs": 4280,
+      "startChar": 53,
+      "endChar": 56
+    },
+    {
+      "startMs": 4280,
+      "endMs": 4520,
+      "startChar": 56,
+      "endChar": 60
+    },
+    {
+      "startMs": 4520,
+      "endMs": 5040,
+      "startChar": 60,
+      "endChar": 68
+    },
+    {
+      "startMs": 5040,
+      "endMs": 5560,
+      "startChar": 68,
+      "endChar": 76
+    },
+    {
+      "startMs": 5560,
+      "endMs": 6120,
+      "startChar": 76,
+      "endChar": 83
+    },
+    {
+      "startMs": 6120,
+      "endMs": 6340,
+      "startChar": 83,
+      "endChar": 85
+    },
+    {
+      "startMs": 6340,
+      "endMs": 6560,
+      "startChar": 85,
+      "endChar": 92
+    },
+    {
+      "startMs": 6560,
+      "endMs": 7280,
+      "startChar": 92,
+      "endChar": 96
+    },
+    {
+      "startMs": 7280,
+      "endMs": 7460,
+      "startChar": 96,
+      "endChar": 99
+    },
+    {
+      "startMs": 7460,
+      "endMs": 7640,
+      "startChar": 99,
+      "endChar": 112
+    },
+    {
+      "startMs": 7640,
+      "endMs": 8520,
+      "startChar": 112,
+      "endChar": 122
+    },
+    {
+      "startMs": 8520,
+      "endMs": 9240,
+      "startChar": 122,
+      "endChar": 128
+    },
+    {
+      "startMs": 9240,
+      "endMs": 9315,
+      "startChar": 128,
+      "endChar": 132
+    },
+    {
+      "startMs": 9315,
+      "endMs": 9400,
+      "startChar": 132,
+      "endChar": 135
+    },
+    {
+      "startMs": 9400,
+      "endMs": 10880,
+      "startChar": 135,
+      "endChar": 139
+    },
+    {
+      "startMs": 10880,
+      "endMs": 11120,
+      "startChar": 139,
+      "endChar": 143
+    },
+    {
+      "startMs": 11120,
+      "endMs": 11480,
+      "startChar": 143,
+      "endChar": 148
+    },
+    {
+      "startMs": 11480,
+      "endMs": 12600,
+      "startChar": 148,
+      "endChar": 161
+    },
+    {
+      "startMs": 12600,
+      "endMs": 13520,
+      "startChar": 161,
+      "endChar": 170
+    },
+    {
+      "startMs": 13520,
+      "endMs": 13900,
+      "startChar": 170,
+      "endChar": 172
+    },
+    {
+      "startMs": 13900,
+      "endMs": 14280,
+      "startChar": 172,
+      "endChar": 190
+    },
+    {
+      "startMs": 14280,
+      "endMs": 15600,
+      "startChar": 190,
+      "endChar": 194
+    },
+    {
+      "startMs": 15600,
+      "endMs": 16320,
+      "startChar": 194,
+      "endChar": 199
+    },
+    {
+      "startMs": 16320,
+      "endMs": 16840,
+      "startChar": 199,
+      "endChar": 202
+    },
+    {
+      "startMs": 16840,
+      "endMs": 17160,
+      "startChar": 202,
+      "endChar": 217
+    },
+    {
+      "startMs": 17160,
+      "endMs": 17840,
+      "startChar": 217,
+      "endChar": 224
+    }
+  ]
+}

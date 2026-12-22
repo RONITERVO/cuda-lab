@@ -1,0 +1,296 @@
+{
+  "version": 1,
+  "externalId": "home.how-it-works",
+  "text": "Every lab puts a live hardware machine in your hands across three quick steps: Discover how it works, Break it on purpose to see the trap, then Master the fix. Whenever something turns red or feels tricky, I will jump in right away and walk you through it.",
+  "durationMs": 16520,
+  "cues": [
+    {
+      "startMs": 0,
+      "endMs": 75,
+      "startChar": 0,
+      "endChar": 6
+    },
+    {
+      "startMs": 75,
+      "endMs": 150,
+      "startChar": 6,
+      "endChar": 10
+    },
+    {
+      "startMs": 150,
+      "endMs": 225,
+      "startChar": 10,
+      "endChar": 15
+    },
+    {
+      "startMs": 225,
+      "endMs": 633,
+      "startChar": 15,
+      "endChar": 17
+    },
+    {
+      "startMs": 633,
+      "endMs": 1040,
+      "startChar": 17,
+      "endChar": 22
+    },
+    {
+      "startMs": 1040,
+      "endMs": 1600,
+      "startChar": 22,
+      "endChar": 31
+    },
+    {
+      "startMs": 1600,
+      "endMs": 1960,
+      "startChar": 31,
+      "endChar": 39
+    },
+    {
+      "startMs": 1960,
+      "endMs": 2140,
+      "startChar": 39,
+      "endChar": 42
+    },
+    {
+      "startMs": 2140,
+      "endMs": 2320,
+      "startChar": 42,
+      "endChar": 47
+    },
+    {
+      "startMs": 2320,
+      "endMs": 2560,
+      "startChar": 47,
+      "endChar": 53
+    },
+    {
+      "startMs": 2560,
+      "endMs": 3000,
+      "startChar": 53,
+      "endChar": 60
+    },
+    {
+      "startMs": 3000,
+      "endMs": 3520,
+      "startChar": 60,
+      "endChar": 66
+    },
+    {
+      "startMs": 3520,
+      "endMs": 3920,
+      "startChar": 66,
+      "endChar": 72
+    },
+    {
+      "startMs": 3920,
+      "endMs": 4240,
+      "startChar": 72,
+      "endChar": 79
+    },
+    {
+      "startMs": 4240,
+      "endMs": 4760,
+      "startChar": 79,
+      "endChar": 88
+    },
+    {
+      "startMs": 4760,
+      "endMs": 4835,
+      "startChar": 88,
+      "endChar": 92
+    },
+    {
+      "startMs": 4835,
+      "endMs": 5278,
+      "startChar": 92,
+      "endChar": 95
+    },
+    {
+      "startMs": 5278,
+      "endMs": 5720,
+      "startChar": 95,
+      "endChar": 102
+    },
+    {
+      "startMs": 5720,
+      "endMs": 6360,
+      "startChar": 102,
+      "endChar": 108
+    },
+    {
+      "startMs": 6360,
+      "endMs": 7000,
+      "startChar": 108,
+      "endChar": 111
+    },
+    {
+      "startMs": 7000,
+      "endMs": 7120,
+      "startChar": 111,
+      "endChar": 114
+    },
+    {
+      "startMs": 7120,
+      "endMs": 7240,
+      "startChar": 114,
+      "endChar": 122
+    },
+    {
+      "startMs": 7240,
+      "endMs": 7540,
+      "startChar": 122,
+      "endChar": 125
+    },
+    {
+      "startMs": 7540,
+      "endMs": 7840,
+      "startChar": 125,
+      "endChar": 129
+    },
+    {
+      "startMs": 7840,
+      "endMs": 7980,
+      "startChar": 129,
+      "endChar": 133
+    },
+    {
+      "startMs": 7980,
+      "endMs": 8120,
+      "startChar": 133,
+      "endChar": 139
+    },
+    {
+      "startMs": 8120,
+      "endMs": 8720,
+      "startChar": 139,
+      "endChar": 144
+    },
+    {
+      "startMs": 8720,
+      "endMs": 9360,
+      "startChar": 144,
+      "endChar": 151
+    },
+    {
+      "startMs": 9360,
+      "endMs": 9620,
+      "startChar": 151,
+      "endChar": 155
+    },
+    {
+      "startMs": 9620,
+      "endMs": 9880,
+      "startChar": 155,
+      "endChar": 160
+    },
+    {
+      "startMs": 9880,
+      "endMs": 10480,
+      "startChar": 160,
+      "endChar": 169
+    },
+    {
+      "startMs": 10480,
+      "endMs": 10555,
+      "startChar": 169,
+      "endChar": 179
+    },
+    {
+      "startMs": 10555,
+      "endMs": 10680,
+      "startChar": 179,
+      "endChar": 185
+    },
+    {
+      "startMs": 10680,
+      "endMs": 12160,
+      "startChar": 185,
+      "endChar": 189
+    },
+    {
+      "startMs": 12160,
+      "endMs": 12560,
+      "startChar": 189,
+      "endChar": 192
+    },
+    {
+      "startMs": 12560,
+      "endMs": 12760,
+      "startChar": 192,
+      "endChar": 198
+    },
+    {
+      "startMs": 12760,
+      "endMs": 13080,
+      "startChar": 198,
+      "endChar": 206
+    },
+    {
+      "startMs": 13080,
+      "endMs": 13320,
+      "startChar": 206,
+      "endChar": 208
+    },
+    {
+      "startMs": 13320,
+      "endMs": 13560,
+      "startChar": 208,
+      "endChar": 213
+    },
+    {
+      "startMs": 13560,
+      "endMs": 14200,
+      "startChar": 213,
+      "endChar": 218
+    },
+    {
+      "startMs": 14200,
+      "endMs": 14340,
+      "startChar": 218,
+      "endChar": 221
+    },
+    {
+      "startMs": 14340,
+      "endMs": 14480,
+      "startChar": 221,
+      "endChar": 227
+    },
+    {
+      "startMs": 14480,
+      "endMs": 14840,
+      "startChar": 227,
+      "endChar": 232
+    },
+    {
+      "startMs": 14840,
+      "endMs": 15240,
+      "startChar": 232,
+      "endChar": 236
+    },
+    {
+      "startMs": 15240,
+      "endMs": 15560,
+      "startChar": 236,
+      "endChar": 241
+    },
+    {
+      "startMs": 15560,
+      "endMs": 15660,
+      "startChar": 241,
+      "endChar": 245
+    },
+    {
+      "startMs": 15660,
+      "endMs": 15760,
+      "startChar": 245,
+      "endChar": 253
+    },
+    {
+      "startMs": 15760,
+      "endMs": 16080,
+      "startChar": 253,
+      "endChar": 256
+    }
+  ]
+}

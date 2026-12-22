@@ -1,0 +1,188 @@
+{
+  "version": 1,
+  "externalId": "lab-31.aha",
+  "text": "Ping-pong double buffering hides memory loads right behind active Tensor Core math. Next is your Module 8 Capstone: take the Nsight-style live profiler wheel and optimize real kernels past 150x.",
+  "durationMs": 14400,
+  "cues": [
+    {
+      "startMs": 0,
+      "endMs": 75,
+      "startChar": 0,
+      "endChar": 10
+    },
+    {
+      "startMs": 75,
+      "endMs": 150,
+      "startChar": 10,
+      "endChar": 17
+    },
+    {
+      "startMs": 150,
+      "endMs": 960,
+      "startChar": 17,
+      "endChar": 27
+    },
+    {
+      "startMs": 960,
+      "endMs": 1520,
+      "startChar": 27,
+      "endChar": 33
+    },
+    {
+      "startMs": 1520,
+      "endMs": 2000,
+      "startChar": 33,
+      "endChar": 40
+    },
+    {
+      "startMs": 2000,
+      "endMs": 2440,
+      "startChar": 40,
+      "endChar": 46
+    },
+    {
+      "startMs": 2440,
+      "endMs": 2880,
+      "startChar": 46,
+      "endChar": 52
+    },
+    {
+      "startMs": 2880,
+      "endMs": 3160,
+      "startChar": 52,
+      "endChar": 59
+    },
+    {
+      "startMs": 3160,
+      "endMs": 3600,
+      "startChar": 59,
+      "endChar": 66
+    },
+    {
+      "startMs": 3600,
+      "endMs": 4000,
+      "startChar": 66,
+      "endChar": 73
+    },
+    {
+      "startMs": 4000,
+      "endMs": 4320,
+      "startChar": 73,
+      "endChar": 78
+    },
+    {
+      "startMs": 4320,
+      "endMs": 4520,
+      "startChar": 78,
+      "endChar": 84
+    },
+    {
+      "startMs": 4520,
+      "endMs": 4920,
+      "startChar": 84,
+      "endChar": 89
+    },
+    {
+      "startMs": 4920,
+      "endMs": 5080,
+      "startChar": 89,
+      "endChar": 92
+    },
+    {
+      "startMs": 5080,
+      "endMs": 6080,
+      "startChar": 92,
+      "endChar": 97
+    },
+    {
+      "startMs": 6080,
+      "endMs": 6240,
+      "startChar": 97,
+      "endChar": 104
+    },
+    {
+      "startMs": 6240,
+      "endMs": 6800,
+      "startChar": 104,
+      "endChar": 106
+    },
+    {
+      "startMs": 6800,
+      "endMs": 7080,
+      "startChar": 106,
+      "endChar": 116
+    },
+    {
+      "startMs": 7080,
+      "endMs": 7760,
+      "startChar": 116,
+      "endChar": 121
+    },
+    {
+      "startMs": 7760,
+      "endMs": 7835,
+      "startChar": 121,
+      "endChar": 125
+    },
+    {
+      "startMs": 7835,
+      "endMs": 7910,
+      "startChar": 125,
+      "endChar": 138
+    },
+    {
+      "startMs": 7910,
+      "endMs": 9560,
+      "startChar": 138,
+      "endChar": 143
+    },
+    {
+      "startMs": 9560,
+      "endMs": 9880,
+      "startChar": 143,
+      "endChar": 152
+    },
+    {
+      "startMs": 9880,
+      "endMs": 10440,
+      "startChar": 152,
+      "endChar": 158
+    },
+    {
+      "startMs": 10440,
+      "endMs": 10840,
+      "startChar": 158,
+      "endChar": 162
+    },
+    {
+      "startMs": 10840,
+      "endMs": 11280,
+      "startChar": 162,
+      "endChar": 171
+    },
+    {
+      "startMs": 11280,
+      "endMs": 11840,
+      "startChar": 171,
+      "endChar": 176
+    },
+    {
+      "startMs": 11840,
+      "endMs": 12120,
+      "startChar": 176,
+      "endChar": 184
+    },
+    {
+      "startMs": 12120,
+      "endMs": 12600,
+      "startChar": 184,
+      "endChar": 189
+    },
+    {
+      "startMs": 12600,
+      "endMs": 13040,
+      "startChar": 189,
+      "endChar": 194
+    }
+  ]
+}

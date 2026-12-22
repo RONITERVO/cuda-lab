@@ -1,0 +1,248 @@
+{
+  "version": 1,
+  "externalId": "lab-20.s2.trap",
+  "text": "Pull your kernel back down to Vector Add territory near zero-point-zero-eight FLOPs per byte on the left, then switch Tensor Cores ON. Notice throughput increases by zero-point-zero percent — faster math engines sit starving when memory delivery is the bottleneck.",
+  "durationMs": 18040,
+  "cues": [
+    {
+      "startMs": 0,
+      "endMs": 451,
+      "startChar": 0,
+      "endChar": 5
+    },
+    {
+      "startMs": 451,
+      "endMs": 902,
+      "startChar": 5,
+      "endChar": 10
+    },
+    {
+      "startMs": 902,
+      "endMs": 1353,
+      "startChar": 10,
+      "endChar": 17
+    },
+    {
+      "startMs": 1353,
+      "endMs": 1804,
+      "startChar": 17,
+      "endChar": 22
+    },
+    {
+      "startMs": 1804,
+      "endMs": 2255,
+      "startChar": 22,
+      "endChar": 27
+    },
+    {
+      "startMs": 2255,
+      "endMs": 2706,
+      "startChar": 27,
+      "endChar": 30
+    },
+    {
+      "startMs": 2706,
+      "endMs": 3157,
+      "startChar": 30,
+      "endChar": 37
+    },
+    {
+      "startMs": 3157,
+      "endMs": 3608,
+      "startChar": 37,
+      "endChar": 41
+    },
+    {
+      "startMs": 3608,
+      "endMs": 4059,
+      "startChar": 41,
+      "endChar": 51
+    },
+    {
+      "startMs": 4059,
+      "endMs": 4510,
+      "startChar": 51,
+      "endChar": 56
+    },
+    {
+      "startMs": 4510,
+      "endMs": 4961,
+      "startChar": 56,
+      "endChar": 78
+    },
+    {
+      "startMs": 4961,
+      "endMs": 5412,
+      "startChar": 78,
+      "endChar": 84
+    },
+    {
+      "startMs": 5412,
+      "endMs": 5863,
+      "startChar": 84,
+      "endChar": 88
+    },
+    {
+      "startMs": 5863,
+      "endMs": 6314,
+      "startChar": 88,
+      "endChar": 93
+    },
+    {
+      "startMs": 6314,
+      "endMs": 6765,
+      "startChar": 93,
+      "endChar": 96
+    },
+    {
+      "startMs": 6765,
+      "endMs": 7216,
+      "startChar": 96,
+      "endChar": 100
+    },
+    {
+      "startMs": 7216,
+      "endMs": 7667,
+      "startChar": 100,
+      "endChar": 106
+    },
+    {
+      "startMs": 7667,
+      "endMs": 8118,
+      "startChar": 106,
+      "endChar": 111
+    },
+    {
+      "startMs": 8118,
+      "endMs": 8569,
+      "startChar": 111,
+      "endChar": 118
+    },
+    {
+      "startMs": 8569,
+      "endMs": 9020,
+      "startChar": 118,
+      "endChar": 125
+    },
+    {
+      "startMs": 9020,
+      "endMs": 9471,
+      "startChar": 125,
+      "endChar": 131
+    },
+    {
+      "startMs": 9471,
+      "endMs": 9922,
+      "startChar": 131,
+      "endChar": 135
+    },
+    {
+      "startMs": 9922,
+      "endMs": 10373,
+      "startChar": 135,
+      "endChar": 142
+    },
+    {
+      "startMs": 10373,
+      "endMs": 10824,
+      "startChar": 142,
+      "endChar": 153
+    },
+    {
+      "startMs": 10824,
+      "endMs": 11275,
+      "startChar": 153,
+      "endChar": 163
+    },
+    {
+      "startMs": 11275,
+      "endMs": 11726,
+      "startChar": 163,
+      "endChar": 166
+    },
+    {
+      "startMs": 11726,
+      "endMs": 12177,
+      "startChar": 166,
+      "endChar": 182
+    },
+    {
+      "startMs": 12177,
+      "endMs": 12628,
+      "startChar": 182,
+      "endChar": 190
+    },
+    {
+      "startMs": 12628,
+      "endMs": 13079,
+      "startChar": 190,
+      "endChar": 192
+    },
+    {
+      "startMs": 13079,
+      "endMs": 13530,
+      "startChar": 192,
+      "endChar": 199
+    },
+    {
+      "startMs": 13530,
+      "endMs": 13981,
+      "startChar": 199,
+      "endChar": 204
+    },
+    {
+      "startMs": 13981,
+      "endMs": 14432,
+      "startChar": 204,
+      "endChar": 212
+    },
+    {
+      "startMs": 14432,
+      "endMs": 14883,
+      "startChar": 212,
+      "endChar": 216
+    },
+    {
+      "startMs": 14883,
+      "endMs": 15334,
+      "startChar": 216,
+      "endChar": 225
+    },
+    {
+      "startMs": 15334,
+      "endMs": 15785,
+      "startChar": 225,
+      "endChar": 230
+    },
+    {
+      "startMs": 15785,
+      "endMs": 16236,
+      "startChar": 230,
+      "endChar": 237
+    },
+    {
+      "startMs": 16236,
+      "endMs": 16687,
+      "startChar": 237,
+      "endChar": 246
+    },
+    {
+      "startMs": 16687,
+      "endMs": 17138,
+      "startChar": 246,
+      "endChar": 249
+    },
+    {
+      "startMs": 17138,
+      "endMs": 17589,
+      "startChar": 249,
+      "endChar": 253
+    },
+    {
+      "startMs": 17589,
+      "endMs": 18040,
+      "startChar": 253,
+      "endChar": 264
+    }
+  ]
+}

@@ -1,0 +1,254 @@
+{
+  "version": 1,
+  "externalId": "lab-24.bridge",
+  "text": "This outer-product register blocking is the heart of cuBLAS and CUTLASS kernels. Every step of K loads a tiny column sliver of A and row sliver of B into registers and updates a sixty-four-cell accumulator grid at pure one-cycle ALU speed.",
+  "durationMs": 20280,
+  "cues": [
+    {
+      "startMs": 0,
+      "endMs": 75,
+      "startChar": 0,
+      "endChar": 5
+    },
+    {
+      "startMs": 75,
+      "endMs": 150,
+      "startChar": 5,
+      "endChar": 19
+    },
+    {
+      "startMs": 150,
+      "endMs": 1400,
+      "startChar": 19,
+      "endChar": 28
+    },
+    {
+      "startMs": 1400,
+      "endMs": 1880,
+      "startChar": 28,
+      "endChar": 37
+    },
+    {
+      "startMs": 1880,
+      "endMs": 2440,
+      "startChar": 37,
+      "endChar": 40
+    },
+    {
+      "startMs": 2440,
+      "endMs": 2760,
+      "startChar": 40,
+      "endChar": 44
+    },
+    {
+      "startMs": 2760,
+      "endMs": 3000,
+      "startChar": 44,
+      "endChar": 50
+    },
+    {
+      "startMs": 3000,
+      "endMs": 3600,
+      "startChar": 50,
+      "endChar": 53
+    },
+    {
+      "startMs": 3600,
+      "endMs": 3800,
+      "startChar": 53,
+      "endChar": 60
+    },
+    {
+      "startMs": 3800,
+      "endMs": 4520,
+      "startChar": 60,
+      "endChar": 64
+    },
+    {
+      "startMs": 4520,
+      "endMs": 4800,
+      "startChar": 64,
+      "endChar": 72
+    },
+    {
+      "startMs": 4800,
+      "endMs": 5240,
+      "startChar": 72,
+      "endChar": 81
+    },
+    {
+      "startMs": 5240,
+      "endMs": 5760,
+      "startChar": 81,
+      "endChar": 87
+    },
+    {
+      "startMs": 5760,
+      "endMs": 5835,
+      "startChar": 87,
+      "endChar": 92
+    },
+    {
+      "startMs": 5835,
+      "endMs": 5910,
+      "startChar": 92,
+      "endChar": 95
+    },
+    {
+      "startMs": 5910,
+      "endMs": 5985,
+      "startChar": 95,
+      "endChar": 97
+    },
+    {
+      "startMs": 5985,
+      "endMs": 7760,
+      "startChar": 97,
+      "endChar": 103
+    },
+    {
+      "startMs": 7760,
+      "endMs": 7960,
+      "startChar": 103,
+      "endChar": 105
+    },
+    {
+      "startMs": 7960,
+      "endMs": 8160,
+      "startChar": 105,
+      "endChar": 110
+    },
+    {
+      "startMs": 8160,
+      "endMs": 8960,
+      "startChar": 110,
+      "endChar": 117
+    },
+    {
+      "startMs": 8960,
+      "endMs": 9440,
+      "startChar": 117,
+      "endChar": 124
+    },
+    {
+      "startMs": 9440,
+      "endMs": 9880,
+      "startChar": 124,
+      "endChar": 127
+    },
+    {
+      "startMs": 9880,
+      "endMs": 10160,
+      "startChar": 127,
+      "endChar": 129
+    },
+    {
+      "startMs": 10160,
+      "endMs": 10480,
+      "startChar": 129,
+      "endChar": 133
+    },
+    {
+      "startMs": 10480,
+      "endMs": 11000,
+      "startChar": 133,
+      "endChar": 137
+    },
+    {
+      "startMs": 11000,
+      "endMs": 11240,
+      "startChar": 137,
+      "endChar": 144
+    },
+    {
+      "startMs": 11240,
+      "endMs": 11720,
+      "startChar": 144,
+      "endChar": 147
+    },
+    {
+      "startMs": 11720,
+      "endMs": 11880,
+      "startChar": 147,
+      "endChar": 149
+    },
+    {
+      "startMs": 11880,
+      "endMs": 12280,
+      "startChar": 149,
+      "endChar": 154
+    },
+    {
+      "startMs": 12280,
+      "endMs": 12800,
+      "startChar": 154,
+      "endChar": 164
+    },
+    {
+      "startMs": 12800,
+      "endMs": 13520,
+      "startChar": 164,
+      "endChar": 168
+    },
+    {
+      "startMs": 13520,
+      "endMs": 13920,
+      "startChar": 168,
+      "endChar": 176
+    },
+    {
+      "startMs": 13920,
+      "endMs": 14600,
+      "startChar": 176,
+      "endChar": 178
+    },
+    {
+      "startMs": 14600,
+      "endMs": 14720,
+      "startChar": 178,
+      "endChar": 194
+    },
+    {
+      "startMs": 14720,
+      "endMs": 16080,
+      "startChar": 194,
+      "endChar": 206
+    },
+    {
+      "startMs": 16080,
+      "endMs": 16840,
+      "startChar": 206,
+      "endChar": 211
+    },
+    {
+      "startMs": 16840,
+      "endMs": 17240,
+      "startChar": 211,
+      "endChar": 214
+    },
+    {
+      "startMs": 17240,
+      "endMs": 17640,
+      "startChar": 214,
+      "endChar": 219
+    },
+    {
+      "startMs": 17640,
+      "endMs": 18160,
+      "startChar": 219,
+      "endChar": 229
+    },
+    {
+      "startMs": 18160,
+      "endMs": 19080,
+      "startChar": 229,
+      "endChar": 233
+    },
+    {
+      "startMs": 19080,
+      "endMs": 19600,
+      "startChar": 233,
+      "endChar": 239
+    }
+  ]
+}

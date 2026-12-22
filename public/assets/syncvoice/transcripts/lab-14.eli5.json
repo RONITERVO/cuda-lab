@@ -1,0 +1,314 @@
+{
+  "version": 1,
+  "externalId": "lab-14.eli5",
+  "text": "Transposing a grid means turning every horizontal row into a vertical column. If thirty-two helpers read smoothly across Row Zero together, they now have to run to thirty-two separate aisles to paste Column Zero — fix the pickup and you break the drop-off, fix the drop-off and you break the pickup.",
+  "durationMs": 21760,
+  "cues": [
+    {
+      "startMs": 0,
+      "endMs": 75,
+      "startChar": 0,
+      "endChar": 12
+    },
+    {
+      "startMs": 75,
+      "endMs": 150,
+      "startChar": 12,
+      "endChar": 14
+    },
+    {
+      "startMs": 150,
+      "endMs": 960,
+      "startChar": 14,
+      "endChar": 19
+    },
+    {
+      "startMs": 960,
+      "endMs": 1520,
+      "startChar": 19,
+      "endChar": 25
+    },
+    {
+      "startMs": 1520,
+      "endMs": 2000,
+      "startChar": 25,
+      "endChar": 33
+    },
+    {
+      "startMs": 2000,
+      "endMs": 2480,
+      "startChar": 33,
+      "endChar": 39
+    },
+    {
+      "startMs": 2480,
+      "endMs": 3000,
+      "startChar": 39,
+      "endChar": 50
+    },
+    {
+      "startMs": 3000,
+      "endMs": 3800,
+      "startChar": 50,
+      "endChar": 54
+    },
+    {
+      "startMs": 3800,
+      "endMs": 4320,
+      "startChar": 54,
+      "endChar": 59
+    },
+    {
+      "startMs": 4320,
+      "endMs": 4580,
+      "startChar": 59,
+      "endChar": 61
+    },
+    {
+      "startMs": 4580,
+      "endMs": 4840,
+      "startChar": 61,
+      "endChar": 70
+    },
+    {
+      "startMs": 4840,
+      "endMs": 5400,
+      "startChar": 70,
+      "endChar": 78
+    },
+    {
+      "startMs": 5400,
+      "endMs": 5960,
+      "startChar": 78,
+      "endChar": 81
+    },
+    {
+      "startMs": 5960,
+      "endMs": 6080,
+      "startChar": 81,
+      "endChar": 92
+    },
+    {
+      "startMs": 6080,
+      "endMs": 7440,
+      "startChar": 92,
+      "endChar": 100
+    },
+    {
+      "startMs": 7440,
+      "endMs": 8000,
+      "startChar": 100,
+      "endChar": 105
+    },
+    {
+      "startMs": 8000,
+      "endMs": 8320,
+      "startChar": 105,
+      "endChar": 114
+    },
+    {
+      "startMs": 8320,
+      "endMs": 9120,
+      "startChar": 114,
+      "endChar": 121
+    },
+    {
+      "startMs": 9120,
+      "endMs": 9600,
+      "startChar": 121,
+      "endChar": 125
+    },
+    {
+      "startMs": 9600,
+      "endMs": 9840,
+      "startChar": 125,
+      "endChar": 130
+    },
+    {
+      "startMs": 9840,
+      "endMs": 10320,
+      "startChar": 130,
+      "endChar": 140
+    },
+    {
+      "startMs": 10320,
+      "endMs": 10640,
+      "startChar": 140,
+      "endChar": 145
+    },
+    {
+      "startMs": 10640,
+      "endMs": 10960,
+      "startChar": 145,
+      "endChar": 149
+    },
+    {
+      "startMs": 10960,
+      "endMs": 11035,
+      "startChar": 149,
+      "endChar": 154
+    },
+    {
+      "startMs": 11035,
+      "endMs": 11478,
+      "startChar": 154,
+      "endChar": 157
+    },
+    {
+      "startMs": 11478,
+      "endMs": 11920,
+      "startChar": 157,
+      "endChar": 161
+    },
+    {
+      "startMs": 11920,
+      "endMs": 12140,
+      "startChar": 161,
+      "endChar": 164
+    },
+    {
+      "startMs": 12140,
+      "endMs": 12360,
+      "startChar": 164,
+      "endChar": 175
+    },
+    {
+      "startMs": 12360,
+      "endMs": 13200,
+      "startChar": 175,
+      "endChar": 184
+    },
+    {
+      "startMs": 13200,
+      "endMs": 13720,
+      "startChar": 184,
+      "endChar": 191
+    },
+    {
+      "startMs": 13720,
+      "endMs": 14200,
+      "startChar": 191,
+      "endChar": 194
+    },
+    {
+      "startMs": 14200,
+      "endMs": 14360,
+      "startChar": 194,
+      "endChar": 200
+    },
+    {
+      "startMs": 14360,
+      "endMs": 14840,
+      "startChar": 200,
+      "endChar": 207
+    },
+    {
+      "startMs": 14840,
+      "endMs": 15200,
+      "startChar": 207,
+      "endChar": 212
+    },
+    {
+      "startMs": 15200,
+      "endMs": 15460,
+      "startChar": 212,
+      "endChar": 214
+    },
+    {
+      "startMs": 15460,
+      "endMs": 15720,
+      "startChar": 214,
+      "endChar": 218
+    },
+    {
+      "startMs": 15720,
+      "endMs": 16080,
+      "startChar": 218,
+      "endChar": 222
+    },
+    {
+      "startMs": 16080,
+      "endMs": 16440,
+      "startChar": 222,
+      "endChar": 229
+    },
+    {
+      "startMs": 16440,
+      "endMs": 17160,
+      "startChar": 229,
+      "endChar": 233
+    },
+    {
+      "startMs": 17160,
+      "endMs": 17320,
+      "startChar": 233,
+      "endChar": 237
+    },
+    {
+      "startMs": 17320,
+      "endMs": 17480,
+      "startChar": 237,
+      "endChar": 243
+    },
+    {
+      "startMs": 17480,
+      "endMs": 17740,
+      "startChar": 243,
+      "endChar": 247
+    },
+    {
+      "startMs": 17740,
+      "endMs": 18000,
+      "startChar": 247,
+      "endChar": 257
+    },
+    {
+      "startMs": 18000,
+      "endMs": 18720,
+      "startChar": 257,
+      "endChar": 261
+    },
+    {
+      "startMs": 18720,
+      "endMs": 19020,
+      "startChar": 261,
+      "endChar": 265
+    },
+    {
+      "startMs": 19020,
+      "endMs": 19320,
+      "startChar": 265,
+      "endChar": 274
+    },
+    {
+      "startMs": 19320,
+      "endMs": 20120,
+      "startChar": 274,
+      "endChar": 278
+    },
+    {
+      "startMs": 20120,
+      "endMs": 20320,
+      "startChar": 278,
+      "endChar": 282
+    },
+    {
+      "startMs": 20320,
+      "endMs": 20520,
+      "startChar": 282,
+      "endChar": 288
+    },
+    {
+      "startMs": 20520,
+      "endMs": 20780,
+      "startChar": 288,
+      "endChar": 292
+    },
+    {
+      "startMs": 20780,
+      "endMs": 21040,
+      "startChar": 292,
+      "endChar": 299
+    }
+  ]
+}

@@ -1,0 +1,212 @@
+{
+  "version": 1,
+  "externalId": "lab-08.s3.fix",
+  "text": "Wire every slot cleanly in order — cudaMalloc, Host-to-Device copy, the double-underscore global qualifier on the kernel, the triple-chevron launch, the index less than N guard, and Device-to-Host copy — then execute the pipeline.",
+  "durationMs": 17160,
+  "cues": [
+    {
+      "startMs": 0,
+      "endMs": 75,
+      "startChar": 0,
+      "endChar": 5
+    },
+    {
+      "startMs": 75,
+      "endMs": 150,
+      "startChar": 5,
+      "endChar": 11
+    },
+    {
+      "startMs": 150,
+      "endMs": 1000,
+      "startChar": 11,
+      "endChar": 16
+    },
+    {
+      "startMs": 1000,
+      "endMs": 1400,
+      "startChar": 16,
+      "endChar": 24
+    },
+    {
+      "startMs": 1400,
+      "endMs": 2120,
+      "startChar": 24,
+      "endChar": 27
+    },
+    {
+      "startMs": 2120,
+      "endMs": 2320,
+      "startChar": 27,
+      "endChar": 33
+    },
+    {
+      "startMs": 2320,
+      "endMs": 2540,
+      "startChar": 33,
+      "endChar": 35
+    },
+    {
+      "startMs": 2540,
+      "endMs": 2760,
+      "startChar": 35,
+      "endChar": 47
+    },
+    {
+      "startMs": 2760,
+      "endMs": 4000,
+      "startChar": 47,
+      "endChar": 62
+    },
+    {
+      "startMs": 4000,
+      "endMs": 5080,
+      "startChar": 62,
+      "endChar": 68
+    },
+    {
+      "startMs": 5080,
+      "endMs": 5320,
+      "startChar": 68,
+      "endChar": 72
+    },
+    {
+      "startMs": 5320,
+      "endMs": 5560,
+      "startChar": 72,
+      "endChar": 90
+    },
+    {
+      "startMs": 5560,
+      "endMs": 5635,
+      "startChar": 90,
+      "endChar": 97
+    },
+    {
+      "startMs": 5635,
+      "endMs": 7160,
+      "startChar": 97,
+      "endChar": 107
+    },
+    {
+      "startMs": 7160,
+      "endMs": 8200,
+      "startChar": 107,
+      "endChar": 110
+    },
+    {
+      "startMs": 8200,
+      "endMs": 8280,
+      "startChar": 110,
+      "endChar": 114
+    },
+    {
+      "startMs": 8280,
+      "endMs": 8360,
+      "startChar": 114,
+      "endChar": 122
+    },
+    {
+      "startMs": 8360,
+      "endMs": 8640,
+      "startChar": 122,
+      "endChar": 126
+    },
+    {
+      "startMs": 8640,
+      "endMs": 8920,
+      "startChar": 126,
+      "endChar": 141
+    },
+    {
+      "startMs": 8920,
+      "endMs": 10280,
+      "startChar": 141,
+      "endChar": 149
+    },
+    {
+      "startMs": 10280,
+      "endMs": 10520,
+      "startChar": 149,
+      "endChar": 153
+    },
+    {
+      "startMs": 10520,
+      "endMs": 10760,
+      "startChar": 153,
+      "endChar": 159
+    },
+    {
+      "startMs": 10760,
+      "endMs": 11800,
+      "startChar": 159,
+      "endChar": 164
+    },
+    {
+      "startMs": 11800,
+      "endMs": 12120,
+      "startChar": 164,
+      "endChar": 169
+    },
+    {
+      "startMs": 12120,
+      "endMs": 12360,
+      "startChar": 169,
+      "endChar": 171
+    },
+    {
+      "startMs": 12360,
+      "endMs": 12680,
+      "startChar": 171,
+      "endChar": 178
+    },
+    {
+      "startMs": 12680,
+      "endMs": 13160,
+      "startChar": 178,
+      "endChar": 182
+    },
+    {
+      "startMs": 13160,
+      "endMs": 13240,
+      "startChar": 182,
+      "endChar": 197
+    },
+    {
+      "startMs": 13240,
+      "endMs": 14480,
+      "startChar": 197,
+      "endChar": 202
+    },
+    {
+      "startMs": 14480,
+      "endMs": 14960,
+      "startChar": 202,
+      "endChar": 204
+    },
+    {
+      "startMs": 14960,
+      "endMs": 15035,
+      "startChar": 204,
+      "endChar": 209
+    },
+    {
+      "startMs": 15035,
+      "endMs": 15680,
+      "startChar": 209,
+      "endChar": 217
+    },
+    {
+      "startMs": 15680,
+      "endMs": 16000,
+      "startChar": 217,
+      "endChar": 221
+    },
+    {
+      "startMs": 16000,
+      "endMs": 16320,
+      "startChar": 221,
+      "endChar": 230
+    }
+  ]
+}

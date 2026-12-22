@@ -1649,3 +1649,441 @@ input[type='range']::-moz-range-thumb {
   overflow: hidden;
   text-overflow: ellipsis;
 }
+
+/* ==========================================================================
+   Movable Overscreen Silicon Pet & Cute Speech Bubble Copilot
+   ========================================================================== */
+.copilot-overlay-root {
+  position: fixed;
+  inset: 0;
+  z-index: 80;
+  pointer-events: none;
+}
+
+.copilot-pet-handle {
+  position: fixed;
+  width: 56px;
+  height: 56px;
+  padding: 0;
+  border-radius: 14px;
+  pointer-events: auto;
+  touch-action: none;
+  user-select: none;
+  cursor: grab;
+  filter: drop-shadow(0 8px 22px rgba(0, 0, 0, 0.65));
+  transition: transform 0.16s ease;
+}
+
+.copilot-pet-handle:hover {
+  transform: translateY(-2px);
+}
+
+.copilot-pet-handle.dragging {
+  cursor: grabbing;
+  transform: scale(1.06);
+  transition: none;
+}
+
+@keyframes petFloat {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-2.5px); }
+}
+
+@keyframes petEqBounce {
+  0%, 100% { transform: scaleY(0.45); }
+  50% { transform: scaleY(1); }
+}
+
+@keyframes petScanSweep {
+  0%, 100% { transform: translateX(0); }
+  50% { transform: translateX(10px); }
+}
+
+@keyframes sensorPulse {
+  0%, 100% { opacity: 1; transform: scale(1); }
+  50% { opacity: 0.45; transform: scale(0.84); }
+}
+
+@keyframes bubblePopIn {
+  0% { opacity: 0; transform: translateY(6px) scale(0.97); }
+  100% { opacity: 1; transform: translateY(0) scale(1); }
+}
+
+.silicon-pet-body {
+  width: 56px;
+  height: 56px;
+  animation: petFloat 3.4s ease-in-out infinite;
+}
+
+.silicon-pet-body.mood-spotted-bug,
+.silicon-pet-body.mood-cheering {
+  animation-duration: 1.8s;
+}
+
+.pet-eq {
+  transform-box: fill-box;
+  transform-origin: center bottom;
+  animation: petEqBounce 0.48s ease-in-out infinite;
+}
+.pet-eq.b2 { animation-delay: 0.11s; }
+.pet-eq.b3 { animation-delay: 0.22s; }
+.pet-eq.b4 { animation-delay: 0.33s; }
+
+.pet-scan-dot {
+  animation: petScanSweep 0.9s ease-in-out infinite;
+}
+
+/* Cute Floating Speech Bubble */
+.copilot-bubble {
+  position: fixed;
+  pointer-events: auto;
+  background: rgba(18, 18, 18, 0.97);
+  backdrop-filter: blur(14px);
+  border: 1px solid #353535;
+  border-radius: 14px;
+  box-shadow: 0 16px 44px rgba(0, 0, 0, 0.68), 0 0 0 1px rgba(255, 255, 255, 0.03) inset;
+  display: flex;
+  flex-direction: column;
+  animation: bubblePopIn 0.18s ease-out 1;
+}
+
+.copilot-bubble.mood-speaking,
+.copilot-bubble.mood-cheering {
+  border-color: rgba(118, 185, 0, 0.55);
+}
+
+.copilot-bubble.mood-spotted-bug {
+  border-color: rgba(242, 177, 52, 0.6);
+}
+
+.copilot-bubble.mood-observing {
+  border-color: rgba(78, 168, 222, 0.5);
+}
+
+/* Directional Speech Tail / Beak */
+.copilot-bubble-tail {
+  position: absolute;
+  width: 12px;
+  height: 12px;
+  background: #141414;
+  border-right: 1px solid #353535;
+  border-bottom: 1px solid #353535;
+  pointer-events: none;
+}
+
+.copilot-bubble.mood-speaking .copilot-bubble-tail,
+.copilot-bubble.mood-cheering .copilot-bubble-tail {
+  border-color: rgba(118, 185, 0, 0.55);
+}
+
+.copilot-bubble.mood-spotted-bug .copilot-bubble-tail {
+  border-color: rgba(242, 177, 52, 0.6);
+}
+
+.copilot-bubble.mood-observing .copilot-bubble-tail {
+  border-color: rgba(78, 168, 222, 0.5);
+}
+
+.copilot-bubble-tail.down {
+  bottom: -7px;
+  background: #161616;
+  transform: rotate(45deg);
+}
+
+.copilot-bubble-tail.up {
+  top: -7px;
+  background: #151515;
+  transform: rotate(-135deg);
+}
+
+/* Draggable Live Observer Status Collar */
+.copilot-bubble-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 8px 10px 8px 12px;
+  background: #151515;
+  border-bottom: 1px solid #262626;
+  border-radius: 14px 14px 0 0;
+  cursor: grab;
+  touch-action: none;
+  user-select: none;
+}
+
+.copilot-bubble-head:active {
+  cursor: grabbing;
+}
+
+.copilot-status-pill {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  min-width: 0;
+  flex: 1;
+}
+
+.copilot-sensor-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--brand);
+  flex-shrink: 0;
+  animation: sensorPulse 1.8s ease-in-out infinite;
+}
+
+.copilot-sensor-dot.mood-observing {
+  background: var(--c-reg);
+  animation-duration: 0.9s;
+}
+
+.copilot-sensor-dot.mood-spotted-bug {
+  background: var(--c-warn);
+  animation-duration: 0.75s;
+}
+
+.copilot-sensor-dot.mood-speaking,
+.copilot-sensor-dot.mood-cheering {
+  background: var(--brand);
+  animation-duration: 0.8s;
+}
+
+.copilot-status-text {
+  font-size: 11.5px;
+  font-weight: 600;
+  color: var(--text-secondary);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.copilot-ctrl-btn {
+  width: 26px;
+  height: 26px;
+  border-radius: 5px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--text-muted);
+  border: 1px solid transparent;
+  transition: background 0.12s, color 0.12s, border-color 0.12s;
+}
+
+.copilot-ctrl-btn:hover {
+  background: #242424;
+  color: var(--text-primary);
+}
+
+.copilot-ctrl-btn.active {
+  color: var(--brand);
+  background: rgba(118, 185, 0, 0.1);
+  border-color: rgba(118, 185, 0, 0.3);
+}
+
+/* Word-Synchronized Karaoke Transcript */
+.copilot-transcript-box {
+  padding: 11px 13px 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+}
+
+.copilot-transcript {
+  font-size: 13.5px;
+  line-height: 1.56;
+  color: #dcdcdc;
+  max-height: 132px;
+  overflow-y: auto;
+  padding-right: 2px;
+}
+
+.copilot-word {
+  cursor: pointer;
+  border-radius: 3px;
+  transition: background 0.08s, color 0.08s;
+}
+
+.copilot-word:hover {
+  color: #ffffff;
+  background: rgba(255, 255, 255, 0.07);
+}
+
+.copilot-word.spoken {
+  color: #f4f4f4;
+}
+
+.copilot-word.current {
+  color: #ffffff;
+  background: rgba(118, 185, 0, 0.28);
+  box-shadow: 0 1px 0 var(--brand);
+}
+
+.copilot-audio-bar {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.copilot-play-btn {
+  height: 26px;
+  padding: 0 10px;
+  border-radius: 99px;
+  background: var(--brand);
+  color: #000;
+  font-size: 11.5px;
+  font-weight: 600;
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  flex-shrink: 0;
+  transition: background 0.12s;
+}
+
+.copilot-play-btn:hover {
+  background: var(--brand-hover);
+}
+
+.copilot-play-btn.playing {
+  background: #282828;
+  color: var(--text-primary);
+  border: 1px solid #3f3f3f;
+}
+
+.copilot-scrub-track {
+  flex: 1;
+  height: 5px;
+  border-radius: 3px;
+  background: #292929;
+  cursor: pointer;
+  overflow: hidden;
+}
+
+.copilot-scrub-fill {
+  height: 100%;
+  background: var(--brand);
+  border-radius: 3px;
+  transition: width 0.08s linear;
+}
+
+/* Max-3 Zero-Typing Choice Stack */
+.copilot-choices {
+  padding: 9px 11px 11px;
+  background: #161616;
+  border-top: 1px solid #262626;
+  border-radius: 0 0 14px 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.copilot-choice-btn {
+  width: 100%;
+  min-height: 33px;
+  padding: 6px 10px;
+  border-radius: 8px;
+  background: #1e1e1e;
+  border: 1px solid #2f2f2f;
+  color: var(--text-primary);
+  font-size: 12.5px;
+  font-weight: 500;
+  text-align: left;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  line-height: 1.3;
+  transition: background 0.12s, border-color 0.12s, transform 0.08s;
+}
+
+.copilot-choice-btn svg {
+  color: var(--text-muted);
+  flex-shrink: 0;
+}
+
+.copilot-choice-btn:hover {
+  background: #262626;
+  border-color: #484848;
+}
+
+.copilot-choice-btn:active {
+  transform: scale(0.99);
+}
+
+.copilot-choice-btn.primary {
+  background: rgba(118, 185, 0, 0.11);
+  border-color: rgba(118, 185, 0, 0.45);
+  color: #f4fae8;
+}
+
+.copilot-choice-btn.primary svg {
+  color: var(--brand);
+}
+
+.copilot-choice-btn.primary:hover {
+  background: rgba(118, 185, 0, 0.18);
+  border-color: var(--brand);
+}
+
+/* Compact Floating Observer Thought-Pill when minimized */
+.copilot-mini-pill {
+  position: fixed;
+  pointer-events: auto;
+  height: 32px;
+  max-width: min(230px, calc(100vw - 88px));
+  padding: 0 11px;
+  border-radius: 99px;
+  background: rgba(20, 20, 20, 0.95);
+  backdrop-filter: blur(10px);
+  border: 1px solid #383838;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.55);
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  color: var(--text-secondary);
+  transition: border-color 0.15s, transform 0.12s;
+}
+
+.copilot-mini-pill:hover {
+  border-color: var(--brand);
+  color: var(--text-primary);
+  transform: translateY(-1px);
+}
+
+.copilot-mini-pill.mood-spotted-bug {
+  border-color: rgba(242, 177, 52, 0.65);
+  color: #faefd2;
+}
+
+.copilot-mini-pill.mood-cheering,
+.copilot-mini-pill.mood-speaking {
+  border-color: rgba(118, 185, 0, 0.6);
+  color: #eef7dc;
+}
+
+.copilot-mini-text {
+  font-size: 11.5px;
+  font-weight: 600;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+@media (max-width: 640px) {
+  .copilot-mini-pill {
+    max-width: 122px;
+    height: 28px;
+    padding: 0 9px;
+  }
+  .copilot-mini-text {
+    font-size: 10.5px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .silicon-pet-body,
+  .pet-eq,
+  .pet-scan-dot,
+  .copilot-sensor-dot,
+  .copilot-bubble {
+    animation: none !important;
+  }
+}

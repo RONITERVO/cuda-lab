@@ -1,0 +1,182 @@
+{
+  "version": 1,
+  "externalId": "lab-30.bridge",
+  "text": "This mixed-precision pattern — FP16 or BF16 matrix inputs accumulated into FP32 via SASS HMMA instructions — is the exact engine powering modern deep learning training and LLM inference.",
+  "durationMs": 18280,
+  "cues": [
+    {
+      "startMs": 0,
+      "endMs": 75,
+      "startChar": 0,
+      "endChar": 5
+    },
+    {
+      "startMs": 75,
+      "endMs": 150,
+      "startChar": 5,
+      "endChar": 21
+    },
+    {
+      "startMs": 150,
+      "endMs": 1400,
+      "startChar": 21,
+      "endChar": 29
+    },
+    {
+      "startMs": 1400,
+      "endMs": 1920,
+      "startChar": 29,
+      "endChar": 31
+    },
+    {
+      "startMs": 1920,
+      "endMs": 2000,
+      "startChar": 31,
+      "endChar": 36
+    },
+    {
+      "startMs": 2000,
+      "endMs": 3520,
+      "startChar": 36,
+      "endChar": 39
+    },
+    {
+      "startMs": 3520,
+      "endMs": 3840,
+      "startChar": 39,
+      "endChar": 44
+    },
+    {
+      "startMs": 3840,
+      "endMs": 4840,
+      "startChar": 44,
+      "endChar": 51
+    },
+    {
+      "startMs": 4840,
+      "endMs": 5280,
+      "startChar": 51,
+      "endChar": 58
+    },
+    {
+      "startMs": 5280,
+      "endMs": 5840,
+      "startChar": 58,
+      "endChar": 70
+    },
+    {
+      "startMs": 5840,
+      "endMs": 6960,
+      "startChar": 70,
+      "endChar": 75
+    },
+    {
+      "startMs": 6960,
+      "endMs": 7360,
+      "startChar": 75,
+      "endChar": 80
+    },
+    {
+      "startMs": 7360,
+      "endMs": 8640,
+      "startChar": 80,
+      "endChar": 84
+    },
+    {
+      "startMs": 8640,
+      "endMs": 9120,
+      "startChar": 84,
+      "endChar": 89
+    },
+    {
+      "startMs": 9120,
+      "endMs": 10520,
+      "startChar": 89,
+      "endChar": 94
+    },
+    {
+      "startMs": 10520,
+      "endMs": 11600,
+      "startChar": 94,
+      "endChar": 107
+    },
+    {
+      "startMs": 11600,
+      "endMs": 12000,
+      "startChar": 107,
+      "endChar": 109
+    },
+    {
+      "startMs": 12000,
+      "endMs": 12400,
+      "startChar": 109,
+      "endChar": 112
+    },
+    {
+      "startMs": 12400,
+      "endMs": 12480,
+      "startChar": 112,
+      "endChar": 116
+    },
+    {
+      "startMs": 12480,
+      "endMs": 13160,
+      "startChar": 116,
+      "endChar": 122
+    },
+    {
+      "startMs": 13160,
+      "endMs": 13880,
+      "startChar": 122,
+      "endChar": 129
+    },
+    {
+      "startMs": 13880,
+      "endMs": 14440,
+      "startChar": 129,
+      "endChar": 138
+    },
+    {
+      "startMs": 14440,
+      "endMs": 15040,
+      "startChar": 138,
+      "endChar": 145
+    },
+    {
+      "startMs": 15040,
+      "endMs": 15440,
+      "startChar": 145,
+      "endChar": 150
+    },
+    {
+      "startMs": 15440,
+      "endMs": 15720,
+      "startChar": 150,
+      "endChar": 159
+    },
+    {
+      "startMs": 15720,
+      "endMs": 16040,
+      "startChar": 159,
+      "endChar": 168
+    },
+    {
+      "startMs": 16040,
+      "endMs": 16560,
+      "startChar": 168,
+      "endChar": 172
+    },
+    {
+      "startMs": 16560,
+      "endMs": 16960,
+      "startChar": 172,
+      "endChar": 176
+    },
+    {
+      "startMs": 16960,
+      "endMs": 17480,
+      "startChar": 176,
+      "endChar": 186
+    }
+  ]
+}

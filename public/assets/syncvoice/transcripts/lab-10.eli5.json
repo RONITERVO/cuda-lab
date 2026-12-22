@@ -1,0 +1,338 @@
+{
+  "version": 1,
+  "externalId": "lab-10.eli5",
+  "text": "Suppose sixty-four travelers arrive mixed up — half going to the beach, half to the mountains — and board two thirty-two-seat buses at random. Both buses now have to drive to the beach AND the mountains; if we sort riders onto a Beach Bus and a Mountain Bus first, each bus makes just one trip.",
+  "durationMs": 21400,
+  "cues": [
+    {
+      "startMs": 0,
+      "endMs": 75,
+      "startChar": 0,
+      "endChar": 8
+    },
+    {
+      "startMs": 75,
+      "endMs": 150,
+      "startChar": 8,
+      "endChar": 19
+    },
+    {
+      "startMs": 150,
+      "endMs": 1600,
+      "startChar": 19,
+      "endChar": 29
+    },
+    {
+      "startMs": 1600,
+      "endMs": 2160,
+      "startChar": 29,
+      "endChar": 36
+    },
+    {
+      "startMs": 2160,
+      "endMs": 2640,
+      "startChar": 36,
+      "endChar": 42
+    },
+    {
+      "startMs": 2640,
+      "endMs": 2960,
+      "startChar": 42,
+      "endChar": 45
+    },
+    {
+      "startMs": 2960,
+      "endMs": 3320,
+      "startChar": 45,
+      "endChar": 47
+    },
+    {
+      "startMs": 3320,
+      "endMs": 3560,
+      "startChar": 47,
+      "endChar": 52
+    },
+    {
+      "startMs": 3560,
+      "endMs": 3920,
+      "startChar": 52,
+      "endChar": 58
+    },
+    {
+      "startMs": 3920,
+      "endMs": 4060,
+      "startChar": 58,
+      "endChar": 61
+    },
+    {
+      "startMs": 4060,
+      "endMs": 4200,
+      "startChar": 61,
+      "endChar": 65
+    },
+    {
+      "startMs": 4200,
+      "endMs": 4400,
+      "startChar": 65,
+      "endChar": 72
+    },
+    {
+      "startMs": 4400,
+      "endMs": 4960,
+      "startChar": 72,
+      "endChar": 77
+    },
+    {
+      "startMs": 4960,
+      "endMs": 5160,
+      "startChar": 77,
+      "endChar": 80
+    },
+    {
+      "startMs": 5160,
+      "endMs": 5360,
+      "startChar": 80,
+      "endChar": 84
+    },
+    {
+      "startMs": 5360,
+      "endMs": 5560,
+      "startChar": 84,
+      "endChar": 94
+    },
+    {
+      "startMs": 5560,
+      "endMs": 6120,
+      "startChar": 94,
+      "endChar": 96
+    },
+    {
+      "startMs": 6120,
+      "endMs": 6200,
+      "startChar": 96,
+      "endChar": 100
+    },
+    {
+      "startMs": 6200,
+      "endMs": 6720,
+      "startChar": 100,
+      "endChar": 106
+    },
+    {
+      "startMs": 6720,
+      "endMs": 7160,
+      "startChar": 106,
+      "endChar": 110
+    },
+    {
+      "startMs": 7160,
+      "endMs": 7480,
+      "startChar": 110,
+      "endChar": 126
+    },
+    {
+      "startMs": 7480,
+      "endMs": 8520,
+      "startChar": 126,
+      "endChar": 132
+    },
+    {
+      "startMs": 8520,
+      "endMs": 9000,
+      "startChar": 132,
+      "endChar": 135
+    },
+    {
+      "startMs": 9000,
+      "endMs": 9200,
+      "startChar": 135,
+      "endChar": 143
+    },
+    {
+      "startMs": 9200,
+      "endMs": 9680,
+      "startChar": 143,
+      "endChar": 148
+    },
+    {
+      "startMs": 9680,
+      "endMs": 9760,
+      "startChar": 148,
+      "endChar": 154
+    },
+    {
+      "startMs": 9760,
+      "endMs": 9835,
+      "startChar": 154,
+      "endChar": 158
+    },
+    {
+      "startMs": 9835,
+      "endMs": 11520,
+      "startChar": 158,
+      "endChar": 163
+    },
+    {
+      "startMs": 11520,
+      "endMs": 11620,
+      "startChar": 163,
+      "endChar": 166
+    },
+    {
+      "startMs": 11620,
+      "endMs": 11720,
+      "startChar": 166,
+      "endChar": 172
+    },
+    {
+      "startMs": 11720,
+      "endMs": 12000,
+      "startChar": 172,
+      "endChar": 175
+    },
+    {
+      "startMs": 12000,
+      "endMs": 12280,
+      "startChar": 175,
+      "endChar": 179
+    },
+    {
+      "startMs": 12280,
+      "endMs": 12560,
+      "startChar": 179,
+      "endChar": 185
+    },
+    {
+      "startMs": 12560,
+      "endMs": 13120,
+      "startChar": 185,
+      "endChar": 189
+    },
+    {
+      "startMs": 13120,
+      "endMs": 13320,
+      "startChar": 189,
+      "endChar": 193
+    },
+    {
+      "startMs": 13320,
+      "endMs": 13520,
+      "startChar": 193,
+      "endChar": 204
+    },
+    {
+      "startMs": 13520,
+      "endMs": 14200,
+      "startChar": 204,
+      "endChar": 207
+    },
+    {
+      "startMs": 14200,
+      "endMs": 14280,
+      "startChar": 207,
+      "endChar": 210
+    },
+    {
+      "startMs": 14280,
+      "endMs": 14355,
+      "startChar": 210,
+      "endChar": 215
+    },
+    {
+      "startMs": 14355,
+      "endMs": 15480,
+      "startChar": 215,
+      "endChar": 222
+    },
+    {
+      "startMs": 15480,
+      "endMs": 15920,
+      "startChar": 222,
+      "endChar": 227
+    },
+    {
+      "startMs": 15920,
+      "endMs": 16280,
+      "startChar": 227,
+      "endChar": 229
+    },
+    {
+      "startMs": 16280,
+      "endMs": 16360,
+      "startChar": 229,
+      "endChar": 235
+    },
+    {
+      "startMs": 16360,
+      "endMs": 16760,
+      "startChar": 235,
+      "endChar": 239
+    },
+    {
+      "startMs": 16760,
+      "endMs": 17200,
+      "startChar": 239,
+      "endChar": 243
+    },
+    {
+      "startMs": 17200,
+      "endMs": 17380,
+      "startChar": 243,
+      "endChar": 245
+    },
+    {
+      "startMs": 17380,
+      "endMs": 17560,
+      "startChar": 245,
+      "endChar": 254
+    },
+    {
+      "startMs": 17560,
+      "endMs": 18000,
+      "startChar": 254,
+      "endChar": 258
+    },
+    {
+      "startMs": 18000,
+      "endMs": 18280,
+      "startChar": 258,
+      "endChar": 265
+    },
+    {
+      "startMs": 18280,
+      "endMs": 18800,
+      "startChar": 265,
+      "endChar": 270
+    },
+    {
+      "startMs": 18800,
+      "endMs": 19280,
+      "startChar": 270,
+      "endChar": 274
+    },
+    {
+      "startMs": 19280,
+      "endMs": 19680,
+      "startChar": 274,
+      "endChar": 280
+    },
+    {
+      "startMs": 19680,
+      "endMs": 20120,
+      "startChar": 280,
+      "endChar": 285
+    },
+    {
+      "startMs": 20120,
+      "endMs": 20520,
+      "startChar": 285,
+      "endChar": 289
+    },
+    {
+      "startMs": 20520,
+      "endMs": 20760,
+      "startChar": 289,
+      "endChar": 294
+    }
+  ]
+}

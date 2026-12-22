@@ -11,6 +11,7 @@ Inspired by the visual intuition and optimization climb of Zachary Huang's *"Giv
 - **Zero Narrative Lectures & Zero Typing:** Every lab puts a live simulated GPU instrument directly in your hands (`Explore -> Break -> Diagnose -> Fix -> Feel the Speedup`) using 100% touch/mouse manipulation.
 - **No Flashcards or Generic Quizzes:** Every single concept has its own unique hardware machine backed by a deterministic Virtual GPU, Memory Transaction & SIMT Tensor Engine (`src/sim/`, `src/backend/`).
 - **Live Multi-GPU Silicon Switcher:** Swap mid-lab between **Reference GPU**, **Laptop RTX 4060M**, **Desktop RTX 4090**, **NVIDIA A100**, and **NVIDIA H100** to watch HBM bandwidth roofs, ridge points, SRAM capacities, and VRAM limits shift in real time.
+- **Movable Overscreen ELI5 Voice Copilot ("Core"):** An always-present, freely draggable Silicon Pet companion (`src/copilot/`) with an adaptive speech bubble, live observer telemetry status (`Observing`, `Spotted it`, `Quick tip`, `Speaking`, `Cheering`), word-by-word synchronized transcripts, and **max-3 zero-typing clickable choices** backed by **235 pre-scripted, pre-recorded Gemini native-audio MP3 clips** (`public/assets/syncvoice/`).
 - **Dual CUDA C++ ↔ NVIDIA SASS Disassembler:** Every lab includes a synchronized code inspector that toggles between high-level CUDA C++ and compiled GPU SASS machine instructions (`LDG.E.128`, `LDS.U`, `BAR.SYNC`, `SHFL.DOWN.PT`, `HMMA.16816.F32`, `UTMALSG`) with SM execution pipe & cycle latency tags.
 - **8-Axis Skill Radar & Signed Classroom Receipts:**
   - Resilient dual `localStorage` + `IndexedDB` persistence + installable **Offline Mobile PWA** (`manifest.webmanifest` + `sw.js`).
@@ -41,10 +42,11 @@ Inspired by the visual intuition and optimization climb of Zachary Huang's *"Giv
 ```bash
 npm install
 npm test          # Run all 35 Virtual GPU, SIMT Tensor, SASS & Signed Receipt unit tests
-npm run dev       # Start local dev server
-npm run build     # Type-check and build static GitHub Pages bundle into ./dist
-npm run preview   # Preview the production static build locally
-npm run audit:e2e # Headless Chromium verification of all 36 labs + 6 ramps (mobile & desktop)
+npm run dev           # Start local dev server
+npm run voice:extract # Deterministically extract .syncvoice/project.json (235 spoken lines)
+npm run build         # Type-check and build static GitHub Pages bundle into ./dist
+npm run preview       # Preview the production static build locally
+npm run audit:e2e     # Headless Chromium verification of all 36 labs, 6 ramps & movable Voice Copilot
 ```
 
 ---

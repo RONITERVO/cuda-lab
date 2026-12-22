@@ -1,0 +1,248 @@
+{
+  "version": 1,
+  "externalId": "ramp-floats.guide",
+  "text": "Tap eighty thousand while FP16 is selected and watch it spill over into Infinity because five exponent bits top out at sixty-five thousand five hundred four. Then tap BF16 to see how eight exponent bits keep huge AI sums safe.",
+  "durationMs": 20360,
+  "cues": [
+    {
+      "startMs": 0,
+      "endMs": 75,
+      "startChar": 0,
+      "endChar": 4
+    },
+    {
+      "startMs": 75,
+      "endMs": 150,
+      "startChar": 4,
+      "endChar": 11
+    },
+    {
+      "startMs": 150,
+      "endMs": 960,
+      "startChar": 11,
+      "endChar": 20
+    },
+    {
+      "startMs": 960,
+      "endMs": 1760,
+      "startChar": 20,
+      "endChar": 26
+    },
+    {
+      "startMs": 1760,
+      "endMs": 2120,
+      "startChar": 26,
+      "endChar": 31
+    },
+    {
+      "startMs": 2120,
+      "endMs": 3240,
+      "startChar": 31,
+      "endChar": 34
+    },
+    {
+      "startMs": 3240,
+      "endMs": 3400,
+      "startChar": 34,
+      "endChar": 43
+    },
+    {
+      "startMs": 3400,
+      "endMs": 4080,
+      "startChar": 43,
+      "endChar": 47
+    },
+    {
+      "startMs": 4080,
+      "endMs": 4560,
+      "startChar": 47,
+      "endChar": 53
+    },
+    {
+      "startMs": 4560,
+      "endMs": 4700,
+      "startChar": 53,
+      "endChar": 56
+    },
+    {
+      "startMs": 4700,
+      "endMs": 4840,
+      "startChar": 56,
+      "endChar": 62
+    },
+    {
+      "startMs": 4840,
+      "endMs": 5600,
+      "startChar": 62,
+      "endChar": 67
+    },
+    {
+      "startMs": 5600,
+      "endMs": 6000,
+      "startChar": 67,
+      "endChar": 72
+    },
+    {
+      "startMs": 6000,
+      "endMs": 6440,
+      "startChar": 72,
+      "endChar": 81
+    },
+    {
+      "startMs": 6440,
+      "endMs": 7280,
+      "startChar": 81,
+      "endChar": 89
+    },
+    {
+      "startMs": 7280,
+      "endMs": 7960,
+      "startChar": 89,
+      "endChar": 94
+    },
+    {
+      "startMs": 7960,
+      "endMs": 8520,
+      "startChar": 94,
+      "endChar": 103
+    },
+    {
+      "startMs": 8520,
+      "endMs": 9080,
+      "startChar": 103,
+      "endChar": 108
+    },
+    {
+      "startMs": 9080,
+      "endMs": 9480,
+      "startChar": 108,
+      "endChar": 112
+    },
+    {
+      "startMs": 9480,
+      "endMs": 9840,
+      "startChar": 112,
+      "endChar": 116
+    },
+    {
+      "startMs": 9840,
+      "endMs": 10120,
+      "startChar": 116,
+      "endChar": 119
+    },
+    {
+      "startMs": 10120,
+      "endMs": 10360,
+      "startChar": 119,
+      "endChar": 130
+    },
+    {
+      "startMs": 10360,
+      "endMs": 11040,
+      "startChar": 130,
+      "endChar": 139
+    },
+    {
+      "startMs": 11040,
+      "endMs": 11600,
+      "startChar": 139,
+      "endChar": 144
+    },
+    {
+      "startMs": 11600,
+      "endMs": 11920,
+      "startChar": 144,
+      "endChar": 152
+    },
+    {
+      "startMs": 11920,
+      "endMs": 12200,
+      "startChar": 152,
+      "endChar": 158
+    },
+    {
+      "startMs": 12200,
+      "endMs": 12560,
+      "startChar": 158,
+      "endChar": 163
+    },
+    {
+      "startMs": 12560,
+      "endMs": 12640,
+      "startChar": 163,
+      "endChar": 167
+    },
+    {
+      "startMs": 12640,
+      "endMs": 12720,
+      "startChar": 167,
+      "endChar": 172
+    },
+    {
+      "startMs": 12720,
+      "endMs": 15320,
+      "startChar": 172,
+      "endChar": 175
+    },
+    {
+      "startMs": 15320,
+      "endMs": 15600,
+      "startChar": 175,
+      "endChar": 179
+    },
+    {
+      "startMs": 15600,
+      "endMs": 15800,
+      "startChar": 179,
+      "endChar": 183
+    },
+    {
+      "startMs": 15800,
+      "endMs": 16160,
+      "startChar": 183,
+      "endChar": 189
+    },
+    {
+      "startMs": 16160,
+      "endMs": 16520,
+      "startChar": 189,
+      "endChar": 198
+    },
+    {
+      "startMs": 16520,
+      "endMs": 17080,
+      "startChar": 198,
+      "endChar": 203
+    },
+    {
+      "startMs": 17080,
+      "endMs": 17440,
+      "startChar": 203,
+      "endChar": 208
+    },
+    {
+      "startMs": 17440,
+      "endMs": 17920,
+      "startChar": 208,
+      "endChar": 213
+    },
+    {
+      "startMs": 17920,
+      "endMs": 18560,
+      "startChar": 213,
+      "endChar": 216
+    },
+    {
+      "startMs": 18560,
+      "endMs": 18960,
+      "startChar": 216,
+      "endChar": 221
+    },
+    {
+      "startMs": 18960,
+      "endMs": 19560,
+      "startChar": 221,
+      "endChar": 226
+    }
+  ]
+}

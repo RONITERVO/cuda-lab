@@ -1,0 +1,164 @@
+{
+  "version": 1,
+  "externalId": "lab-35.bridge",
+  "text": "This asynchronous producer-consumer warp specialization with TMA and circular mbarrier rings is the exact architecture behind CUTLASS 3 and FlashAttention-3 on NVIDIA Hopper and Blackwell GPUs.",
+  "durationMs": 15880,
+  "cues": [
+    {
+      "startMs": 0,
+      "endMs": 75,
+      "startChar": 0,
+      "endChar": 5
+    },
+    {
+      "startMs": 75,
+      "endMs": 150,
+      "startChar": 5,
+      "endChar": 18
+    },
+    {
+      "startMs": 150,
+      "endMs": 1560,
+      "startChar": 18,
+      "endChar": 36
+    },
+    {
+      "startMs": 1560,
+      "endMs": 3040,
+      "startChar": 36,
+      "endChar": 41
+    },
+    {
+      "startMs": 3040,
+      "endMs": 3480,
+      "startChar": 41,
+      "endChar": 56
+    },
+    {
+      "startMs": 3480,
+      "endMs": 4560,
+      "startChar": 56,
+      "endChar": 61
+    },
+    {
+      "startMs": 4560,
+      "endMs": 4840,
+      "startChar": 61,
+      "endChar": 65
+    },
+    {
+      "startMs": 4840,
+      "endMs": 5560,
+      "startChar": 65,
+      "endChar": 69
+    },
+    {
+      "startMs": 5560,
+      "endMs": 5800,
+      "startChar": 69,
+      "endChar": 78
+    },
+    {
+      "startMs": 5800,
+      "endMs": 6440,
+      "startChar": 78,
+      "endChar": 87
+    },
+    {
+      "startMs": 6440,
+      "endMs": 7120,
+      "startChar": 87,
+      "endChar": 93
+    },
+    {
+      "startMs": 7120,
+      "endMs": 7600,
+      "startChar": 93,
+      "endChar": 96
+    },
+    {
+      "startMs": 7600,
+      "endMs": 8120,
+      "startChar": 96,
+      "endChar": 100
+    },
+    {
+      "startMs": 8120,
+      "endMs": 8320,
+      "startChar": 100,
+      "endChar": 106
+    },
+    {
+      "startMs": 8320,
+      "endMs": 9000,
+      "startChar": 106,
+      "endChar": 119
+    },
+    {
+      "startMs": 9000,
+      "endMs": 9760,
+      "startChar": 119,
+      "endChar": 126
+    },
+    {
+      "startMs": 9760,
+      "endMs": 10240,
+      "startChar": 126,
+      "endChar": 134
+    },
+    {
+      "startMs": 10240,
+      "endMs": 10840,
+      "startChar": 134,
+      "endChar": 136
+    },
+    {
+      "startMs": 10840,
+      "endMs": 11240,
+      "startChar": 136,
+      "endChar": 140
+    },
+    {
+      "startMs": 11240,
+      "endMs": 11800,
+      "startChar": 140,
+      "endChar": 157
+    },
+    {
+      "startMs": 11800,
+      "endMs": 12960,
+      "startChar": 157,
+      "endChar": 160
+    },
+    {
+      "startMs": 12960,
+      "endMs": 13280,
+      "startChar": 160,
+      "endChar": 167
+    },
+    {
+      "startMs": 13280,
+      "endMs": 13840,
+      "startChar": 167,
+      "endChar": 174
+    },
+    {
+      "startMs": 13840,
+      "endMs": 14320,
+      "startChar": 174,
+      "endChar": 178
+    },
+    {
+      "startMs": 14320,
+      "endMs": 14560,
+      "startChar": 178,
+      "endChar": 188
+    },
+    {
+      "startMs": 14560,
+      "endMs": 14960,
+      "startChar": 188,
+      "endChar": 193
+    }
+  ]
+}

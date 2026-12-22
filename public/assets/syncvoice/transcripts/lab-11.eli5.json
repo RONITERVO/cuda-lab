@@ -1,0 +1,338 @@
+{
+  "version": 1,
+  "externalId": "lab-11.eli5",
+  "text": "Imagine handing eight LEGO kits to builders, where Kit Three secretly needs a wheel glued inside Kit Two first. If a small table builds Kit One, then Two, then Three in order, you get lucky — but the moment a big factory builds them out of order, Kit Three grabs an empty wheel and crashes.",
+  "durationMs": 22200,
+  "cues": [
+    {
+      "startMs": 0,
+      "endMs": 75,
+      "startChar": 0,
+      "endChar": 8
+    },
+    {
+      "startMs": 75,
+      "endMs": 150,
+      "startChar": 8,
+      "endChar": 16
+    },
+    {
+      "startMs": 150,
+      "endMs": 1280,
+      "startChar": 16,
+      "endChar": 22
+    },
+    {
+      "startMs": 1280,
+      "endMs": 1640,
+      "startChar": 22,
+      "endChar": 27
+    },
+    {
+      "startMs": 1640,
+      "endMs": 2000,
+      "startChar": 27,
+      "endChar": 32
+    },
+    {
+      "startMs": 2000,
+      "endMs": 2160,
+      "startChar": 32,
+      "endChar": 35
+    },
+    {
+      "startMs": 2160,
+      "endMs": 2320,
+      "startChar": 35,
+      "endChar": 45
+    },
+    {
+      "startMs": 2320,
+      "endMs": 2920,
+      "startChar": 45,
+      "endChar": 51
+    },
+    {
+      "startMs": 2920,
+      "endMs": 3080,
+      "startChar": 51,
+      "endChar": 55
+    },
+    {
+      "startMs": 3080,
+      "endMs": 3840,
+      "startChar": 55,
+      "endChar": 61
+    },
+    {
+      "startMs": 3840,
+      "endMs": 4480,
+      "startChar": 61,
+      "endChar": 70
+    },
+    {
+      "startMs": 4480,
+      "endMs": 5240,
+      "startChar": 70,
+      "endChar": 76
+    },
+    {
+      "startMs": 5240,
+      "endMs": 5420,
+      "startChar": 76,
+      "endChar": 78
+    },
+    {
+      "startMs": 5420,
+      "endMs": 5600,
+      "startChar": 78,
+      "endChar": 84
+    },
+    {
+      "startMs": 5600,
+      "endMs": 6240,
+      "startChar": 84,
+      "endChar": 90
+    },
+    {
+      "startMs": 6240,
+      "endMs": 6680,
+      "startChar": 90,
+      "endChar": 97
+    },
+    {
+      "startMs": 6680,
+      "endMs": 7200,
+      "startChar": 97,
+      "endChar": 101
+    },
+    {
+      "startMs": 7200,
+      "endMs": 7480,
+      "startChar": 101,
+      "endChar": 105
+    },
+    {
+      "startMs": 7480,
+      "endMs": 7720,
+      "startChar": 105,
+      "endChar": 112
+    },
+    {
+      "startMs": 7720,
+      "endMs": 8000,
+      "startChar": 112,
+      "endChar": 115
+    },
+    {
+      "startMs": 8000,
+      "endMs": 8280,
+      "startChar": 115,
+      "endChar": 117
+    },
+    {
+      "startMs": 8280,
+      "endMs": 8360,
+      "startChar": 117,
+      "endChar": 123
+    },
+    {
+      "startMs": 8360,
+      "endMs": 9360,
+      "startChar": 123,
+      "endChar": 129
+    },
+    {
+      "startMs": 9360,
+      "endMs": 9840,
+      "startChar": 129,
+      "endChar": 136
+    },
+    {
+      "startMs": 9840,
+      "endMs": 10240,
+      "startChar": 136,
+      "endChar": 140
+    },
+    {
+      "startMs": 10240,
+      "endMs": 10520,
+      "startChar": 140,
+      "endChar": 145
+    },
+    {
+      "startMs": 10520,
+      "endMs": 10960,
+      "startChar": 145,
+      "endChar": 150
+    },
+    {
+      "startMs": 10960,
+      "endMs": 11400,
+      "startChar": 150,
+      "endChar": 155
+    },
+    {
+      "startMs": 11400,
+      "endMs": 11880,
+      "startChar": 155,
+      "endChar": 160
+    },
+    {
+      "startMs": 11880,
+      "endMs": 12200,
+      "startChar": 160,
+      "endChar": 166
+    },
+    {
+      "startMs": 12200,
+      "endMs": 12420,
+      "startChar": 166,
+      "endChar": 169
+    },
+    {
+      "startMs": 12420,
+      "endMs": 12640,
+      "startChar": 169,
+      "endChar": 176
+    },
+    {
+      "startMs": 12640,
+      "endMs": 12920,
+      "startChar": 176,
+      "endChar": 180
+    },
+    {
+      "startMs": 12920,
+      "endMs": 13200,
+      "startChar": 180,
+      "endChar": 184
+    },
+    {
+      "startMs": 13200,
+      "endMs": 13480,
+      "startChar": 184,
+      "endChar": 190
+    },
+    {
+      "startMs": 13480,
+      "endMs": 13760,
+      "startChar": 190,
+      "endChar": 192
+    },
+    {
+      "startMs": 13760,
+      "endMs": 13920,
+      "startChar": 192,
+      "endChar": 196
+    },
+    {
+      "startMs": 13920,
+      "endMs": 14080,
+      "startChar": 196,
+      "endChar": 200
+    },
+    {
+      "startMs": 14080,
+      "endMs": 14240,
+      "startChar": 200,
+      "endChar": 207
+    },
+    {
+      "startMs": 14240,
+      "endMs": 14840,
+      "startChar": 207,
+      "endChar": 209
+    },
+    {
+      "startMs": 14840,
+      "endMs": 15440,
+      "startChar": 209,
+      "endChar": 213
+    },
+    {
+      "startMs": 15440,
+      "endMs": 16040,
+      "startChar": 213,
+      "endChar": 221
+    },
+    {
+      "startMs": 16040,
+      "endMs": 16680,
+      "startChar": 221,
+      "endChar": 228
+    },
+    {
+      "startMs": 16680,
+      "endMs": 17040,
+      "startChar": 228,
+      "endChar": 233
+    },
+    {
+      "startMs": 17040,
+      "endMs": 17320,
+      "startChar": 233,
+      "endChar": 237
+    },
+    {
+      "startMs": 17320,
+      "endMs": 17420,
+      "startChar": 237,
+      "endChar": 240
+    },
+    {
+      "startMs": 17420,
+      "endMs": 17520,
+      "startChar": 240,
+      "endChar": 247
+    },
+    {
+      "startMs": 17520,
+      "endMs": 18040,
+      "startChar": 247,
+      "endChar": 251
+    },
+    {
+      "startMs": 18040,
+      "endMs": 18120,
+      "startChar": 251,
+      "endChar": 257
+    },
+    {
+      "startMs": 18120,
+      "endMs": 19000,
+      "startChar": 257,
+      "endChar": 263
+    },
+    {
+      "startMs": 19000,
+      "endMs": 19520,
+      "startChar": 263,
+      "endChar": 266
+    },
+    {
+      "startMs": 19520,
+      "endMs": 19800,
+      "startChar": 266,
+      "endChar": 272
+    },
+    {
+      "startMs": 19800,
+      "endMs": 20240,
+      "startChar": 272,
+      "endChar": 278
+    },
+    {
+      "startMs": 20240,
+      "endMs": 20680,
+      "startChar": 278,
+      "endChar": 282
+    },
+    {
+      "startMs": 20680,
+      "endMs": 21280,
+      "startChar": 282,
+      "endChar": 290
+    }
+  ]
+}

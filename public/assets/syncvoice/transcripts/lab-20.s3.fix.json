@@ -1,0 +1,272 @@
+{
+  "version": 1,
+  "externalId": "lab-20.s3.fix",
+  "text": "Push Arithmetic Intensity past one hundred sixty FLOPs per byte on the right by reusing every fetched byte heavily, AND switch Tensor Cores ON to climb all the way up onto the golden Tensor Core ceiling. Try swapping GPUs in the top bar too.",
+  "durationMs": 18400,
+  "cues": [
+    {
+      "startMs": 0,
+      "endMs": 75,
+      "startChar": 0,
+      "endChar": 5
+    },
+    {
+      "startMs": 75,
+      "endMs": 150,
+      "startChar": 5,
+      "endChar": 16
+    },
+    {
+      "startMs": 150,
+      "endMs": 1200,
+      "startChar": 16,
+      "endChar": 26
+    },
+    {
+      "startMs": 1200,
+      "endMs": 1920,
+      "startChar": 26,
+      "endChar": 31
+    },
+    {
+      "startMs": 1920,
+      "endMs": 2520,
+      "startChar": 31,
+      "endChar": 35
+    },
+    {
+      "startMs": 2520,
+      "endMs": 2800,
+      "startChar": 35,
+      "endChar": 43
+    },
+    {
+      "startMs": 2800,
+      "endMs": 3200,
+      "startChar": 43,
+      "endChar": 49
+    },
+    {
+      "startMs": 3200,
+      "endMs": 3640,
+      "startChar": 49,
+      "endChar": 55
+    },
+    {
+      "startMs": 3640,
+      "endMs": 4120,
+      "startChar": 55,
+      "endChar": 59
+    },
+    {
+      "startMs": 4120,
+      "endMs": 4360,
+      "startChar": 59,
+      "endChar": 64
+    },
+    {
+      "startMs": 4360,
+      "endMs": 4760,
+      "startChar": 64,
+      "endChar": 67
+    },
+    {
+      "startMs": 4760,
+      "endMs": 4860,
+      "startChar": 67,
+      "endChar": 71
+    },
+    {
+      "startMs": 4860,
+      "endMs": 4960,
+      "startChar": 71,
+      "endChar": 77
+    },
+    {
+      "startMs": 4960,
+      "endMs": 5600,
+      "startChar": 77,
+      "endChar": 80
+    },
+    {
+      "startMs": 5600,
+      "endMs": 6000,
+      "startChar": 80,
+      "endChar": 88
+    },
+    {
+      "startMs": 6000,
+      "endMs": 6960,
+      "startChar": 88,
+      "endChar": 94
+    },
+    {
+      "startMs": 6960,
+      "endMs": 7440,
+      "startChar": 94,
+      "endChar": 102
+    },
+    {
+      "startMs": 7440,
+      "endMs": 7920,
+      "startChar": 102,
+      "endChar": 107
+    },
+    {
+      "startMs": 7920,
+      "endMs": 8320,
+      "startChar": 107,
+      "endChar": 116
+    },
+    {
+      "startMs": 8320,
+      "endMs": 8920,
+      "startChar": 116,
+      "endChar": 120
+    },
+    {
+      "startMs": 8920,
+      "endMs": 9000,
+      "startChar": 120,
+      "endChar": 127
+    },
+    {
+      "startMs": 9000,
+      "endMs": 10160,
+      "startChar": 127,
+      "endChar": 134
+    },
+    {
+      "startMs": 10160,
+      "endMs": 10560,
+      "startChar": 134,
+      "endChar": 140
+    },
+    {
+      "startMs": 10560,
+      "endMs": 10920,
+      "startChar": 140,
+      "endChar": 143
+    },
+    {
+      "startMs": 10920,
+      "endMs": 11100,
+      "startChar": 143,
+      "endChar": 146
+    },
+    {
+      "startMs": 11100,
+      "endMs": 11280,
+      "startChar": 146,
+      "endChar": 152
+    },
+    {
+      "startMs": 11280,
+      "endMs": 11880,
+      "startChar": 152,
+      "endChar": 156
+    },
+    {
+      "startMs": 11880,
+      "endMs": 12060,
+      "startChar": 156,
+      "endChar": 160
+    },
+    {
+      "startMs": 12060,
+      "endMs": 12240,
+      "startChar": 160,
+      "endChar": 164
+    },
+    {
+      "startMs": 12240,
+      "endMs": 12640,
+      "startChar": 164,
+      "endChar": 167
+    },
+    {
+      "startMs": 12640,
+      "endMs": 13000,
+      "startChar": 167,
+      "endChar": 172
+    },
+    {
+      "startMs": 13000,
+      "endMs": 13180,
+      "startChar": 172,
+      "endChar": 176
+    },
+    {
+      "startMs": 13180,
+      "endMs": 13360,
+      "startChar": 176,
+      "endChar": 183
+    },
+    {
+      "startMs": 13360,
+      "endMs": 14000,
+      "startChar": 183,
+      "endChar": 190
+    },
+    {
+      "startMs": 14000,
+      "endMs": 14400,
+      "startChar": 190,
+      "endChar": 195
+    },
+    {
+      "startMs": 14400,
+      "endMs": 14720,
+      "startChar": 195,
+      "endChar": 204
+    },
+    {
+      "startMs": 14720,
+      "endMs": 15320,
+      "startChar": 204,
+      "endChar": 208
+    },
+    {
+      "startMs": 15320,
+      "endMs": 15400,
+      "startChar": 208,
+      "endChar": 217
+    },
+    {
+      "startMs": 15400,
+      "endMs": 16520,
+      "startChar": 217,
+      "endChar": 222
+    },
+    {
+      "startMs": 16520,
+      "endMs": 16860,
+      "startChar": 222,
+      "endChar": 225
+    },
+    {
+      "startMs": 16860,
+      "endMs": 17200,
+      "startChar": 225,
+      "endChar": 229
+    },
+    {
+      "startMs": 17200,
+      "endMs": 17440,
+      "startChar": 229,
+      "endChar": 233
+    },
+    {
+      "startMs": 17440,
+      "endMs": 17640,
+      "startChar": 233,
+      "endChar": 237
+    },
+    {
+      "startMs": 17640,
+      "endMs": 17840,
+      "startChar": 237,
+      "endChar": 241
+    }
+  ]
+}

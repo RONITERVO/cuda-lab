@@ -1,0 +1,236 @@
+{
+  "version": 1,
+  "externalId": "lab-32.s2.trap",
+  "text": "Now select Conv 5x5 at the top. Naive convolution re-reads twenty-five overlapping neighbor pixels from slow HBM for every pixel; turn on Coalescing, Shared Halo Tile, Bank Padding, Register Coarsening, float4, and Async Prefetch to pass eighteen X.",
+  "durationMs": 21160,
+  "cues": [
+    {
+      "startMs": 0,
+      "endMs": 75,
+      "startChar": 0,
+      "endChar": 4
+    },
+    {
+      "startMs": 75,
+      "endMs": 150,
+      "startChar": 4,
+      "endChar": 11
+    },
+    {
+      "startMs": 150,
+      "endMs": 1120,
+      "startChar": 11,
+      "endChar": 16
+    },
+    {
+      "startMs": 1120,
+      "endMs": 1560,
+      "startChar": 16,
+      "endChar": 20
+    },
+    {
+      "startMs": 1560,
+      "endMs": 2000,
+      "startChar": 20,
+      "endChar": 23
+    },
+    {
+      "startMs": 2000,
+      "endMs": 2440,
+      "startChar": 23,
+      "endChar": 27
+    },
+    {
+      "startMs": 2440,
+      "endMs": 2640,
+      "startChar": 27,
+      "endChar": 32
+    },
+    {
+      "startMs": 2640,
+      "endMs": 3120,
+      "startChar": 32,
+      "endChar": 38
+    },
+    {
+      "startMs": 3120,
+      "endMs": 4240,
+      "startChar": 38,
+      "endChar": 50
+    },
+    {
+      "startMs": 4240,
+      "endMs": 5080,
+      "startChar": 50,
+      "endChar": 59
+    },
+    {
+      "startMs": 5080,
+      "endMs": 5840,
+      "startChar": 59,
+      "endChar": 71
+    },
+    {
+      "startMs": 5840,
+      "endMs": 6920,
+      "startChar": 71,
+      "endChar": 83
+    },
+    {
+      "startMs": 6920,
+      "endMs": 7640,
+      "startChar": 83,
+      "endChar": 92
+    },
+    {
+      "startMs": 7640,
+      "endMs": 7960,
+      "startChar": 92,
+      "endChar": 99
+    },
+    {
+      "startMs": 7960,
+      "endMs": 8440,
+      "startChar": 99,
+      "endChar": 104
+    },
+    {
+      "startMs": 8440,
+      "endMs": 8680,
+      "startChar": 104,
+      "endChar": 109
+    },
+    {
+      "startMs": 8680,
+      "endMs": 9120,
+      "startChar": 109,
+      "endChar": 113
+    },
+    {
+      "startMs": 9120,
+      "endMs": 9500,
+      "startChar": 113,
+      "endChar": 117
+    },
+    {
+      "startMs": 9500,
+      "endMs": 9880,
+      "startChar": 117,
+      "endChar": 123
+    },
+    {
+      "startMs": 9880,
+      "endMs": 10320,
+      "startChar": 123,
+      "endChar": 130
+    },
+    {
+      "startMs": 10320,
+      "endMs": 10800,
+      "startChar": 130,
+      "endChar": 135
+    },
+    {
+      "startMs": 10800,
+      "endMs": 10875,
+      "startChar": 135,
+      "endChar": 138
+    },
+    {
+      "startMs": 10875,
+      "endMs": 10950,
+      "startChar": 138,
+      "endChar": 150
+    },
+    {
+      "startMs": 10950,
+      "endMs": 12720,
+      "startChar": 150,
+      "endChar": 157
+    },
+    {
+      "startMs": 12720,
+      "endMs": 13280,
+      "startChar": 157,
+      "endChar": 162
+    },
+    {
+      "startMs": 13280,
+      "endMs": 13600,
+      "startChar": 162,
+      "endChar": 168
+    },
+    {
+      "startMs": 13600,
+      "endMs": 14120,
+      "startChar": 168,
+      "endChar": 173
+    },
+    {
+      "startMs": 14120,
+      "endMs": 14760,
+      "startChar": 173,
+      "endChar": 182
+    },
+    {
+      "startMs": 14760,
+      "endMs": 15280,
+      "startChar": 182,
+      "endChar": 191
+    },
+    {
+      "startMs": 15280,
+      "endMs": 16080,
+      "startChar": 191,
+      "endChar": 203
+    },
+    {
+      "startMs": 16080,
+      "endMs": 16800,
+      "startChar": 203,
+      "endChar": 211
+    },
+    {
+      "startMs": 16800,
+      "endMs": 17760,
+      "startChar": 211,
+      "endChar": 215
+    },
+    {
+      "startMs": 17760,
+      "endMs": 18360,
+      "startChar": 215,
+      "endChar": 221
+    },
+    {
+      "startMs": 18360,
+      "endMs": 18840,
+      "startChar": 221,
+      "endChar": 230
+    },
+    {
+      "startMs": 18840,
+      "endMs": 19140,
+      "startChar": 230,
+      "endChar": 233
+    },
+    {
+      "startMs": 19140,
+      "endMs": 19440,
+      "startChar": 233,
+      "endChar": 238
+    },
+    {
+      "startMs": 19440,
+      "endMs": 20000,
+      "startChar": 238,
+      "endChar": 247
+    },
+    {
+      "startMs": 20000,
+      "endMs": 20520,
+      "startChar": 247,
+      "endChar": 249
+    }
+  ]
+}

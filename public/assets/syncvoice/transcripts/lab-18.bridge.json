@@ -1,0 +1,248 @@
+{
+  "version": 1,
+  "externalId": "lab-18.bridge",
+  "text": "Because thirty-two divides evenly by thirty-two banks, walking down a thirty-two-wide shared column hits the exact same bank on every row. Declaring shared float tile thirty-two by thirty-three shifts each row’s bank by one, eliminating bank conflicts for almost free.",
+  "durationMs": 21560,
+  "cues": [
+    {
+      "startMs": 0,
+      "endMs": 75,
+      "startChar": 0,
+      "endChar": 8
+    },
+    {
+      "startMs": 75,
+      "endMs": 150,
+      "startChar": 8,
+      "endChar": 19
+    },
+    {
+      "startMs": 150,
+      "endMs": 1720,
+      "startChar": 19,
+      "endChar": 27
+    },
+    {
+      "startMs": 1720,
+      "endMs": 2480,
+      "startChar": 27,
+      "endChar": 34
+    },
+    {
+      "startMs": 2480,
+      "endMs": 3120,
+      "startChar": 34,
+      "endChar": 37
+    },
+    {
+      "startMs": 3120,
+      "endMs": 3400,
+      "startChar": 37,
+      "endChar": 48
+    },
+    {
+      "startMs": 3400,
+      "endMs": 4000,
+      "startChar": 48,
+      "endChar": 55
+    },
+    {
+      "startMs": 4000,
+      "endMs": 4480,
+      "startChar": 55,
+      "endChar": 63
+    },
+    {
+      "startMs": 4480,
+      "endMs": 4560,
+      "startChar": 63,
+      "endChar": 68
+    },
+    {
+      "startMs": 4560,
+      "endMs": 5140,
+      "startChar": 68,
+      "endChar": 70
+    },
+    {
+      "startMs": 5140,
+      "endMs": 5720,
+      "startChar": 70,
+      "endChar": 86
+    },
+    {
+      "startMs": 5720,
+      "endMs": 7080,
+      "startChar": 86,
+      "endChar": 93
+    },
+    {
+      "startMs": 7080,
+      "endMs": 7480,
+      "startChar": 93,
+      "endChar": 100
+    },
+    {
+      "startMs": 7480,
+      "endMs": 8040,
+      "startChar": 100,
+      "endChar": 105
+    },
+    {
+      "startMs": 8040,
+      "endMs": 8440,
+      "startChar": 105,
+      "endChar": 109
+    },
+    {
+      "startMs": 8440,
+      "endMs": 8680,
+      "startChar": 109,
+      "endChar": 115
+    },
+    {
+      "startMs": 8680,
+      "endMs": 9480,
+      "startChar": 115,
+      "endChar": 120
+    },
+    {
+      "startMs": 9480,
+      "endMs": 9760,
+      "startChar": 120,
+      "endChar": 125
+    },
+    {
+      "startMs": 9760,
+      "endMs": 10160,
+      "startChar": 125,
+      "endChar": 128
+    },
+    {
+      "startMs": 10160,
+      "endMs": 10440,
+      "startChar": 128,
+      "endChar": 134
+    },
+    {
+      "startMs": 10440,
+      "endMs": 10760,
+      "startChar": 134,
+      "endChar": 139
+    },
+    {
+      "startMs": 10760,
+      "endMs": 11160,
+      "startChar": 139,
+      "endChar": 149
+    },
+    {
+      "startMs": 11160,
+      "endMs": 11235,
+      "startChar": 149,
+      "endChar": 156
+    },
+    {
+      "startMs": 11235,
+      "endMs": 11310,
+      "startChar": 156,
+      "endChar": 162
+    },
+    {
+      "startMs": 11310,
+      "endMs": 12560,
+      "startChar": 162,
+      "endChar": 167
+    },
+    {
+      "startMs": 12560,
+      "endMs": 13840,
+      "startChar": 167,
+      "endChar": 178
+    },
+    {
+      "startMs": 13840,
+      "endMs": 14640,
+      "startChar": 178,
+      "endChar": 181
+    },
+    {
+      "startMs": 14640,
+      "endMs": 14880,
+      "startChar": 181,
+      "endChar": 194
+    },
+    {
+      "startMs": 14880,
+      "endMs": 15760,
+      "startChar": 194,
+      "endChar": 201
+    },
+    {
+      "startMs": 15760,
+      "endMs": 15835,
+      "startChar": 201,
+      "endChar": 206
+    },
+    {
+      "startMs": 15835,
+      "endMs": 16920,
+      "startChar": 206,
+      "endChar": 212
+    },
+    {
+      "startMs": 16920,
+      "endMs": 17280,
+      "startChar": 212,
+      "endChar": 217
+    },
+    {
+      "startMs": 17280,
+      "endMs": 17440,
+      "startChar": 217,
+      "endChar": 220
+    },
+    {
+      "startMs": 17440,
+      "endMs": 17600,
+      "startChar": 220,
+      "endChar": 225
+    },
+    {
+      "startMs": 17600,
+      "endMs": 17920,
+      "startChar": 225,
+      "endChar": 237
+    },
+    {
+      "startMs": 17920,
+      "endMs": 18240,
+      "startChar": 237,
+      "endChar": 242
+    },
+    {
+      "startMs": 18240,
+      "endMs": 19560,
+      "startChar": 242,
+      "endChar": 252
+    },
+    {
+      "startMs": 19560,
+      "endMs": 20200,
+      "startChar": 252,
+      "endChar": 256
+    },
+    {
+      "startMs": 20200,
+      "endMs": 20560,
+      "startChar": 256,
+      "endChar": 263
+    },
+    {
+      "startMs": 20560,
+      "endMs": 21040,
+      "startChar": 263,
+      "endChar": 268
+    }
+  ]
+}

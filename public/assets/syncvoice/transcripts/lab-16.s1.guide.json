@@ -1,0 +1,236 @@
+{
+  "version": 1,
+  "externalId": "lab-16.s1.guide",
+  "text": "Switch Barrier 1 OFF while Warp 0 runs Fast and Warp 1 runs Slow. Fast Warp 0 starts doing math before Slow Warp 1 even puts its numbers on the table — catching a classic Read-After-Write data race.",
+  "durationMs": 15480,
+  "cues": [
+    {
+      "startMs": 0,
+      "endMs": 75,
+      "startChar": 0,
+      "endChar": 7
+    },
+    {
+      "startMs": 75,
+      "endMs": 150,
+      "startChar": 7,
+      "endChar": 15
+    },
+    {
+      "startMs": 150,
+      "endMs": 1080,
+      "startChar": 15,
+      "endChar": 17
+    },
+    {
+      "startMs": 1080,
+      "endMs": 1520,
+      "startChar": 17,
+      "endChar": 21
+    },
+    {
+      "startMs": 1520,
+      "endMs": 2080,
+      "startChar": 21,
+      "endChar": 27
+    },
+    {
+      "startMs": 2080,
+      "endMs": 2400,
+      "startChar": 27,
+      "endChar": 32
+    },
+    {
+      "startMs": 2400,
+      "endMs": 2800,
+      "startChar": 32,
+      "endChar": 34
+    },
+    {
+      "startMs": 2800,
+      "endMs": 3240,
+      "startChar": 34,
+      "endChar": 39
+    },
+    {
+      "startMs": 3240,
+      "endMs": 3600,
+      "startChar": 39,
+      "endChar": 44
+    },
+    {
+      "startMs": 3600,
+      "endMs": 4160,
+      "startChar": 44,
+      "endChar": 48
+    },
+    {
+      "startMs": 4160,
+      "endMs": 4440,
+      "startChar": 48,
+      "endChar": 53
+    },
+    {
+      "startMs": 4440,
+      "endMs": 4800,
+      "startChar": 53,
+      "endChar": 55
+    },
+    {
+      "startMs": 4800,
+      "endMs": 5160,
+      "startChar": 55,
+      "endChar": 60
+    },
+    {
+      "startMs": 5160,
+      "endMs": 5600,
+      "startChar": 60,
+      "endChar": 66
+    },
+    {
+      "startMs": 5600,
+      "endMs": 6080,
+      "startChar": 66,
+      "endChar": 71
+    },
+    {
+      "startMs": 6080,
+      "endMs": 6155,
+      "startChar": 71,
+      "endChar": 76
+    },
+    {
+      "startMs": 6155,
+      "endMs": 7320,
+      "startChar": 76,
+      "endChar": 78
+    },
+    {
+      "startMs": 7320,
+      "endMs": 7760,
+      "startChar": 78,
+      "endChar": 85
+    },
+    {
+      "startMs": 7760,
+      "endMs": 8240,
+      "startChar": 85,
+      "endChar": 91
+    },
+    {
+      "startMs": 8240,
+      "endMs": 8520,
+      "startChar": 91,
+      "endChar": 96
+    },
+    {
+      "startMs": 8520,
+      "endMs": 8880,
+      "startChar": 96,
+      "endChar": 103
+    },
+    {
+      "startMs": 8880,
+      "endMs": 9440,
+      "startChar": 103,
+      "endChar": 108
+    },
+    {
+      "startMs": 9440,
+      "endMs": 9760,
+      "startChar": 108,
+      "endChar": 113
+    },
+    {
+      "startMs": 9760,
+      "endMs": 10120,
+      "startChar": 113,
+      "endChar": 115
+    },
+    {
+      "startMs": 10120,
+      "endMs": 10400,
+      "startChar": 115,
+      "endChar": 120
+    },
+    {
+      "startMs": 10400,
+      "endMs": 10760,
+      "startChar": 120,
+      "endChar": 125
+    },
+    {
+      "startMs": 10760,
+      "endMs": 10880,
+      "startChar": 125,
+      "endChar": 129
+    },
+    {
+      "startMs": 10880,
+      "endMs": 11000,
+      "startChar": 129,
+      "endChar": 137
+    },
+    {
+      "startMs": 11000,
+      "endMs": 11240,
+      "startChar": 137,
+      "endChar": 140
+    },
+    {
+      "startMs": 11240,
+      "endMs": 11480,
+      "startChar": 140,
+      "endChar": 144
+    },
+    {
+      "startMs": 11480,
+      "endMs": 11640,
+      "startChar": 144,
+      "endChar": 150
+    },
+    {
+      "startMs": 11640,
+      "endMs": 11880,
+      "startChar": 150,
+      "endChar": 152
+    },
+    {
+      "startMs": 11880,
+      "endMs": 12120,
+      "startChar": 152,
+      "endChar": 161
+    },
+    {
+      "startMs": 12120,
+      "endMs": 12520,
+      "startChar": 161,
+      "endChar": 163
+    },
+    {
+      "startMs": 12520,
+      "endMs": 12920,
+      "startChar": 163,
+      "endChar": 171
+    },
+    {
+      "startMs": 12920,
+      "endMs": 13640,
+      "startChar": 171,
+      "endChar": 188
+    },
+    {
+      "startMs": 13640,
+      "endMs": 14720,
+      "startChar": 188,
+      "endChar": 193
+    },
+    {
+      "startMs": 14720,
+      "endMs": 14960,
+      "startChar": 193,
+      "endChar": 198
+    }
+  ]
+}

@@ -1,0 +1,332 @@
+{
+  "version": 1,
+  "externalId": "lab-35.eli5",
+  "text": "In older kitchens, every chef had to stop cooking, calculate warehouse aisle numbers, haul their own ingredients, and wait at a group whistle. Inside an H100 chip, two nimble delivery runners use an automatic address robot called TMA to keep a three-slot spinning lazy-Susan full while six master chefs do non-stop Tensor Core cooking.",
+  "durationMs": 26120,
+  "cues": [
+    {
+      "startMs": 0,
+      "endMs": 75,
+      "startChar": 0,
+      "endChar": 3
+    },
+    {
+      "startMs": 75,
+      "endMs": 150,
+      "startChar": 3,
+      "endChar": 9
+    },
+    {
+      "startMs": 150,
+      "endMs": 225,
+      "startChar": 9,
+      "endChar": 19
+    },
+    {
+      "startMs": 225,
+      "endMs": 1320,
+      "startChar": 19,
+      "endChar": 25
+    },
+    {
+      "startMs": 1320,
+      "endMs": 1800,
+      "startChar": 25,
+      "endChar": 30
+    },
+    {
+      "startMs": 1800,
+      "endMs": 2200,
+      "startChar": 30,
+      "endChar": 34
+    },
+    {
+      "startMs": 2200,
+      "endMs": 2300,
+      "startChar": 34,
+      "endChar": 37
+    },
+    {
+      "startMs": 2300,
+      "endMs": 2400,
+      "startChar": 37,
+      "endChar": 42
+    },
+    {
+      "startMs": 2400,
+      "endMs": 3000,
+      "startChar": 42,
+      "endChar": 51
+    },
+    {
+      "startMs": 3000,
+      "endMs": 3560,
+      "startChar": 51,
+      "endChar": 61
+    },
+    {
+      "startMs": 3560,
+      "endMs": 3635,
+      "startChar": 61,
+      "endChar": 71
+    },
+    {
+      "startMs": 3635,
+      "endMs": 5120,
+      "startChar": 71,
+      "endChar": 77
+    },
+    {
+      "startMs": 5120,
+      "endMs": 5400,
+      "startChar": 77,
+      "endChar": 86
+    },
+    {
+      "startMs": 5400,
+      "endMs": 5960,
+      "startChar": 86,
+      "endChar": 91
+    },
+    {
+      "startMs": 5960,
+      "endMs": 6600,
+      "startChar": 91,
+      "endChar": 97
+    },
+    {
+      "startMs": 6600,
+      "endMs": 6880,
+      "startChar": 97,
+      "endChar": 101
+    },
+    {
+      "startMs": 6880,
+      "endMs": 7080,
+      "startChar": 101,
+      "endChar": 114
+    },
+    {
+      "startMs": 7080,
+      "endMs": 7920,
+      "startChar": 114,
+      "endChar": 118
+    },
+    {
+      "startMs": 7920,
+      "endMs": 8320,
+      "startChar": 118,
+      "endChar": 123
+    },
+    {
+      "startMs": 8320,
+      "endMs": 8680,
+      "startChar": 123,
+      "endChar": 126
+    },
+    {
+      "startMs": 8680,
+      "endMs": 8755,
+      "startChar": 126,
+      "endChar": 128
+    },
+    {
+      "startMs": 8755,
+      "endMs": 8830,
+      "startChar": 128,
+      "endChar": 134
+    },
+    {
+      "startMs": 8830,
+      "endMs": 9280,
+      "startChar": 134,
+      "endChar": 143
+    },
+    {
+      "startMs": 9280,
+      "endMs": 9453,
+      "startChar": 143,
+      "endChar": 150
+    },
+    {
+      "startMs": 9453,
+      "endMs": 9627,
+      "startChar": 150,
+      "endChar": 153
+    },
+    {
+      "startMs": 9627,
+      "endMs": 9800,
+      "startChar": 153,
+      "endChar": 158
+    },
+    {
+      "startMs": 9800,
+      "endMs": 12200,
+      "startChar": 158,
+      "endChar": 164
+    },
+    {
+      "startMs": 12200,
+      "endMs": 12640,
+      "startChar": 164,
+      "endChar": 168
+    },
+    {
+      "startMs": 12640,
+      "endMs": 13240,
+      "startChar": 168,
+      "endChar": 175
+    },
+    {
+      "startMs": 13240,
+      "endMs": 13760,
+      "startChar": 175,
+      "endChar": 184
+    },
+    {
+      "startMs": 13760,
+      "endMs": 14280,
+      "startChar": 184,
+      "endChar": 192
+    },
+    {
+      "startMs": 14280,
+      "endMs": 14840,
+      "startChar": 192,
+      "endChar": 196
+    },
+    {
+      "startMs": 14840,
+      "endMs": 15240,
+      "startChar": 196,
+      "endChar": 199
+    },
+    {
+      "startMs": 15240,
+      "endMs": 15480,
+      "startChar": 199,
+      "endChar": 209
+    },
+    {
+      "startMs": 15480,
+      "endMs": 16160,
+      "startChar": 209,
+      "endChar": 217
+    },
+    {
+      "startMs": 16160,
+      "endMs": 16600,
+      "startChar": 217,
+      "endChar": 223
+    },
+    {
+      "startMs": 16600,
+      "endMs": 17040,
+      "startChar": 223,
+      "endChar": 230
+    },
+    {
+      "startMs": 17040,
+      "endMs": 17440,
+      "startChar": 230,
+      "endChar": 234
+    },
+    {
+      "startMs": 17440,
+      "endMs": 17780,
+      "startChar": 234,
+      "endChar": 237
+    },
+    {
+      "startMs": 17780,
+      "endMs": 18120,
+      "startChar": 237,
+      "endChar": 242
+    },
+    {
+      "startMs": 18120,
+      "endMs": 18480,
+      "startChar": 242,
+      "endChar": 244
+    },
+    {
+      "startMs": 18480,
+      "endMs": 18840,
+      "startChar": 244,
+      "endChar": 255
+    },
+    {
+      "startMs": 18840,
+      "endMs": 19840,
+      "startChar": 255,
+      "endChar": 264
+    },
+    {
+      "startMs": 19840,
+      "endMs": 20400,
+      "startChar": 264,
+      "endChar": 275
+    },
+    {
+      "startMs": 20400,
+      "endMs": 21240,
+      "startChar": 275,
+      "endChar": 280
+    },
+    {
+      "startMs": 21240,
+      "endMs": 21680,
+      "startChar": 280,
+      "endChar": 286
+    },
+    {
+      "startMs": 21680,
+      "endMs": 22200,
+      "startChar": 286,
+      "endChar": 290
+    },
+    {
+      "startMs": 22200,
+      "endMs": 22680,
+      "startChar": 290,
+      "endChar": 297
+    },
+    {
+      "startMs": 22680,
+      "endMs": 23120,
+      "startChar": 297,
+      "endChar": 303
+    },
+    {
+      "startMs": 23120,
+      "endMs": 23600,
+      "startChar": 303,
+      "endChar": 306
+    },
+    {
+      "startMs": 23600,
+      "endMs": 23800,
+      "startChar": 306,
+      "endChar": 315
+    },
+    {
+      "startMs": 23800,
+      "endMs": 24640,
+      "startChar": 315,
+      "endChar": 322
+    },
+    {
+      "startMs": 24640,
+      "endMs": 25080,
+      "startChar": 322,
+      "endChar": 327
+    },
+    {
+      "startMs": 25080,
+      "endMs": 25360,
+      "startChar": 327,
+      "endChar": 335
+    }
+  ]
+}

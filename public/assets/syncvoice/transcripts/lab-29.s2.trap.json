@@ -1,0 +1,254 @@
+{
+  "version": 1,
+  "externalId": "lab-29.s2.trap",
+  "text": "Why did Pageable memory block overlap? Because normal OS memory can move to disk at any moment, forcing the GPU transfer engine to pause safely. Tap Pinned Host Memory, cudaMallocHost, to lock the pages down and watch the bars stack vertically.",
+  "durationMs": 18640,
+  "cues": [
+    {
+      "startMs": 0,
+      "endMs": 75,
+      "startChar": 0,
+      "endChar": 4
+    },
+    {
+      "startMs": 75,
+      "endMs": 150,
+      "startChar": 4,
+      "endChar": 8
+    },
+    {
+      "startMs": 150,
+      "endMs": 225,
+      "startChar": 8,
+      "endChar": 17
+    },
+    {
+      "startMs": 225,
+      "endMs": 1320,
+      "startChar": 17,
+      "endChar": 24
+    },
+    {
+      "startMs": 1320,
+      "endMs": 1800,
+      "startChar": 24,
+      "endChar": 30
+    },
+    {
+      "startMs": 1800,
+      "endMs": 2240,
+      "startChar": 30,
+      "endChar": 39
+    },
+    {
+      "startMs": 2240,
+      "endMs": 2920,
+      "startChar": 39,
+      "endChar": 47
+    },
+    {
+      "startMs": 2920,
+      "endMs": 3720,
+      "startChar": 47,
+      "endChar": 54
+    },
+    {
+      "startMs": 3720,
+      "endMs": 4280,
+      "startChar": 54,
+      "endChar": 57
+    },
+    {
+      "startMs": 4280,
+      "endMs": 4600,
+      "startChar": 57,
+      "endChar": 64
+    },
+    {
+      "startMs": 4600,
+      "endMs": 5040,
+      "startChar": 64,
+      "endChar": 68
+    },
+    {
+      "startMs": 5040,
+      "endMs": 5280,
+      "startChar": 68,
+      "endChar": 73
+    },
+    {
+      "startMs": 5280,
+      "endMs": 5600,
+      "startChar": 73,
+      "endChar": 76
+    },
+    {
+      "startMs": 5600,
+      "endMs": 5760,
+      "startChar": 76,
+      "endChar": 81
+    },
+    {
+      "startMs": 5760,
+      "endMs": 5980,
+      "startChar": 81,
+      "endChar": 84
+    },
+    {
+      "startMs": 5980,
+      "endMs": 6200,
+      "startChar": 84,
+      "endChar": 88
+    },
+    {
+      "startMs": 6200,
+      "endMs": 6560,
+      "startChar": 88,
+      "endChar": 96
+    },
+    {
+      "startMs": 6560,
+      "endMs": 7160,
+      "startChar": 96,
+      "endChar": 104
+    },
+    {
+      "startMs": 7160,
+      "endMs": 7460,
+      "startChar": 104,
+      "endChar": 108
+    },
+    {
+      "startMs": 7460,
+      "endMs": 7760,
+      "startChar": 108,
+      "endChar": 112
+    },
+    {
+      "startMs": 7760,
+      "endMs": 8440,
+      "startChar": 112,
+      "endChar": 121
+    },
+    {
+      "startMs": 8440,
+      "endMs": 8880,
+      "startChar": 121,
+      "endChar": 128
+    },
+    {
+      "startMs": 8880,
+      "endMs": 9320,
+      "startChar": 128,
+      "endChar": 131
+    },
+    {
+      "startMs": 9320,
+      "endMs": 9480,
+      "startChar": 131,
+      "endChar": 137
+    },
+    {
+      "startMs": 9480,
+      "endMs": 9960,
+      "startChar": 137,
+      "endChar": 145
+    },
+    {
+      "startMs": 9960,
+      "endMs": 10600,
+      "startChar": 145,
+      "endChar": 149
+    },
+    {
+      "startMs": 10600,
+      "endMs": 10680,
+      "startChar": 149,
+      "endChar": 156
+    },
+    {
+      "startMs": 10680,
+      "endMs": 10755,
+      "startChar": 156,
+      "endChar": 161
+    },
+    {
+      "startMs": 10755,
+      "endMs": 12480,
+      "startChar": 161,
+      "endChar": 169
+    },
+    {
+      "startMs": 12480,
+      "endMs": 13000,
+      "startChar": 169,
+      "endChar": 185
+    },
+    {
+      "startMs": 13000,
+      "endMs": 14640,
+      "startChar": 185,
+      "endChar": 188
+    },
+    {
+      "startMs": 14640,
+      "endMs": 15120,
+      "startChar": 188,
+      "endChar": 193
+    },
+    {
+      "startMs": 15120,
+      "endMs": 15260,
+      "startChar": 193,
+      "endChar": 197
+    },
+    {
+      "startMs": 15260,
+      "endMs": 15400,
+      "startChar": 197,
+      "endChar": 203
+    },
+    {
+      "startMs": 15400,
+      "endMs": 15880,
+      "startChar": 203,
+      "endChar": 208
+    },
+    {
+      "startMs": 15880,
+      "endMs": 16280,
+      "startChar": 208,
+      "endChar": 212
+    },
+    {
+      "startMs": 16280,
+      "endMs": 16680,
+      "startChar": 212,
+      "endChar": 218
+    },
+    {
+      "startMs": 16680,
+      "endMs": 16840,
+      "startChar": 218,
+      "endChar": 222
+    },
+    {
+      "startMs": 16840,
+      "endMs": 17000,
+      "startChar": 222,
+      "endChar": 227
+    },
+    {
+      "startMs": 17000,
+      "endMs": 17520,
+      "startChar": 227,
+      "endChar": 233
+    },
+    {
+      "startMs": 17520,
+      "endMs": 17880,
+      "startChar": 233,
+      "endChar": 244
+    }
+  ]
+}

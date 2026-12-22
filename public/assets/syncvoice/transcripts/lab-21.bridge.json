@@ -1,0 +1,242 @@
+{
+  "version": 1,
+  "externalId": "lab-21.bridge",
+  "text": "Naive matrix multiply performs two N-cubed math operations while pulling two N-cubed floats from HBM. To escape zero-point-two-five FLOPs per byte, we are going to climb four rungs in a row: coalescing, shared tiling, register blocking, and vectorized loads.",
+  "durationMs": 20080,
+  "cues": [
+    {
+      "startMs": 0,
+      "endMs": 75,
+      "startChar": 0,
+      "endChar": 6
+    },
+    {
+      "startMs": 75,
+      "endMs": 150,
+      "startChar": 6,
+      "endChar": 13
+    },
+    {
+      "startMs": 150,
+      "endMs": 1040,
+      "startChar": 13,
+      "endChar": 22
+    },
+    {
+      "startMs": 1040,
+      "endMs": 1680,
+      "startChar": 22,
+      "endChar": 31
+    },
+    {
+      "startMs": 1680,
+      "endMs": 2280,
+      "startChar": 31,
+      "endChar": 35
+    },
+    {
+      "startMs": 2280,
+      "endMs": 2800,
+      "startChar": 35,
+      "endChar": 43
+    },
+    {
+      "startMs": 2800,
+      "endMs": 3560,
+      "startChar": 43,
+      "endChar": 48
+    },
+    {
+      "startMs": 3560,
+      "endMs": 3840,
+      "startChar": 48,
+      "endChar": 59
+    },
+    {
+      "startMs": 3840,
+      "endMs": 4560,
+      "startChar": 59,
+      "endChar": 65
+    },
+    {
+      "startMs": 4560,
+      "endMs": 5080,
+      "startChar": 65,
+      "endChar": 73
+    },
+    {
+      "startMs": 5080,
+      "endMs": 5520,
+      "startChar": 73,
+      "endChar": 77
+    },
+    {
+      "startMs": 5520,
+      "endMs": 5920,
+      "startChar": 77,
+      "endChar": 85
+    },
+    {
+      "startMs": 5920,
+      "endMs": 6560,
+      "startChar": 85,
+      "endChar": 92
+    },
+    {
+      "startMs": 6560,
+      "endMs": 7000,
+      "startChar": 92,
+      "endChar": 97
+    },
+    {
+      "startMs": 7000,
+      "endMs": 7320,
+      "startChar": 97,
+      "endChar": 102
+    },
+    {
+      "startMs": 7320,
+      "endMs": 7660,
+      "startChar": 102,
+      "endChar": 105
+    },
+    {
+      "startMs": 7660,
+      "endMs": 8000,
+      "startChar": 105,
+      "endChar": 112
+    },
+    {
+      "startMs": 8000,
+      "endMs": 8080,
+      "startChar": 112,
+      "endChar": 132
+    },
+    {
+      "startMs": 8080,
+      "endMs": 8160,
+      "startChar": 132,
+      "endChar": 138
+    },
+    {
+      "startMs": 8160,
+      "endMs": 9660,
+      "startChar": 138,
+      "endChar": 142
+    },
+    {
+      "startMs": 9660,
+      "endMs": 11160,
+      "startChar": 142,
+      "endChar": 148
+    },
+    {
+      "startMs": 11160,
+      "endMs": 11480,
+      "startChar": 148,
+      "endChar": 151
+    },
+    {
+      "startMs": 11480,
+      "endMs": 11800,
+      "startChar": 151,
+      "endChar": 155
+    },
+    {
+      "startMs": 11800,
+      "endMs": 12400,
+      "startChar": 155,
+      "endChar": 161
+    },
+    {
+      "startMs": 12400,
+      "endMs": 12580,
+      "startChar": 161,
+      "endChar": 164
+    },
+    {
+      "startMs": 12580,
+      "endMs": 12760,
+      "startChar": 164,
+      "endChar": 170
+    },
+    {
+      "startMs": 12760,
+      "endMs": 13320,
+      "startChar": 170,
+      "endChar": 175
+    },
+    {
+      "startMs": 13320,
+      "endMs": 13640,
+      "startChar": 175,
+      "endChar": 181
+    },
+    {
+      "startMs": 13640,
+      "endMs": 13840,
+      "startChar": 181,
+      "endChar": 184
+    },
+    {
+      "startMs": 13840,
+      "endMs": 14040,
+      "startChar": 184,
+      "endChar": 186
+    },
+    {
+      "startMs": 14040,
+      "endMs": 14160,
+      "startChar": 186,
+      "endChar": 191
+    },
+    {
+      "startMs": 14160,
+      "endMs": 14560,
+      "startChar": 191,
+      "endChar": 203
+    },
+    {
+      "startMs": 14560,
+      "endMs": 15760,
+      "startChar": 203,
+      "endChar": 210
+    },
+    {
+      "startMs": 15760,
+      "endMs": 16400,
+      "startChar": 210,
+      "endChar": 218
+    },
+    {
+      "startMs": 16400,
+      "endMs": 16960,
+      "startChar": 218,
+      "endChar": 227
+    },
+    {
+      "startMs": 16960,
+      "endMs": 17720,
+      "startChar": 227,
+      "endChar": 237
+    },
+    {
+      "startMs": 17720,
+      "endMs": 18320,
+      "startChar": 237,
+      "endChar": 241
+    },
+    {
+      "startMs": 18320,
+      "endMs": 18720,
+      "startChar": 241,
+      "endChar": 252
+    },
+    {
+      "startMs": 18720,
+      "endMs": 19440,
+      "startChar": 252,
+      "endChar": 258
+    }
+  ]
+}

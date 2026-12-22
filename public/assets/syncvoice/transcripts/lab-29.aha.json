@@ -1,0 +1,200 @@
+{
+  "version": 1,
+  "externalId": "lab-29.aha",
+  "text": "Multiple streams plus pinned host memory let PCIe copies and GPU kernels hide right behind each other. Now welcome to Module 8 — where we ignite specialized AI matrix engines: Tensor Cores.",
+  "durationMs": 14840,
+  "cues": [
+    {
+      "startMs": 0,
+      "endMs": 75,
+      "startChar": 0,
+      "endChar": 9
+    },
+    {
+      "startMs": 75,
+      "endMs": 150,
+      "startChar": 9,
+      "endChar": 17
+    },
+    {
+      "startMs": 150,
+      "endMs": 1240,
+      "startChar": 17,
+      "endChar": 22
+    },
+    {
+      "startMs": 1240,
+      "endMs": 1640,
+      "startChar": 22,
+      "endChar": 29
+    },
+    {
+      "startMs": 1640,
+      "endMs": 2080,
+      "startChar": 29,
+      "endChar": 34
+    },
+    {
+      "startMs": 2080,
+      "endMs": 2400,
+      "startChar": 34,
+      "endChar": 41
+    },
+    {
+      "startMs": 2400,
+      "endMs": 2920,
+      "startChar": 41,
+      "endChar": 45
+    },
+    {
+      "startMs": 2920,
+      "endMs": 3280,
+      "startChar": 45,
+      "endChar": 50
+    },
+    {
+      "startMs": 3280,
+      "endMs": 4200,
+      "startChar": 50,
+      "endChar": 57
+    },
+    {
+      "startMs": 4200,
+      "endMs": 4760,
+      "startChar": 57,
+      "endChar": 61
+    },
+    {
+      "startMs": 4760,
+      "endMs": 5040,
+      "startChar": 61,
+      "endChar": 65
+    },
+    {
+      "startMs": 5040,
+      "endMs": 5600,
+      "startChar": 65,
+      "endChar": 73
+    },
+    {
+      "startMs": 5600,
+      "endMs": 6080,
+      "startChar": 73,
+      "endChar": 78
+    },
+    {
+      "startMs": 6080,
+      "endMs": 6600,
+      "startChar": 78,
+      "endChar": 84
+    },
+    {
+      "startMs": 6600,
+      "endMs": 6880,
+      "startChar": 84,
+      "endChar": 91
+    },
+    {
+      "startMs": 6880,
+      "endMs": 7040,
+      "startChar": 91,
+      "endChar": 96
+    },
+    {
+      "startMs": 7040,
+      "endMs": 7200,
+      "startChar": 96,
+      "endChar": 103
+    },
+    {
+      "startMs": 7200,
+      "endMs": 7720,
+      "startChar": 103,
+      "endChar": 107
+    },
+    {
+      "startMs": 7720,
+      "endMs": 7795,
+      "startChar": 107,
+      "endChar": 115
+    },
+    {
+      "startMs": 7795,
+      "endMs": 7870,
+      "startChar": 115,
+      "endChar": 118
+    },
+    {
+      "startMs": 7870,
+      "endMs": 9040,
+      "startChar": 118,
+      "endChar": 125
+    },
+    {
+      "startMs": 9040,
+      "endMs": 9640,
+      "startChar": 125,
+      "endChar": 127
+    },
+    {
+      "startMs": 9640,
+      "endMs": 9840,
+      "startChar": 127,
+      "endChar": 129
+    },
+    {
+      "startMs": 9840,
+      "endMs": 10040,
+      "startChar": 129,
+      "endChar": 135
+    },
+    {
+      "startMs": 10040,
+      "endMs": 10480,
+      "startChar": 135,
+      "endChar": 138
+    },
+    {
+      "startMs": 10480,
+      "endMs": 10800,
+      "startChar": 138,
+      "endChar": 145
+    },
+    {
+      "startMs": 10800,
+      "endMs": 11360,
+      "startChar": 145,
+      "endChar": 157
+    },
+    {
+      "startMs": 11360,
+      "endMs": 12280,
+      "startChar": 157,
+      "endChar": 160
+    },
+    {
+      "startMs": 12280,
+      "endMs": 12600,
+      "startChar": 160,
+      "endChar": 167
+    },
+    {
+      "startMs": 12600,
+      "endMs": 13080,
+      "startChar": 167,
+      "endChar": 176
+    },
+    {
+      "startMs": 13080,
+      "endMs": 13640,
+      "startChar": 176,
+      "endChar": 183
+    },
+    {
+      "startMs": 13640,
+      "endMs": 14200,
+      "startChar": 183,
+      "endChar": 189
+    }
+  ]
+}

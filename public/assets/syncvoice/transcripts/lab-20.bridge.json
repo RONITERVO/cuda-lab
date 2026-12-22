@@ -1,0 +1,242 @@
+{
+  "version": 1,
+  "externalId": "lab-20.bridge",
+  "text": "Arithmetic Intensity — FLOPs divided by global bytes — tells you instantly what to optimize. Left of the ridge point, only memory coalescing and data reuse help; right of the ridge point, faster math pipes and Tensor Cores shine.",
+  "durationMs": 17520,
+  "cues": [
+    {
+      "startMs": 0,
+      "endMs": 75,
+      "startChar": 0,
+      "endChar": 11
+    },
+    {
+      "startMs": 75,
+      "endMs": 150,
+      "startChar": 11,
+      "endChar": 21
+    },
+    {
+      "startMs": 150,
+      "endMs": 1720,
+      "startChar": 21,
+      "endChar": 23
+    },
+    {
+      "startMs": 1720,
+      "endMs": 1880,
+      "startChar": 23,
+      "endChar": 29
+    },
+    {
+      "startMs": 1880,
+      "endMs": 2440,
+      "startChar": 29,
+      "endChar": 37
+    },
+    {
+      "startMs": 2440,
+      "endMs": 2920,
+      "startChar": 37,
+      "endChar": 40
+    },
+    {
+      "startMs": 2920,
+      "endMs": 3160,
+      "startChar": 40,
+      "endChar": 47
+    },
+    {
+      "startMs": 3160,
+      "endMs": 3600,
+      "startChar": 47,
+      "endChar": 53
+    },
+    {
+      "startMs": 3600,
+      "endMs": 4080,
+      "startChar": 53,
+      "endChar": 55
+    },
+    {
+      "startMs": 4080,
+      "endMs": 4200,
+      "startChar": 55,
+      "endChar": 61
+    },
+    {
+      "startMs": 4200,
+      "endMs": 4720,
+      "startChar": 61,
+      "endChar": 65
+    },
+    {
+      "startMs": 4720,
+      "endMs": 5040,
+      "startChar": 65,
+      "endChar": 75
+    },
+    {
+      "startMs": 5040,
+      "endMs": 5880,
+      "startChar": 75,
+      "endChar": 80
+    },
+    {
+      "startMs": 5880,
+      "endMs": 6160,
+      "startChar": 80,
+      "endChar": 83
+    },
+    {
+      "startMs": 6160,
+      "endMs": 6440,
+      "startChar": 83,
+      "endChar": 93
+    },
+    {
+      "startMs": 6440,
+      "endMs": 7160,
+      "startChar": 93,
+      "endChar": 98
+    },
+    {
+      "startMs": 7160,
+      "endMs": 7235,
+      "startChar": 98,
+      "endChar": 101
+    },
+    {
+      "startMs": 7235,
+      "endMs": 7310,
+      "startChar": 101,
+      "endChar": 105
+    },
+    {
+      "startMs": 7310,
+      "endMs": 7385,
+      "startChar": 105,
+      "endChar": 111
+    },
+    {
+      "startMs": 7385,
+      "endMs": 8560,
+      "startChar": 111,
+      "endChar": 118
+    },
+    {
+      "startMs": 8560,
+      "endMs": 9080,
+      "startChar": 118,
+      "endChar": 123
+    },
+    {
+      "startMs": 9080,
+      "endMs": 9760,
+      "startChar": 123,
+      "endChar": 130
+    },
+    {
+      "startMs": 9760,
+      "endMs": 10320,
+      "startChar": 130,
+      "endChar": 141
+    },
+    {
+      "startMs": 10320,
+      "endMs": 11160,
+      "startChar": 141,
+      "endChar": 145
+    },
+    {
+      "startMs": 11160,
+      "endMs": 11520,
+      "startChar": 145,
+      "endChar": 150
+    },
+    {
+      "startMs": 11520,
+      "endMs": 11880,
+      "startChar": 150,
+      "endChar": 156
+    },
+    {
+      "startMs": 11880,
+      "endMs": 12360,
+      "startChar": 156,
+      "endChar": 162
+    },
+    {
+      "startMs": 12360,
+      "endMs": 12800,
+      "startChar": 162,
+      "endChar": 168
+    },
+    {
+      "startMs": 12800,
+      "endMs": 13200,
+      "startChar": 168,
+      "endChar": 171
+    },
+    {
+      "startMs": 13200,
+      "endMs": 13600,
+      "startChar": 171,
+      "endChar": 175
+    },
+    {
+      "startMs": 13600,
+      "endMs": 13840,
+      "startChar": 175,
+      "endChar": 181
+    },
+    {
+      "startMs": 13840,
+      "endMs": 14080,
+      "startChar": 181,
+      "endChar": 188
+    },
+    {
+      "startMs": 14080,
+      "endMs": 14560,
+      "startChar": 188,
+      "endChar": 195
+    },
+    {
+      "startMs": 14560,
+      "endMs": 15240,
+      "startChar": 195,
+      "endChar": 200
+    },
+    {
+      "startMs": 15240,
+      "endMs": 15560,
+      "startChar": 200,
+      "endChar": 206
+    },
+    {
+      "startMs": 15560,
+      "endMs": 16000,
+      "startChar": 206,
+      "endChar": 210
+    },
+    {
+      "startMs": 16000,
+      "endMs": 16240,
+      "startChar": 210,
+      "endChar": 217
+    },
+    {
+      "startMs": 16240,
+      "endMs": 16600,
+      "startChar": 217,
+      "endChar": 223
+    },
+    {
+      "startMs": 16600,
+      "endMs": 16920,
+      "startChar": 223,
+      "endChar": 229
+    }
+  ]
+}

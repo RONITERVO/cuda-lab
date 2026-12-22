@@ -1,0 +1,248 @@
+{
+  "version": 1,
+  "externalId": "lab-03.bridge",
+  "text": "Physical millimeters on silicon literally equal clock cycles. Registers and Shared SRAM live right inside each Streaming Multiprocessor, whereas L2 and Global HBM sit outside — which is why every fast CUDA kernel stages hot data into SRAM and registers.",
+  "durationMs": 20360,
+  "cues": [
+    {
+      "startMs": 0,
+      "endMs": 75,
+      "startChar": 0,
+      "endChar": 9
+    },
+    {
+      "startMs": 75,
+      "endMs": 150,
+      "startChar": 9,
+      "endChar": 21
+    },
+    {
+      "startMs": 150,
+      "endMs": 1440,
+      "startChar": 21,
+      "endChar": 24
+    },
+    {
+      "startMs": 1440,
+      "endMs": 1640,
+      "startChar": 24,
+      "endChar": 32
+    },
+    {
+      "startMs": 1640,
+      "endMs": 2360,
+      "startChar": 32,
+      "endChar": 42
+    },
+    {
+      "startMs": 2360,
+      "endMs": 3280,
+      "startChar": 42,
+      "endChar": 48
+    },
+    {
+      "startMs": 3280,
+      "endMs": 3880,
+      "startChar": 48,
+      "endChar": 54
+    },
+    {
+      "startMs": 3880,
+      "endMs": 4200,
+      "startChar": 54,
+      "endChar": 62
+    },
+    {
+      "startMs": 4200,
+      "endMs": 4760,
+      "startChar": 62,
+      "endChar": 72
+    },
+    {
+      "startMs": 4760,
+      "endMs": 4835,
+      "startChar": 72,
+      "endChar": 76
+    },
+    {
+      "startMs": 4835,
+      "endMs": 6200,
+      "startChar": 76,
+      "endChar": 83
+    },
+    {
+      "startMs": 6200,
+      "endMs": 6640,
+      "startChar": 83,
+      "endChar": 88
+    },
+    {
+      "startMs": 6640,
+      "endMs": 7280,
+      "startChar": 88,
+      "endChar": 93
+    },
+    {
+      "startMs": 7280,
+      "endMs": 7680,
+      "startChar": 93,
+      "endChar": 99
+    },
+    {
+      "startMs": 7680,
+      "endMs": 8000,
+      "startChar": 99,
+      "endChar": 106
+    },
+    {
+      "startMs": 8000,
+      "endMs": 8640,
+      "startChar": 106,
+      "endChar": 111
+    },
+    {
+      "startMs": 8640,
+      "endMs": 8880,
+      "startChar": 111,
+      "endChar": 121
+    },
+    {
+      "startMs": 8880,
+      "endMs": 9320,
+      "startChar": 121,
+      "endChar": 137
+    },
+    {
+      "startMs": 9320,
+      "endMs": 10280,
+      "startChar": 137,
+      "endChar": 145
+    },
+    {
+      "startMs": 10280,
+      "endMs": 10360,
+      "startChar": 145,
+      "endChar": 148
+    },
+    {
+      "startMs": 10360,
+      "endMs": 11600,
+      "startChar": 148,
+      "endChar": 152
+    },
+    {
+      "startMs": 11600,
+      "endMs": 11880,
+      "startChar": 152,
+      "endChar": 159
+    },
+    {
+      "startMs": 11880,
+      "endMs": 12480,
+      "startChar": 159,
+      "endChar": 163
+    },
+    {
+      "startMs": 12480,
+      "endMs": 13160,
+      "startChar": 163,
+      "endChar": 167
+    },
+    {
+      "startMs": 13160,
+      "endMs": 13520,
+      "startChar": 167,
+      "endChar": 175
+    },
+    {
+      "startMs": 13520,
+      "endMs": 14200,
+      "startChar": 175,
+      "endChar": 177
+    },
+    {
+      "startMs": 14200,
+      "endMs": 14280,
+      "startChar": 177,
+      "endChar": 183
+    },
+    {
+      "startMs": 14280,
+      "endMs": 14480,
+      "startChar": 183,
+      "endChar": 186
+    },
+    {
+      "startMs": 14480,
+      "endMs": 14680,
+      "startChar": 186,
+      "endChar": 190
+    },
+    {
+      "startMs": 14680,
+      "endMs": 15160,
+      "startChar": 190,
+      "endChar": 196
+    },
+    {
+      "startMs": 15160,
+      "endMs": 15680,
+      "startChar": 196,
+      "endChar": 201
+    },
+    {
+      "startMs": 15680,
+      "endMs": 16240,
+      "startChar": 201,
+      "endChar": 206
+    },
+    {
+      "startMs": 16240,
+      "endMs": 16520,
+      "startChar": 206,
+      "endChar": 213
+    },
+    {
+      "startMs": 16520,
+      "endMs": 17000,
+      "startChar": 213,
+      "endChar": 220
+    },
+    {
+      "startMs": 17000,
+      "endMs": 17560,
+      "startChar": 220,
+      "endChar": 224
+    },
+    {
+      "startMs": 17560,
+      "endMs": 17840,
+      "startChar": 224,
+      "endChar": 229
+    },
+    {
+      "startMs": 17840,
+      "endMs": 18320,
+      "startChar": 229,
+      "endChar": 234
+    },
+    {
+      "startMs": 18320,
+      "endMs": 18720,
+      "startChar": 234,
+      "endChar": 239
+    },
+    {
+      "startMs": 18720,
+      "endMs": 19000,
+      "startChar": 239,
+      "endChar": 243
+    },
+    {
+      "startMs": 19000,
+      "endMs": 19280,
+      "startChar": 243,
+      "endChar": 253
+    }
+  ]
+}

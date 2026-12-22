@@ -1,0 +1,230 @@
+{
+  "version": 1,
+  "externalId": "lab-10.s3.fix",
+  "text": "When data cannot be sorted cheaply and each branch is just a couple of math steps, turn on Branchless Predicated Select. Instead of forking the bus route, every lane computes the tiny blend in one smooth pass.",
+  "durationMs": 16280,
+  "cues": [
+    {
+      "startMs": 0,
+      "endMs": 75,
+      "startChar": 0,
+      "endChar": 5
+    },
+    {
+      "startMs": 75,
+      "endMs": 150,
+      "startChar": 5,
+      "endChar": 10
+    },
+    {
+      "startMs": 150,
+      "endMs": 225,
+      "startChar": 10,
+      "endChar": 17
+    },
+    {
+      "startMs": 225,
+      "endMs": 1360,
+      "startChar": 17,
+      "endChar": 20
+    },
+    {
+      "startMs": 1360,
+      "endMs": 1520,
+      "startChar": 20,
+      "endChar": 27
+    },
+    {
+      "startMs": 1520,
+      "endMs": 2080,
+      "startChar": 27,
+      "endChar": 35
+    },
+    {
+      "startMs": 2080,
+      "endMs": 2680,
+      "startChar": 35,
+      "endChar": 39
+    },
+    {
+      "startMs": 2680,
+      "endMs": 3280,
+      "startChar": 39,
+      "endChar": 44
+    },
+    {
+      "startMs": 3280,
+      "endMs": 3560,
+      "startChar": 44,
+      "endChar": 51
+    },
+    {
+      "startMs": 3560,
+      "endMs": 4080,
+      "startChar": 51,
+      "endChar": 54
+    },
+    {
+      "startMs": 4080,
+      "endMs": 4400,
+      "startChar": 54,
+      "endChar": 59
+    },
+    {
+      "startMs": 4400,
+      "endMs": 4580,
+      "startChar": 59,
+      "endChar": 61
+    },
+    {
+      "startMs": 4580,
+      "endMs": 4760,
+      "startChar": 61,
+      "endChar": 68
+    },
+    {
+      "startMs": 4760,
+      "endMs": 5000,
+      "startChar": 68,
+      "endChar": 71
+    },
+    {
+      "startMs": 5000,
+      "endMs": 5240,
+      "startChar": 71,
+      "endChar": 76
+    },
+    {
+      "startMs": 5240,
+      "endMs": 5600,
+      "startChar": 76,
+      "endChar": 83
+    },
+    {
+      "startMs": 5600,
+      "endMs": 6080,
+      "startChar": 83,
+      "endChar": 88
+    },
+    {
+      "startMs": 6080,
+      "endMs": 6760,
+      "startChar": 88,
+      "endChar": 91
+    },
+    {
+      "startMs": 6760,
+      "endMs": 7080,
+      "startChar": 91,
+      "endChar": 102
+    },
+    {
+      "startMs": 7080,
+      "endMs": 7800,
+      "startChar": 102,
+      "endChar": 113
+    },
+    {
+      "startMs": 7800,
+      "endMs": 8520,
+      "startChar": 113,
+      "endChar": 121
+    },
+    {
+      "startMs": 8520,
+      "endMs": 9160,
+      "startChar": 121,
+      "endChar": 129
+    },
+    {
+      "startMs": 9160,
+      "endMs": 9240,
+      "startChar": 129,
+      "endChar": 132
+    },
+    {
+      "startMs": 9240,
+      "endMs": 10360,
+      "startChar": 132,
+      "endChar": 140
+    },
+    {
+      "startMs": 10360,
+      "endMs": 10620,
+      "startChar": 140,
+      "endChar": 144
+    },
+    {
+      "startMs": 10620,
+      "endMs": 10880,
+      "startChar": 144,
+      "endChar": 148
+    },
+    {
+      "startMs": 10880,
+      "endMs": 11240,
+      "startChar": 148,
+      "endChar": 155
+    },
+    {
+      "startMs": 11240,
+      "endMs": 11680,
+      "startChar": 155,
+      "endChar": 161
+    },
+    {
+      "startMs": 11680,
+      "endMs": 12400,
+      "startChar": 161,
+      "endChar": 166
+    },
+    {
+      "startMs": 12400,
+      "endMs": 12800,
+      "startChar": 166,
+      "endChar": 175
+    },
+    {
+      "startMs": 12800,
+      "endMs": 13120,
+      "startChar": 175,
+      "endChar": 179
+    },
+    {
+      "startMs": 13120,
+      "endMs": 13440,
+      "startChar": 179,
+      "endChar": 184
+    },
+    {
+      "startMs": 13440,
+      "endMs": 14120,
+      "startChar": 184,
+      "endChar": 190
+    },
+    {
+      "startMs": 14120,
+      "endMs": 14640,
+      "startChar": 190,
+      "endChar": 193
+    },
+    {
+      "startMs": 14640,
+      "endMs": 14960,
+      "startChar": 193,
+      "endChar": 197
+    },
+    {
+      "startMs": 14960,
+      "endMs": 15280,
+      "startChar": 197,
+      "endChar": 204
+    },
+    {
+      "startMs": 15280,
+      "endMs": 15640,
+      "startChar": 204,
+      "endChar": 209
+    }
+  ]
+}

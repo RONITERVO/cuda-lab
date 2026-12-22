@@ -1,0 +1,248 @@
+{
+  "version": 1,
+  "externalId": "lab-13.s3.fix",
+  "text": "Lock in both rules of perfect coalescing: set Bind Warp Lane Axis to col equals tx Stride 1, and set Base Pointer Offset back to plus-zero-bytes so all thirty-two floats land cleanly inside four sectors of a single cache line.",
+  "durationMs": 18000,
+  "cues": [
+    {
+      "startMs": 0,
+      "endMs": 75,
+      "startChar": 0,
+      "endChar": 5
+    },
+    {
+      "startMs": 75,
+      "endMs": 150,
+      "startChar": 5,
+      "endChar": 8
+    },
+    {
+      "startMs": 150,
+      "endMs": 225,
+      "startChar": 8,
+      "endChar": 13
+    },
+    {
+      "startMs": 225,
+      "endMs": 1160,
+      "startChar": 13,
+      "endChar": 19
+    },
+    {
+      "startMs": 1160,
+      "endMs": 1400,
+      "startChar": 19,
+      "endChar": 22
+    },
+    {
+      "startMs": 1400,
+      "endMs": 1640,
+      "startChar": 22,
+      "endChar": 30
+    },
+    {
+      "startMs": 1640,
+      "endMs": 2240,
+      "startChar": 30,
+      "endChar": 42
+    },
+    {
+      "startMs": 2240,
+      "endMs": 2960,
+      "startChar": 42,
+      "endChar": 46
+    },
+    {
+      "startMs": 2960,
+      "endMs": 3040,
+      "startChar": 46,
+      "endChar": 51
+    },
+    {
+      "startMs": 3040,
+      "endMs": 4200,
+      "startChar": 51,
+      "endChar": 56
+    },
+    {
+      "startMs": 4200,
+      "endMs": 4560,
+      "startChar": 56,
+      "endChar": 61
+    },
+    {
+      "startMs": 4560,
+      "endMs": 4920,
+      "startChar": 61,
+      "endChar": 66
+    },
+    {
+      "startMs": 4920,
+      "endMs": 5520,
+      "startChar": 66,
+      "endChar": 69
+    },
+    {
+      "startMs": 5520,
+      "endMs": 5880,
+      "startChar": 69,
+      "endChar": 73
+    },
+    {
+      "startMs": 5880,
+      "endMs": 6360,
+      "startChar": 73,
+      "endChar": 80
+    },
+    {
+      "startMs": 6360,
+      "endMs": 6880,
+      "startChar": 80,
+      "endChar": 83
+    },
+    {
+      "startMs": 6880,
+      "endMs": 7280,
+      "startChar": 83,
+      "endChar": 90
+    },
+    {
+      "startMs": 7280,
+      "endMs": 7640,
+      "startChar": 90,
+      "endChar": 93
+    },
+    {
+      "startMs": 7640,
+      "endMs": 8000,
+      "startChar": 93,
+      "endChar": 97
+    },
+    {
+      "startMs": 8000,
+      "endMs": 8075,
+      "startChar": 97,
+      "endChar": 101
+    },
+    {
+      "startMs": 8075,
+      "endMs": 8840,
+      "startChar": 101,
+      "endChar": 106
+    },
+    {
+      "startMs": 8840,
+      "endMs": 9240,
+      "startChar": 106,
+      "endChar": 114
+    },
+    {
+      "startMs": 9240,
+      "endMs": 9720,
+      "startChar": 114,
+      "endChar": 121
+    },
+    {
+      "startMs": 9720,
+      "endMs": 10320,
+      "startChar": 121,
+      "endChar": 126
+    },
+    {
+      "startMs": 10320,
+      "endMs": 10680,
+      "startChar": 126,
+      "endChar": 129
+    },
+    {
+      "startMs": 10680,
+      "endMs": 10920,
+      "startChar": 129,
+      "endChar": 145
+    },
+    {
+      "startMs": 10920,
+      "endMs": 12040,
+      "startChar": 145,
+      "endChar": 148
+    },
+    {
+      "startMs": 12040,
+      "endMs": 12640,
+      "startChar": 148,
+      "endChar": 152
+    },
+    {
+      "startMs": 12640,
+      "endMs": 12960,
+      "startChar": 152,
+      "endChar": 163
+    },
+    {
+      "startMs": 12960,
+      "endMs": 13640,
+      "startChar": 163,
+      "endChar": 170
+    },
+    {
+      "startMs": 13640,
+      "endMs": 14120,
+      "startChar": 170,
+      "endChar": 175
+    },
+    {
+      "startMs": 14120,
+      "endMs": 14480,
+      "startChar": 175,
+      "endChar": 183
+    },
+    {
+      "startMs": 14480,
+      "endMs": 15160,
+      "startChar": 183,
+      "endChar": 190
+    },
+    {
+      "startMs": 15160,
+      "endMs": 15720,
+      "startChar": 190,
+      "endChar": 195
+    },
+    {
+      "startMs": 15720,
+      "endMs": 16000,
+      "startChar": 195,
+      "endChar": 203
+    },
+    {
+      "startMs": 16000,
+      "endMs": 16300,
+      "startChar": 203,
+      "endChar": 206
+    },
+    {
+      "startMs": 16300,
+      "endMs": 16600,
+      "startChar": 206,
+      "endChar": 208
+    },
+    {
+      "startMs": 16600,
+      "endMs": 16760,
+      "startChar": 208,
+      "endChar": 215
+    },
+    {
+      "startMs": 16760,
+      "endMs": 17120,
+      "startChar": 215,
+      "endChar": 221
+    },
+    {
+      "startMs": 17120,
+      "endMs": 17440,
+      "startChar": 221,
+      "endChar": 226
+    }
+  ]
+}

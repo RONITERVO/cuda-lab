@@ -1,0 +1,368 @@
+{
+  "version": 1,
+  "externalId": "lab-34.eli5",
+  "text": "Generating one AI word at a time is like carrying heavy encyclopedias from the shelf just to read one line. If we vacuum-pack eight slim four-bit numbers into one thirty-two-bit briefcase, we carry four times fewer briefcases — as long as we unzip each number right in our hands instead of dumping all the coats back onto the driveway first.",
+  "durationMs": 24040,
+  "cues": [
+    {
+      "startMs": 0,
+      "endMs": 75,
+      "startChar": 0,
+      "endChar": 11
+    },
+    {
+      "startMs": 75,
+      "endMs": 150,
+      "startChar": 11,
+      "endChar": 15
+    },
+    {
+      "startMs": 150,
+      "endMs": 1400,
+      "startChar": 15,
+      "endChar": 18
+    },
+    {
+      "startMs": 1400,
+      "endMs": 1800,
+      "startChar": 18,
+      "endChar": 23
+    },
+    {
+      "startMs": 1800,
+      "endMs": 2240,
+      "startChar": 23,
+      "endChar": 26
+    },
+    {
+      "startMs": 2240,
+      "endMs": 2315,
+      "startChar": 26,
+      "endChar": 28
+    },
+    {
+      "startMs": 2315,
+      "endMs": 2390,
+      "startChar": 28,
+      "endChar": 33
+    },
+    {
+      "startMs": 2390,
+      "endMs": 2960,
+      "startChar": 33,
+      "endChar": 36
+    },
+    {
+      "startMs": 2960,
+      "endMs": 3240,
+      "startChar": 36,
+      "endChar": 41
+    },
+    {
+      "startMs": 3240,
+      "endMs": 3520,
+      "startChar": 41,
+      "endChar": 50
+    },
+    {
+      "startMs": 3520,
+      "endMs": 4160,
+      "startChar": 50,
+      "endChar": 56
+    },
+    {
+      "startMs": 4160,
+      "endMs": 4560,
+      "startChar": 56,
+      "endChar": 70
+    },
+    {
+      "startMs": 4560,
+      "endMs": 5640,
+      "startChar": 70,
+      "endChar": 75
+    },
+    {
+      "startMs": 5640,
+      "endMs": 5740,
+      "startChar": 75,
+      "endChar": 79
+    },
+    {
+      "startMs": 5740,
+      "endMs": 5840,
+      "startChar": 79,
+      "endChar": 85
+    },
+    {
+      "startMs": 5840,
+      "endMs": 6440,
+      "startChar": 85,
+      "endChar": 90
+    },
+    {
+      "startMs": 6440,
+      "endMs": 6580,
+      "startChar": 90,
+      "endChar": 93
+    },
+    {
+      "startMs": 6580,
+      "endMs": 6720,
+      "startChar": 93,
+      "endChar": 98
+    },
+    {
+      "startMs": 6720,
+      "endMs": 7160,
+      "startChar": 98,
+      "endChar": 102
+    },
+    {
+      "startMs": 7160,
+      "endMs": 7400,
+      "startChar": 102,
+      "endChar": 108
+    },
+    {
+      "startMs": 7400,
+      "endMs": 7840,
+      "startChar": 108,
+      "endChar": 111
+    },
+    {
+      "startMs": 7840,
+      "endMs": 7915,
+      "startChar": 111,
+      "endChar": 114
+    },
+    {
+      "startMs": 7915,
+      "endMs": 7990,
+      "startChar": 114,
+      "endChar": 126
+    },
+    {
+      "startMs": 7990,
+      "endMs": 9760,
+      "startChar": 126,
+      "endChar": 132
+    },
+    {
+      "startMs": 9760,
+      "endMs": 10120,
+      "startChar": 132,
+      "endChar": 137
+    },
+    {
+      "startMs": 10120,
+      "endMs": 10640,
+      "startChar": 137,
+      "endChar": 146
+    },
+    {
+      "startMs": 10640,
+      "endMs": 11200,
+      "startChar": 146,
+      "endChar": 154
+    },
+    {
+      "startMs": 11200,
+      "endMs": 11760,
+      "startChar": 154,
+      "endChar": 159
+    },
+    {
+      "startMs": 11760,
+      "endMs": 12240,
+      "startChar": 159,
+      "endChar": 163
+    },
+    {
+      "startMs": 12240,
+      "endMs": 12560,
+      "startChar": 163,
+      "endChar": 178
+    },
+    {
+      "startMs": 12560,
+      "endMs": 13400,
+      "startChar": 178,
+      "endChar": 189
+    },
+    {
+      "startMs": 13400,
+      "endMs": 13720,
+      "startChar": 189,
+      "endChar": 192
+    },
+    {
+      "startMs": 13720,
+      "endMs": 14040,
+      "startChar": 192,
+      "endChar": 198
+    },
+    {
+      "startMs": 14040,
+      "endMs": 14115,
+      "startChar": 198,
+      "endChar": 203
+    },
+    {
+      "startMs": 14115,
+      "endMs": 15160,
+      "startChar": 203,
+      "endChar": 209
+    },
+    {
+      "startMs": 15160,
+      "endMs": 15600,
+      "startChar": 209,
+      "endChar": 215
+    },
+    {
+      "startMs": 15600,
+      "endMs": 15880,
+      "startChar": 215,
+      "endChar": 226
+    },
+    {
+      "startMs": 15880,
+      "endMs": 16640,
+      "startChar": 226,
+      "endChar": 228
+    },
+    {
+      "startMs": 16640,
+      "endMs": 16960,
+      "startChar": 228,
+      "endChar": 231
+    },
+    {
+      "startMs": 16960,
+      "endMs": 17280,
+      "startChar": 231,
+      "endChar": 236
+    },
+    {
+      "startMs": 17280,
+      "endMs": 17520,
+      "startChar": 236,
+      "endChar": 239
+    },
+    {
+      "startMs": 17520,
+      "endMs": 17680,
+      "startChar": 239,
+      "endChar": 242
+    },
+    {
+      "startMs": 17680,
+      "endMs": 17960,
+      "startChar": 242,
+      "endChar": 248
+    },
+    {
+      "startMs": 17960,
+      "endMs": 18640,
+      "startChar": 248,
+      "endChar": 253
+    },
+    {
+      "startMs": 18640,
+      "endMs": 18880,
+      "startChar": 253,
+      "endChar": 260
+    },
+    {
+      "startMs": 18880,
+      "endMs": 19280,
+      "startChar": 260,
+      "endChar": 266
+    },
+    {
+      "startMs": 19280,
+      "endMs": 19420,
+      "startChar": 266,
+      "endChar": 269
+    },
+    {
+      "startMs": 19420,
+      "endMs": 19560,
+      "startChar": 269,
+      "endChar": 273
+    },
+    {
+      "startMs": 19560,
+      "endMs": 19840,
+      "startChar": 273,
+      "endChar": 279
+    },
+    {
+      "startMs": 19840,
+      "endMs": 20400,
+      "startChar": 279,
+      "endChar": 287
+    },
+    {
+      "startMs": 20400,
+      "endMs": 20720,
+      "startChar": 287,
+      "endChar": 290
+    },
+    {
+      "startMs": 20720,
+      "endMs": 21040,
+      "startChar": 290,
+      "endChar": 298
+    },
+    {
+      "startMs": 21040,
+      "endMs": 21600,
+      "startChar": 298,
+      "endChar": 302
+    },
+    {
+      "startMs": 21600,
+      "endMs": 21675,
+      "startChar": 302,
+      "endChar": 306
+    },
+    {
+      "startMs": 21675,
+      "endMs": 21750,
+      "startChar": 306,
+      "endChar": 312
+    },
+    {
+      "startMs": 21750,
+      "endMs": 22240,
+      "startChar": 312,
+      "endChar": 317
+    },
+    {
+      "startMs": 22240,
+      "endMs": 22480,
+      "startChar": 317,
+      "endChar": 322
+    },
+    {
+      "startMs": 22480,
+      "endMs": 22620,
+      "startChar": 322,
+      "endChar": 326
+    },
+    {
+      "startMs": 22620,
+      "endMs": 22760,
+      "startChar": 326,
+      "endChar": 335
+    },
+    {
+      "startMs": 22760,
+      "endMs": 23320,
+      "startChar": 335,
+      "endChar": 341
+    }
+  ]
+}

@@ -1,0 +1,182 @@
+{
+  "version": 1,
+  "externalId": "lab-23.s2.trap",
+  "text": "Now tap T equals 96. Two ninety-six-by-ninety-six float tiles demand seventy-two kilobytes of Shared SRAM, smashing past the forty-eight-kilobyte per-block hardware doorway — the kernel refuses to even launch.",
+  "durationMs": 16200,
+  "cues": [
+    {
+      "startMs": 0,
+      "endMs": 75,
+      "startChar": 0,
+      "endChar": 4
+    },
+    {
+      "startMs": 75,
+      "endMs": 150,
+      "startChar": 4,
+      "endChar": 8
+    },
+    {
+      "startMs": 150,
+      "endMs": 1120,
+      "startChar": 8,
+      "endChar": 10
+    },
+    {
+      "startMs": 1120,
+      "endMs": 1680,
+      "startChar": 10,
+      "endChar": 17
+    },
+    {
+      "startMs": 1680,
+      "endMs": 2320,
+      "startChar": 17,
+      "endChar": 21
+    },
+    {
+      "startMs": 2320,
+      "endMs": 3200,
+      "startChar": 21,
+      "endChar": 25
+    },
+    {
+      "startMs": 3200,
+      "endMs": 3280,
+      "startChar": 25,
+      "endChar": 50
+    },
+    {
+      "startMs": 3280,
+      "endMs": 5680,
+      "startChar": 50,
+      "endChar": 56
+    },
+    {
+      "startMs": 5680,
+      "endMs": 5960,
+      "startChar": 56,
+      "endChar": 62
+    },
+    {
+      "startMs": 5960,
+      "endMs": 6480,
+      "startChar": 62,
+      "endChar": 69
+    },
+    {
+      "startMs": 6480,
+      "endMs": 7040,
+      "startChar": 69,
+      "endChar": 81
+    },
+    {
+      "startMs": 7040,
+      "endMs": 7880,
+      "startChar": 81,
+      "endChar": 91
+    },
+    {
+      "startMs": 7880,
+      "endMs": 8520,
+      "startChar": 91,
+      "endChar": 94
+    },
+    {
+      "startMs": 8520,
+      "endMs": 8680,
+      "startChar": 94,
+      "endChar": 101
+    },
+    {
+      "startMs": 8680,
+      "endMs": 9040,
+      "startChar": 101,
+      "endChar": 107
+    },
+    {
+      "startMs": 9040,
+      "endMs": 9640,
+      "startChar": 107,
+      "endChar": 116
+    },
+    {
+      "startMs": 9640,
+      "endMs": 9715,
+      "startChar": 116,
+      "endChar": 121
+    },
+    {
+      "startMs": 9715,
+      "endMs": 10278,
+      "startChar": 121,
+      "endChar": 125
+    },
+    {
+      "startMs": 10278,
+      "endMs": 10840,
+      "startChar": 125,
+      "endChar": 146
+    },
+    {
+      "startMs": 10840,
+      "endMs": 12080,
+      "startChar": 146,
+      "endChar": 156
+    },
+    {
+      "startMs": 12080,
+      "endMs": 12640,
+      "startChar": 156,
+      "endChar": 165
+    },
+    {
+      "startMs": 12640,
+      "endMs": 13040,
+      "startChar": 165,
+      "endChar": 173
+    },
+    {
+      "startMs": 13040,
+      "endMs": 13320,
+      "startChar": 173,
+      "endChar": 175
+    },
+    {
+      "startMs": 13320,
+      "endMs": 13600,
+      "startChar": 175,
+      "endChar": 179
+    },
+    {
+      "startMs": 13600,
+      "endMs": 14000,
+      "startChar": 179,
+      "endChar": 186
+    },
+    {
+      "startMs": 14000,
+      "endMs": 14400,
+      "startChar": 186,
+      "endChar": 194
+    },
+    {
+      "startMs": 14400,
+      "endMs": 14700,
+      "startChar": 194,
+      "endChar": 197
+    },
+    {
+      "startMs": 14700,
+      "endMs": 15000,
+      "startChar": 197,
+      "endChar": 202
+    },
+    {
+      "startMs": 15000,
+      "endMs": 15480,
+      "startChar": 202,
+      "endChar": 209
+    }
+  ]
+}

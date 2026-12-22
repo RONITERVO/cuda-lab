@@ -1,0 +1,266 @@
+{
+  "version": 1,
+  "externalId": "lab-02.s3.fix",
+  "text": "Real AI frameworks like PyTorch keep tensors parked on the island across dozens of steps instead of driving home after every step. Turn off Copy Output Back to Host and raise Compute Work until green GPU compute exceeds seventy percent of wall time.",
+  "durationMs": 17640,
+  "cues": [
+    {
+      "startMs": 0,
+      "endMs": 75,
+      "startChar": 0,
+      "endChar": 5
+    },
+    {
+      "startMs": 75,
+      "endMs": 150,
+      "startChar": 5,
+      "endChar": 8
+    },
+    {
+      "startMs": 150,
+      "endMs": 225,
+      "startChar": 8,
+      "endChar": 19
+    },
+    {
+      "startMs": 225,
+      "endMs": 1480,
+      "startChar": 19,
+      "endChar": 24
+    },
+    {
+      "startMs": 1480,
+      "endMs": 1720,
+      "startChar": 24,
+      "endChar": 32
+    },
+    {
+      "startMs": 1720,
+      "endMs": 2440,
+      "startChar": 32,
+      "endChar": 37
+    },
+    {
+      "startMs": 2440,
+      "endMs": 2720,
+      "startChar": 37,
+      "endChar": 45
+    },
+    {
+      "startMs": 2720,
+      "endMs": 3280,
+      "startChar": 45,
+      "endChar": 52
+    },
+    {
+      "startMs": 3280,
+      "endMs": 3480,
+      "startChar": 52,
+      "endChar": 55
+    },
+    {
+      "startMs": 3480,
+      "endMs": 3680,
+      "startChar": 55,
+      "endChar": 59
+    },
+    {
+      "startMs": 3680,
+      "endMs": 4000,
+      "startChar": 59,
+      "endChar": 66
+    },
+    {
+      "startMs": 4000,
+      "endMs": 4440,
+      "startChar": 66,
+      "endChar": 73
+    },
+    {
+      "startMs": 4440,
+      "endMs": 4920,
+      "startChar": 73,
+      "endChar": 80
+    },
+    {
+      "startMs": 4920,
+      "endMs": 5160,
+      "startChar": 80,
+      "endChar": 83
+    },
+    {
+      "startMs": 5160,
+      "endMs": 5400,
+      "startChar": 83,
+      "endChar": 89
+    },
+    {
+      "startMs": 5400,
+      "endMs": 5920,
+      "startChar": 89,
+      "endChar": 97
+    },
+    {
+      "startMs": 5920,
+      "endMs": 6240,
+      "startChar": 97,
+      "endChar": 100
+    },
+    {
+      "startMs": 6240,
+      "endMs": 6560,
+      "startChar": 100,
+      "endChar": 108
+    },
+    {
+      "startMs": 6560,
+      "endMs": 7120,
+      "startChar": 108,
+      "endChar": 113
+    },
+    {
+      "startMs": 7120,
+      "endMs": 7440,
+      "startChar": 113,
+      "endChar": 119
+    },
+    {
+      "startMs": 7440,
+      "endMs": 7800,
+      "startChar": 119,
+      "endChar": 125
+    },
+    {
+      "startMs": 7800,
+      "endMs": 8120,
+      "startChar": 125,
+      "endChar": 131
+    },
+    {
+      "startMs": 8120,
+      "endMs": 8560,
+      "startChar": 131,
+      "endChar": 136
+    },
+    {
+      "startMs": 8560,
+      "endMs": 8635,
+      "startChar": 136,
+      "endChar": 140
+    },
+    {
+      "startMs": 8635,
+      "endMs": 9520,
+      "startChar": 140,
+      "endChar": 145
+    },
+    {
+      "startMs": 9520,
+      "endMs": 9880,
+      "startChar": 145,
+      "endChar": 152
+    },
+    {
+      "startMs": 9880,
+      "endMs": 10320,
+      "startChar": 152,
+      "endChar": 157
+    },
+    {
+      "startMs": 10320,
+      "endMs": 10420,
+      "startChar": 157,
+      "endChar": 160
+    },
+    {
+      "startMs": 10420,
+      "endMs": 10520,
+      "startChar": 160,
+      "endChar": 165
+    },
+    {
+      "startMs": 10520,
+      "endMs": 11120,
+      "startChar": 165,
+      "endChar": 169
+    },
+    {
+      "startMs": 11120,
+      "endMs": 11600,
+      "startChar": 169,
+      "endChar": 175
+    },
+    {
+      "startMs": 11600,
+      "endMs": 11960,
+      "startChar": 175,
+      "endChar": 183
+    },
+    {
+      "startMs": 11960,
+      "endMs": 12520,
+      "startChar": 183,
+      "endChar": 188
+    },
+    {
+      "startMs": 12520,
+      "endMs": 12920,
+      "startChar": 188,
+      "endChar": 194
+    },
+    {
+      "startMs": 12920,
+      "endMs": 13320,
+      "startChar": 194,
+      "endChar": 200
+    },
+    {
+      "startMs": 13320,
+      "endMs": 13800,
+      "startChar": 200,
+      "endChar": 204
+    },
+    {
+      "startMs": 13800,
+      "endMs": 14360,
+      "startChar": 204,
+      "endChar": 212
+    },
+    {
+      "startMs": 14360,
+      "endMs": 15000,
+      "startChar": 212,
+      "endChar": 220
+    },
+    {
+      "startMs": 15000,
+      "endMs": 15760,
+      "startChar": 220,
+      "endChar": 228
+    },
+    {
+      "startMs": 15760,
+      "endMs": 16160,
+      "startChar": 228,
+      "endChar": 236
+    },
+    {
+      "startMs": 16160,
+      "endMs": 16440,
+      "startChar": 236,
+      "endChar": 239
+    },
+    {
+      "startMs": 16440,
+      "endMs": 16720,
+      "startChar": 239,
+      "endChar": 244
+    },
+    {
+      "startMs": 16720,
+      "endMs": 17040,
+      "startChar": 244,
+      "endChar": 249
+    }
+  ]
+}

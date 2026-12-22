@@ -1,0 +1,272 @@
+{
+  "version": 1,
+  "externalId": "lab-11.bridge",
+  "text": "CUDA purposefully forbids blocks from waiting on each other mid-kernel so the exact same compiled binary can run on a four-SM mobile chip or a hundred-thirty-two-SM H100. When all blocks must finish Phase 1 before Phase 2, launch Phase 2 as a second kernel.",
+  "durationMs": 18840,
+  "cues": [
+    {
+      "startMs": 0,
+      "endMs": 75,
+      "startChar": 0,
+      "endChar": 5
+    },
+    {
+      "startMs": 75,
+      "endMs": 150,
+      "startChar": 5,
+      "endChar": 18
+    },
+    {
+      "startMs": 150,
+      "endMs": 1320,
+      "startChar": 18,
+      "endChar": 26
+    },
+    {
+      "startMs": 1320,
+      "endMs": 1920,
+      "startChar": 26,
+      "endChar": 33
+    },
+    {
+      "startMs": 1920,
+      "endMs": 2320,
+      "startChar": 33,
+      "endChar": 38
+    },
+    {
+      "startMs": 2320,
+      "endMs": 2560,
+      "startChar": 38,
+      "endChar": 46
+    },
+    {
+      "startMs": 2560,
+      "endMs": 2760,
+      "startChar": 46,
+      "endChar": 49
+    },
+    {
+      "startMs": 2760,
+      "endMs": 2960,
+      "startChar": 49,
+      "endChar": 54
+    },
+    {
+      "startMs": 2960,
+      "endMs": 3320,
+      "startChar": 54,
+      "endChar": 60
+    },
+    {
+      "startMs": 3320,
+      "endMs": 3560,
+      "startChar": 60,
+      "endChar": 71
+    },
+    {
+      "startMs": 3560,
+      "endMs": 4400,
+      "startChar": 71,
+      "endChar": 74
+    },
+    {
+      "startMs": 4400,
+      "endMs": 4475,
+      "startChar": 74,
+      "endChar": 78
+    },
+    {
+      "startMs": 4475,
+      "endMs": 4550,
+      "startChar": 78,
+      "endChar": 84
+    },
+    {
+      "startMs": 4550,
+      "endMs": 5600,
+      "startChar": 84,
+      "endChar": 89
+    },
+    {
+      "startMs": 5600,
+      "endMs": 5880,
+      "startChar": 89,
+      "endChar": 98
+    },
+    {
+      "startMs": 5880,
+      "endMs": 6400,
+      "startChar": 98,
+      "endChar": 105
+    },
+    {
+      "startMs": 6400,
+      "endMs": 6920,
+      "startChar": 105,
+      "endChar": 109
+    },
+    {
+      "startMs": 6920,
+      "endMs": 7120,
+      "startChar": 109,
+      "endChar": 113
+    },
+    {
+      "startMs": 7120,
+      "endMs": 7360,
+      "startChar": 113,
+      "endChar": 116
+    },
+    {
+      "startMs": 7360,
+      "endMs": 7460,
+      "startChar": 116,
+      "endChar": 118
+    },
+    {
+      "startMs": 7460,
+      "endMs": 7560,
+      "startChar": 118,
+      "endChar": 126
+    },
+    {
+      "startMs": 7560,
+      "endMs": 8400,
+      "startChar": 126,
+      "endChar": 133
+    },
+    {
+      "startMs": 8400,
+      "endMs": 8720,
+      "startChar": 133,
+      "endChar": 138
+    },
+    {
+      "startMs": 8720,
+      "endMs": 9280,
+      "startChar": 138,
+      "endChar": 141
+    },
+    {
+      "startMs": 9280,
+      "endMs": 9600,
+      "startChar": 141,
+      "endChar": 143
+    },
+    {
+      "startMs": 9600,
+      "endMs": 9800,
+      "startChar": 143,
+      "endChar": 165
+    },
+    {
+      "startMs": 9800,
+      "endMs": 11160,
+      "startChar": 165,
+      "endChar": 171
+    },
+    {
+      "startMs": 11160,
+      "endMs": 12000,
+      "startChar": 171,
+      "endChar": 176
+    },
+    {
+      "startMs": 12000,
+      "endMs": 12760,
+      "startChar": 176,
+      "endChar": 180
+    },
+    {
+      "startMs": 12760,
+      "endMs": 13040,
+      "startChar": 180,
+      "endChar": 187
+    },
+    {
+      "startMs": 13040,
+      "endMs": 13480,
+      "startChar": 187,
+      "endChar": 192
+    },
+    {
+      "startMs": 13480,
+      "endMs": 13960,
+      "startChar": 192,
+      "endChar": 199
+    },
+    {
+      "startMs": 13960,
+      "endMs": 14360,
+      "startChar": 199,
+      "endChar": 205
+    },
+    {
+      "startMs": 14360,
+      "endMs": 14680,
+      "startChar": 205,
+      "endChar": 207
+    },
+    {
+      "startMs": 14680,
+      "endMs": 14960,
+      "startChar": 207,
+      "endChar": 214
+    },
+    {
+      "startMs": 14960,
+      "endMs": 15360,
+      "startChar": 214,
+      "endChar": 220
+    },
+    {
+      "startMs": 15360,
+      "endMs": 15640,
+      "startChar": 220,
+      "endChar": 223
+    },
+    {
+      "startMs": 15640,
+      "endMs": 15840,
+      "startChar": 223,
+      "endChar": 230
+    },
+    {
+      "startMs": 15840,
+      "endMs": 16040,
+      "startChar": 230,
+      "endChar": 236
+    },
+    {
+      "startMs": 16040,
+      "endMs": 17000,
+      "startChar": 236,
+      "endChar": 238
+    },
+    {
+      "startMs": 17000,
+      "endMs": 17360,
+      "startChar": 238,
+      "endChar": 241
+    },
+    {
+      "startMs": 17360,
+      "endMs": 17520,
+      "startChar": 241,
+      "endChar": 243
+    },
+    {
+      "startMs": 17520,
+      "endMs": 17680,
+      "startChar": 243,
+      "endChar": 250
+    },
+    {
+      "startMs": 17680,
+      "endMs": 18200,
+      "startChar": 250,
+      "endChar": 257
+    }
+  ]
+}

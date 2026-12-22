@@ -1,0 +1,176 @@
+{
+  "version": 1,
+  "externalId": "lab-10.s2.trap",
+  "text": "Tap just one lane to swap a single B rider onto the pure A bus. Instantly, both buses are contaminated again and both pay the full two-pass penalty.",
+  "durationMs": 12000,
+  "cues": [
+    {
+      "startMs": 0,
+      "endMs": 75,
+      "startChar": 0,
+      "endChar": 4
+    },
+    {
+      "startMs": 75,
+      "endMs": 150,
+      "startChar": 4,
+      "endChar": 9
+    },
+    {
+      "startMs": 150,
+      "endMs": 960,
+      "startChar": 9,
+      "endChar": 13
+    },
+    {
+      "startMs": 960,
+      "endMs": 1360,
+      "startChar": 13,
+      "endChar": 18
+    },
+    {
+      "startMs": 1360,
+      "endMs": 1800,
+      "startChar": 18,
+      "endChar": 21
+    },
+    {
+      "startMs": 1800,
+      "endMs": 1960,
+      "startChar": 21,
+      "endChar": 26
+    },
+    {
+      "startMs": 1960,
+      "endMs": 2180,
+      "startChar": 26,
+      "endChar": 28
+    },
+    {
+      "startMs": 2180,
+      "endMs": 2400,
+      "startChar": 28,
+      "endChar": 35
+    },
+    {
+      "startMs": 2400,
+      "endMs": 3000,
+      "startChar": 35,
+      "endChar": 37
+    },
+    {
+      "startMs": 3000,
+      "endMs": 3280,
+      "startChar": 37,
+      "endChar": 43
+    },
+    {
+      "startMs": 3280,
+      "endMs": 3720,
+      "startChar": 43,
+      "endChar": 48
+    },
+    {
+      "startMs": 3720,
+      "endMs": 3880,
+      "startChar": 48,
+      "endChar": 52
+    },
+    {
+      "startMs": 3880,
+      "endMs": 4040,
+      "startChar": 52,
+      "endChar": 57
+    },
+    {
+      "startMs": 4040,
+      "endMs": 4640,
+      "startChar": 57,
+      "endChar": 59
+    },
+    {
+      "startMs": 4640,
+      "endMs": 4760,
+      "startChar": 59,
+      "endChar": 64
+    },
+    {
+      "startMs": 4760,
+      "endMs": 5200,
+      "startChar": 64,
+      "endChar": 75
+    },
+    {
+      "startMs": 5200,
+      "endMs": 6440,
+      "startChar": 75,
+      "endChar": 80
+    },
+    {
+      "startMs": 6440,
+      "endMs": 6960,
+      "startChar": 80,
+      "endChar": 86
+    },
+    {
+      "startMs": 6960,
+      "endMs": 7440,
+      "startChar": 86,
+      "endChar": 90
+    },
+    {
+      "startMs": 7440,
+      "endMs": 7600,
+      "startChar": 90,
+      "endChar": 103
+    },
+    {
+      "startMs": 7600,
+      "endMs": 8480,
+      "startChar": 103,
+      "endChar": 109
+    },
+    {
+      "startMs": 8480,
+      "endMs": 8720,
+      "startChar": 109,
+      "endChar": 113
+    },
+    {
+      "startMs": 8720,
+      "endMs": 8960,
+      "startChar": 113,
+      "endChar": 118
+    },
+    {
+      "startMs": 8960,
+      "endMs": 9035,
+      "startChar": 118,
+      "endChar": 122
+    },
+    {
+      "startMs": 9035,
+      "endMs": 10080,
+      "startChar": 122,
+      "endChar": 126
+    },
+    {
+      "startMs": 10080,
+      "endMs": 10280,
+      "startChar": 126,
+      "endChar": 131
+    },
+    {
+      "startMs": 10280,
+      "endMs": 10680,
+      "startChar": 131,
+      "endChar": 140
+    },
+    {
+      "startMs": 10680,
+      "endMs": 11160,
+      "startChar": 140,
+      "endChar": 148
+    }
+  ]
+}

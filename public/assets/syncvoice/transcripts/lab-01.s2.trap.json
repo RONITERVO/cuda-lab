@@ -1,0 +1,302 @@
+{
+  "version": 1,
+  "externalId": "lab-01.s2.trap",
+  "text": "Here is the secret weakness of a thousand helpers: if step two has to wait for step one to finish, nine hundred ninety-nine helpers stand around waiting on one person. Keep N above five hundred thousand, then drag Serial Dependency Chain up until the CPU takes the crown back.",
+  "durationMs": 22040,
+  "cues": [
+    {
+      "startMs": 0,
+      "endMs": 75,
+      "startChar": 0,
+      "endChar": 5
+    },
+    {
+      "startMs": 75,
+      "endMs": 150,
+      "startChar": 5,
+      "endChar": 8
+    },
+    {
+      "startMs": 150,
+      "endMs": 225,
+      "startChar": 8,
+      "endChar": 12
+    },
+    {
+      "startMs": 225,
+      "endMs": 300,
+      "startChar": 12,
+      "endChar": 19
+    },
+    {
+      "startMs": 300,
+      "endMs": 1560,
+      "startChar": 19,
+      "endChar": 28
+    },
+    {
+      "startMs": 1560,
+      "endMs": 2240,
+      "startChar": 28,
+      "endChar": 31
+    },
+    {
+      "startMs": 2240,
+      "endMs": 2340,
+      "startChar": 31,
+      "endChar": 33
+    },
+    {
+      "startMs": 2340,
+      "endMs": 2440,
+      "startChar": 33,
+      "endChar": 42
+    },
+    {
+      "startMs": 2440,
+      "endMs": 3280,
+      "startChar": 42,
+      "endChar": 51
+    },
+    {
+      "startMs": 3280,
+      "endMs": 3840,
+      "startChar": 51,
+      "endChar": 54
+    },
+    {
+      "startMs": 3840,
+      "endMs": 3920,
+      "startChar": 54,
+      "endChar": 59
+    },
+    {
+      "startMs": 3920,
+      "endMs": 4800,
+      "startChar": 59,
+      "endChar": 63
+    },
+    {
+      "startMs": 4800,
+      "endMs": 5200,
+      "startChar": 63,
+      "endChar": 67
+    },
+    {
+      "startMs": 5200,
+      "endMs": 5320,
+      "startChar": 67,
+      "endChar": 70
+    },
+    {
+      "startMs": 5320,
+      "endMs": 5440,
+      "startChar": 70,
+      "endChar": 75
+    },
+    {
+      "startMs": 5440,
+      "endMs": 5680,
+      "startChar": 75,
+      "endChar": 79
+    },
+    {
+      "startMs": 5680,
+      "endMs": 5920,
+      "startChar": 79,
+      "endChar": 84
+    },
+    {
+      "startMs": 5920,
+      "endMs": 6440,
+      "startChar": 84,
+      "endChar": 88
+    },
+    {
+      "startMs": 6440,
+      "endMs": 6580,
+      "startChar": 88,
+      "endChar": 91
+    },
+    {
+      "startMs": 6580,
+      "endMs": 6720,
+      "startChar": 91,
+      "endChar": 99
+    },
+    {
+      "startMs": 6720,
+      "endMs": 7320,
+      "startChar": 99,
+      "endChar": 104
+    },
+    {
+      "startMs": 7320,
+      "endMs": 7440,
+      "startChar": 104,
+      "endChar": 112
+    },
+    {
+      "startMs": 7440,
+      "endMs": 8480,
+      "startChar": 112,
+      "endChar": 124
+    },
+    {
+      "startMs": 8480,
+      "endMs": 9400,
+      "startChar": 124,
+      "endChar": 132
+    },
+    {
+      "startMs": 9400,
+      "endMs": 9960,
+      "startChar": 132,
+      "endChar": 138
+    },
+    {
+      "startMs": 9960,
+      "endMs": 10360,
+      "startChar": 138,
+      "endChar": 145
+    },
+    {
+      "startMs": 10360,
+      "endMs": 10920,
+      "startChar": 145,
+      "endChar": 153
+    },
+    {
+      "startMs": 10920,
+      "endMs": 11320,
+      "startChar": 153,
+      "endChar": 156
+    },
+    {
+      "startMs": 11320,
+      "endMs": 11600,
+      "startChar": 156,
+      "endChar": 160
+    },
+    {
+      "startMs": 11600,
+      "endMs": 11840,
+      "startChar": 160,
+      "endChar": 168
+    },
+    {
+      "startMs": 11840,
+      "endMs": 12360,
+      "startChar": 168,
+      "endChar": 173
+    },
+    {
+      "startMs": 12360,
+      "endMs": 12435,
+      "startChar": 173,
+      "endChar": 175
+    },
+    {
+      "startMs": 12435,
+      "endMs": 12510,
+      "startChar": 175,
+      "endChar": 181
+    },
+    {
+      "startMs": 12510,
+      "endMs": 12640,
+      "startChar": 181,
+      "endChar": 186
+    },
+    {
+      "startMs": 12640,
+      "endMs": 14800,
+      "startChar": 186,
+      "endChar": 194
+    },
+    {
+      "startMs": 14800,
+      "endMs": 15160,
+      "startChar": 194,
+      "endChar": 204
+    },
+    {
+      "startMs": 15160,
+      "endMs": 15760,
+      "startChar": 204,
+      "endChar": 209
+    },
+    {
+      "startMs": 15760,
+      "endMs": 16360,
+      "startChar": 209,
+      "endChar": 214
+    },
+    {
+      "startMs": 16360,
+      "endMs": 16840,
+      "startChar": 214,
+      "endChar": 221
+    },
+    {
+      "startMs": 16840,
+      "endMs": 17440,
+      "startChar": 221,
+      "endChar": 232
+    },
+    {
+      "startMs": 17440,
+      "endMs": 18080,
+      "startChar": 232,
+      "endChar": 238
+    },
+    {
+      "startMs": 18080,
+      "endMs": 18480,
+      "startChar": 238,
+      "endChar": 241
+    },
+    {
+      "startMs": 18480,
+      "endMs": 18960,
+      "startChar": 241,
+      "endChar": 247
+    },
+    {
+      "startMs": 18960,
+      "endMs": 19220,
+      "startChar": 247,
+      "endChar": 251
+    },
+    {
+      "startMs": 19220,
+      "endMs": 19480,
+      "startChar": 251,
+      "endChar": 255
+    },
+    {
+      "startMs": 19480,
+      "endMs": 20480,
+      "startChar": 255,
+      "endChar": 261
+    },
+    {
+      "startMs": 20480,
+      "endMs": 20700,
+      "startChar": 261,
+      "endChar": 265
+    },
+    {
+      "startMs": 20700,
+      "endMs": 20920,
+      "startChar": 265,
+      "endChar": 271
+    },
+    {
+      "startMs": 20920,
+      "endMs": 21400,
+      "startChar": 271,
+      "endChar": 276
+    }
+  ]
+}

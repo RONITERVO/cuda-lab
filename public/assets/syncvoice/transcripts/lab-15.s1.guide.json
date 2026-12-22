@@ -1,0 +1,260 @@
+{
+  "version": 1,
+  "externalId": "lab-15.s1.guide",
+  "text": "Right now our particles are stored as mixed lunchboxes — Array of Structs — so reading dot-X drags unused Y, Z, and W bytes onto the bus. Tap Struct of Arrays, SoA, to group all X values side-by-side into one clean burst.",
+  "durationMs": 20400,
+  "cues": [
+    {
+      "startMs": 0,
+      "endMs": 75,
+      "startChar": 0,
+      "endChar": 6
+    },
+    {
+      "startMs": 75,
+      "endMs": 150,
+      "startChar": 6,
+      "endChar": 10
+    },
+    {
+      "startMs": 150,
+      "endMs": 225,
+      "startChar": 10,
+      "endChar": 14
+    },
+    {
+      "startMs": 225,
+      "endMs": 300,
+      "startChar": 14,
+      "endChar": 24
+    },
+    {
+      "startMs": 300,
+      "endMs": 1600,
+      "startChar": 24,
+      "endChar": 28
+    },
+    {
+      "startMs": 1600,
+      "endMs": 1800,
+      "startChar": 28,
+      "endChar": 35
+    },
+    {
+      "startMs": 1800,
+      "endMs": 2320,
+      "startChar": 35,
+      "endChar": 38
+    },
+    {
+      "startMs": 2320,
+      "endMs": 2640,
+      "startChar": 38,
+      "endChar": 44
+    },
+    {
+      "startMs": 2640,
+      "endMs": 3240,
+      "startChar": 44,
+      "endChar": 55
+    },
+    {
+      "startMs": 3240,
+      "endMs": 4000,
+      "startChar": 55,
+      "endChar": 57
+    },
+    {
+      "startMs": 4000,
+      "endMs": 4160,
+      "startChar": 57,
+      "endChar": 63
+    },
+    {
+      "startMs": 4160,
+      "endMs": 4800,
+      "startChar": 63,
+      "endChar": 66
+    },
+    {
+      "startMs": 4800,
+      "endMs": 5000,
+      "startChar": 66,
+      "endChar": 74
+    },
+    {
+      "startMs": 5000,
+      "endMs": 5240,
+      "startChar": 74,
+      "endChar": 76
+    },
+    {
+      "startMs": 5240,
+      "endMs": 5480,
+      "startChar": 76,
+      "endChar": 79
+    },
+    {
+      "startMs": 5480,
+      "endMs": 5560,
+      "startChar": 79,
+      "endChar": 87
+    },
+    {
+      "startMs": 5560,
+      "endMs": 6680,
+      "startChar": 87,
+      "endChar": 93
+    },
+    {
+      "startMs": 6680,
+      "endMs": 7680,
+      "startChar": 93,
+      "endChar": 99
+    },
+    {
+      "startMs": 7680,
+      "endMs": 8240,
+      "startChar": 99,
+      "endChar": 106
+    },
+    {
+      "startMs": 8240,
+      "endMs": 9000,
+      "startChar": 106,
+      "endChar": 109
+    },
+    {
+      "startMs": 9000,
+      "endMs": 9520,
+      "startChar": 109,
+      "endChar": 112
+    },
+    {
+      "startMs": 9520,
+      "endMs": 10040,
+      "startChar": 112,
+      "endChar": 116
+    },
+    {
+      "startMs": 10040,
+      "endMs": 10280,
+      "startChar": 116,
+      "endChar": 118
+    },
+    {
+      "startMs": 10280,
+      "endMs": 10720,
+      "startChar": 118,
+      "endChar": 124
+    },
+    {
+      "startMs": 10720,
+      "endMs": 11080,
+      "startChar": 124,
+      "endChar": 129
+    },
+    {
+      "startMs": 11080,
+      "endMs": 11220,
+      "startChar": 129,
+      "endChar": 133
+    },
+    {
+      "startMs": 11220,
+      "endMs": 11360,
+      "startChar": 133,
+      "endChar": 138
+    },
+    {
+      "startMs": 11360,
+      "endMs": 11880,
+      "startChar": 138,
+      "endChar": 142
+    },
+    {
+      "startMs": 11880,
+      "endMs": 11955,
+      "startChar": 142,
+      "endChar": 149
+    },
+    {
+      "startMs": 11955,
+      "endMs": 12080,
+      "startChar": 149,
+      "endChar": 152
+    },
+    {
+      "startMs": 12080,
+      "endMs": 13680,
+      "startChar": 152,
+      "endChar": 160
+    },
+    {
+      "startMs": 13680,
+      "endMs": 14360,
+      "startChar": 160,
+      "endChar": 165
+    },
+    {
+      "startMs": 14360,
+      "endMs": 15240,
+      "startChar": 165,
+      "endChar": 168
+    },
+    {
+      "startMs": 15240,
+      "endMs": 15320,
+      "startChar": 168,
+      "endChar": 174
+    },
+    {
+      "startMs": 15320,
+      "endMs": 16160,
+      "startChar": 174,
+      "endChar": 178
+    },
+    {
+      "startMs": 16160,
+      "endMs": 16640,
+      "startChar": 178,
+      "endChar": 180
+    },
+    {
+      "startMs": 16640,
+      "endMs": 16880,
+      "startChar": 180,
+      "endChar": 187
+    },
+    {
+      "startMs": 16880,
+      "endMs": 17480,
+      "startChar": 187,
+      "endChar": 200
+    },
+    {
+      "startMs": 17480,
+      "endMs": 18480,
+      "startChar": 200,
+      "endChar": 205
+    },
+    {
+      "startMs": 18480,
+      "endMs": 19000,
+      "startChar": 205,
+      "endChar": 209
+    },
+    {
+      "startMs": 19000,
+      "endMs": 19400,
+      "startChar": 209,
+      "endChar": 215
+    },
+    {
+      "startMs": 19400,
+      "endMs": 19720,
+      "startChar": 215,
+      "endChar": 221
+    }
+  ]
+}

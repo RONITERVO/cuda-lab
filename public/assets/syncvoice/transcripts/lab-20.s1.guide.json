@@ -1,0 +1,224 @@
+{
+  "version": 1,
+  "externalId": "lab-20.s1.guide",
+  "text": "Drag FLOPs per operation up — or Bytes down — and watch your glowing green dot climb up the slanted purple memory ramp until it crosses the corner Ridge Point onto the flat blue compute roof.",
+  "durationMs": 14240,
+  "cues": [
+    {
+      "startMs": 0,
+      "endMs": 75,
+      "startChar": 0,
+      "endChar": 5
+    },
+    {
+      "startMs": 75,
+      "endMs": 150,
+      "startChar": 5,
+      "endChar": 11
+    },
+    {
+      "startMs": 150,
+      "endMs": 1200,
+      "startChar": 11,
+      "endChar": 15
+    },
+    {
+      "startMs": 1200,
+      "endMs": 1480,
+      "startChar": 15,
+      "endChar": 25
+    },
+    {
+      "startMs": 1480,
+      "endMs": 2240,
+      "startChar": 25,
+      "endChar": 28
+    },
+    {
+      "startMs": 2240,
+      "endMs": 2760,
+      "startChar": 28,
+      "endChar": 30
+    },
+    {
+      "startMs": 2760,
+      "endMs": 2960,
+      "startChar": 30,
+      "endChar": 33
+    },
+    {
+      "startMs": 2960,
+      "endMs": 3320,
+      "startChar": 33,
+      "endChar": 39
+    },
+    {
+      "startMs": 3320,
+      "endMs": 3800,
+      "startChar": 39,
+      "endChar": 44
+    },
+    {
+      "startMs": 3800,
+      "endMs": 4320,
+      "startChar": 44,
+      "endChar": 46
+    },
+    {
+      "startMs": 4320,
+      "endMs": 4440,
+      "startChar": 46,
+      "endChar": 50
+    },
+    {
+      "startMs": 4440,
+      "endMs": 4960,
+      "startChar": 50,
+      "endChar": 56
+    },
+    {
+      "startMs": 4960,
+      "endMs": 5120,
+      "startChar": 56,
+      "endChar": 61
+    },
+    {
+      "startMs": 5120,
+      "endMs": 5280,
+      "startChar": 61,
+      "endChar": 69
+    },
+    {
+      "startMs": 5280,
+      "endMs": 6000,
+      "startChar": 69,
+      "endChar": 75
+    },
+    {
+      "startMs": 6000,
+      "endMs": 6320,
+      "startChar": 75,
+      "endChar": 79
+    },
+    {
+      "startMs": 6320,
+      "endMs": 6680,
+      "startChar": 79,
+      "endChar": 85
+    },
+    {
+      "startMs": 6680,
+      "endMs": 7320,
+      "startChar": 85,
+      "endChar": 88
+    },
+    {
+      "startMs": 7320,
+      "endMs": 7680,
+      "startChar": 88,
+      "endChar": 92
+    },
+    {
+      "startMs": 7680,
+      "endMs": 7840,
+      "startChar": 92,
+      "endChar": 100
+    },
+    {
+      "startMs": 7840,
+      "endMs": 8400,
+      "startChar": 100,
+      "endChar": 107
+    },
+    {
+      "startMs": 8400,
+      "endMs": 8760,
+      "startChar": 107,
+      "endChar": 114
+    },
+    {
+      "startMs": 8760,
+      "endMs": 9160,
+      "startChar": 114,
+      "endChar": 119
+    },
+    {
+      "startMs": 9160,
+      "endMs": 9800,
+      "startChar": 119,
+      "endChar": 125
+    },
+    {
+      "startMs": 9800,
+      "endMs": 9980,
+      "startChar": 125,
+      "endChar": 128
+    },
+    {
+      "startMs": 9980,
+      "endMs": 10160,
+      "startChar": 128,
+      "endChar": 136
+    },
+    {
+      "startMs": 10160,
+      "endMs": 10480,
+      "startChar": 136,
+      "endChar": 140
+    },
+    {
+      "startMs": 10480,
+      "endMs": 10800,
+      "startChar": 140,
+      "endChar": 147
+    },
+    {
+      "startMs": 10800,
+      "endMs": 11280,
+      "startChar": 147,
+      "endChar": 153
+    },
+    {
+      "startMs": 11280,
+      "endMs": 11560,
+      "startChar": 153,
+      "endChar": 159
+    },
+    {
+      "startMs": 11560,
+      "endMs": 12040,
+      "startChar": 159,
+      "endChar": 164
+    },
+    {
+      "startMs": 12040,
+      "endMs": 12240,
+      "startChar": 164,
+      "endChar": 168
+    },
+    {
+      "startMs": 12240,
+      "endMs": 12440,
+      "startChar": 168,
+      "endChar": 173
+    },
+    {
+      "startMs": 12440,
+      "endMs": 12920,
+      "startChar": 173,
+      "endChar": 178
+    },
+    {
+      "startMs": 12920,
+      "endMs": 13200,
+      "startChar": 178,
+      "endChar": 186
+    },
+    {
+      "startMs": 13200,
+      "endMs": 13640,
+      "startChar": 186,
+      "endChar": 191
+    }
+  ]
+}

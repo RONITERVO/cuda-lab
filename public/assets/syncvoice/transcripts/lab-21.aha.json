@@ -1,0 +1,188 @@
+{
+  "version": 1,
+  "externalId": "lab-21.aha",
+  "text": "You found the villain: N-fold redundant HBM trips keep naive matmul starved at zero-point-two-five FLOPs per byte. Let us grab our first five-X speedup right now in Climb Step 1.",
+  "durationMs": 14080,
+  "cues": [
+    {
+      "startMs": 0,
+      "endMs": 75,
+      "startChar": 0,
+      "endChar": 4
+    },
+    {
+      "startMs": 75,
+      "endMs": 150,
+      "startChar": 4,
+      "endChar": 10
+    },
+    {
+      "startMs": 150,
+      "endMs": 225,
+      "startChar": 10,
+      "endChar": 14
+    },
+    {
+      "startMs": 225,
+      "endMs": 300,
+      "startChar": 14,
+      "endChar": 23
+    },
+    {
+      "startMs": 300,
+      "endMs": 1360,
+      "startChar": 23,
+      "endChar": 30
+    },
+    {
+      "startMs": 1360,
+      "endMs": 2400,
+      "startChar": 30,
+      "endChar": 40
+    },
+    {
+      "startMs": 2400,
+      "endMs": 3120,
+      "startChar": 40,
+      "endChar": 44
+    },
+    {
+      "startMs": 3120,
+      "endMs": 3680,
+      "startChar": 44,
+      "endChar": 50
+    },
+    {
+      "startMs": 3680,
+      "endMs": 4120,
+      "startChar": 50,
+      "endChar": 55
+    },
+    {
+      "startMs": 4120,
+      "endMs": 4440,
+      "startChar": 55,
+      "endChar": 61
+    },
+    {
+      "startMs": 4440,
+      "endMs": 5040,
+      "startChar": 61,
+      "endChar": 68
+    },
+    {
+      "startMs": 5040,
+      "endMs": 5600,
+      "startChar": 68,
+      "endChar": 76
+    },
+    {
+      "startMs": 5600,
+      "endMs": 6320,
+      "startChar": 76,
+      "endChar": 79
+    },
+    {
+      "startMs": 6320,
+      "endMs": 6560,
+      "startChar": 79,
+      "endChar": 99
+    },
+    {
+      "startMs": 6560,
+      "endMs": 7800,
+      "startChar": 99,
+      "endChar": 105
+    },
+    {
+      "startMs": 7800,
+      "endMs": 8240,
+      "startChar": 105,
+      "endChar": 109
+    },
+    {
+      "startMs": 8240,
+      "endMs": 8360,
+      "startChar": 109,
+      "endChar": 115
+    },
+    {
+      "startMs": 8360,
+      "endMs": 8840,
+      "startChar": 115,
+      "endChar": 119
+    },
+    {
+      "startMs": 8840,
+      "endMs": 8915,
+      "startChar": 119,
+      "endChar": 122
+    },
+    {
+      "startMs": 8915,
+      "endMs": 9760,
+      "startChar": 122,
+      "endChar": 127
+    },
+    {
+      "startMs": 9760,
+      "endMs": 10120,
+      "startChar": 127,
+      "endChar": 131
+    },
+    {
+      "startMs": 10120,
+      "endMs": 10280,
+      "startChar": 131,
+      "endChar": 137
+    },
+    {
+      "startMs": 10280,
+      "endMs": 10800,
+      "startChar": 137,
+      "endChar": 144
+    },
+    {
+      "startMs": 10800,
+      "endMs": 11520,
+      "startChar": 144,
+      "endChar": 152
+    },
+    {
+      "startMs": 11520,
+      "endMs": 12120,
+      "startChar": 152,
+      "endChar": 158
+    },
+    {
+      "startMs": 12120,
+      "endMs": 12360,
+      "startChar": 158,
+      "endChar": 162
+    },
+    {
+      "startMs": 12360,
+      "endMs": 12680,
+      "startChar": 162,
+      "endChar": 165
+    },
+    {
+      "startMs": 12680,
+      "endMs": 12920,
+      "startChar": 165,
+      "endChar": 171
+    },
+    {
+      "startMs": 12920,
+      "endMs": 13240,
+      "startChar": 171,
+      "endChar": 176
+    },
+    {
+      "startMs": 13240,
+      "endMs": 13520,
+      "startChar": 176,
+      "endChar": 178
+    }
+  ]
+}
