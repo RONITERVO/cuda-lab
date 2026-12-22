@@ -1,0 +1,31 @@
+{
+  "project": "CUDA Lab",
+  "version": "2.0.0",
+  "targetHours": 11,
+  "mobileFirst": true,
+  "offlinePwa": true,
+  "githubPagesReady": true,
+  "modules": 9,
+  "totalLabs": 36,
+  "totalRamps": 6,
+  "gpuProfiles": ["ref_ampere", "rtx4060m", "rtx4090", "a100", "h100"],
+  "ramps": {
+    "ramp-bytes": true,
+    "ramp-pointers": true,
+    "ramp-matmul": true,
+    "ramp-floats": true,
+    "ramp-bits": true,
+    "ramp-pipe": true
+  },
+  "labs": {
+    "lab-01": true, "lab-02": true, "lab-03": true, "lab-04": true,
+    "lab-05": true, "lab-06": true, "lab-07": true, "lab-08": true,
+    "lab-09": true, "lab-10": true, "lab-11": true,
+    "lab-12": true, "lab-13": true, "lab-14": true, "lab-15": true,
+    "lab-16": true, "lab-17": true, "lab-18": true, "lab-19": true,
+    "lab-20": true, "lab-21": true, "lab-22": true, "lab-23": true, "lab-24": true, "lab-25": true,
+    "lab-26": true, "lab-27": true, "lab-28": true, "lab-29": true,
+    "lab-30": true, "lab-31": true, "lab-32": true,
+    "lab-33": true, "lab-34": true, "lab-35": true, "lab-36": true
+  }
+}

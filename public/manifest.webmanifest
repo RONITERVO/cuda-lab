@@ -1,0 +1,19 @@
+{
+  "name": "CUDA Lab — GPU Architecture & CUDA Optimization",
+  "short_name": "CUDA Lab",
+  "description": "Hands-on, browser-based course on GPU architecture and CUDA kernel optimization. 36 interactive labs, no GPU required.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0A0A0A",
+  "theme_color": "#0A0A0A",
+  "orientation": "any",
+  "icons": [
+    {
+      "src": "./favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
